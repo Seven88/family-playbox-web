@@ -1,126 +1,277 @@
-(()=>{var ct=[["animals","动物王国",`
-大象 🐘 dà xiàng
-小猫 🐱 xiǎo māo
-小狗 🐶 xiǎo gǒu
-兔子 🐰 tù zi
-猴子 🐒 hóu zi
-老虎 🐯 lǎo hǔ
-狮子 🦁 shī zi
-熊猫 🐼 xióng māo
-长颈鹿 🦒 cháng jǐng lù
-企鹅 🐧 qǐ é
-袋鼠 🦘 dài shǔ
-青蛙 🐸 qīng wā
-小鸭子 🦆 xiǎo yā zi
-公鸡 🐓 gōng jī
-蝴蝶 🦋 hú dié
-小鱼 🐟 xiǎo yú
-螃蟹 🦀 páng xiè
-乌龟 🐢 wū guī
-小猪 🐷 xiǎo zhū
-小蛇 🐍 xiǎo shé
-马 🐎 mǎ
-老鼠 🐭 lǎo shǔ
-鳄鱼 🐊 è yú
-蜜蜂 🐝 mì fēng
+(()=>{var bt=[["animals","动物王国",`
+大象 🐘 dà xiàng | 手臂当长鼻子甩一甩
+小猫 🐱 xiǎo māo | 伸出小爪子，舔一舔
+小狗 🐶 xiǎo gǒu | 吐着舌头，摇摇尾巴
+兔子 🐰 tù zi | 竖起长耳朵，跳两下
+猴子 🐒 hóu zi | 挠挠头，剥根香蕉吃
+老虎 🐯 lǎo hǔ | 在额头画个王，伸出爪子
+狮子 🦁 shī zi | 比个大毛圈，张嘴吼
+熊猫 🐼 xióng māo | 画两个黑眼圈，啃竹子
+长颈鹿 🦒 cháng jǐng lù | 伸长脖子，吃高处的叶子
+企鹅 🐧 qǐ é | 夹着胳膊，左右摇着走
+袋鼠 🦘 dài shǔ | 肚子前抱个宝宝，蹦一蹦
+青蛙 🐸 qīng wā | 蹲下来，鼓起脸蛋呱呱叫
+小鸭子 🦆 xiǎo yā zi | 双手当扁嘴，一开一合
+公鸡 🐓 gōng jī | 头顶竖个冠，仰头打鸣
+蝴蝶 🦋 hú dié | 两手拇指相扣，扇扇翅膀
+小鱼 🐟 xiǎo yú | 双手合起来，摆着尾巴游
+螃蟹 🦀 páng xiè | 举起两把钳子，横着走
+乌龟 🐢 wū guī | 背着大圆壳，缩一缩头
+小猪 🐷 xiǎo zhū | 翘起鼻子，哼哼两声
+蛇 🐍 shé | 手臂扭来扭去，吐吐舌头
+马 🐎 mǎ | 抖抖鬃毛，抬起前蹄
+老鼠 🐭 lǎo shǔ | 捏着小胡子，偷偷啃米粒
+鳄鱼 🐊 è yú | 两条手臂当大嘴，咔嚓合上
+蜜蜂 🐝 mì fēng | 嗡嗡飞到花上，采点蜜
+小鸡 🐥 xiǎo jī | 手指做尖嘴，低头啄米
+奶牛 🐄 nǎi niú | 头上比两只角，假装挤奶
+绵羊 🐑 mián yáng | 比出一身卷毛，咩咩叫
+松鼠 🐿️ sōng shǔ | 翘起大尾巴，捧着松果啃
+大猩猩 🦍 dà xīng xing | 挺起胸膛，两拳轮流轻拍
+骆驼 🐫 luò tuo | 在背上比出两座小山
+犀牛 🦏 xī niú | 在鼻尖比个大尖角
+河马 🦛 hé mǎ | 泡在水里，张个超级大嘴
+斑马 🦓 bān mǎ | 在身上画条纹，抬蹄小跑
+小熊 🐻 xiǎo xióng | 抱着蜜罐，用爪子蘸着吃
+刺猬 🦔 cì wei | 缩成一团，手指当小尖刺
+恐龙 🦖 kǒng lóng | 缩起小短手，大步走着吼
+猫头鹰 🦉 māo tóu yīng | 比两只圆眼睛，慢慢转头
+孔雀 🦚 kǒng què | 两手在背后打开大扇子
+啄木鸟 🐦 zhuó mù niǎo | 手指当长嘴，对着树敲敲
+天鹅 🦢 tiān é | 弯起长脖子，慢慢扇翅膀
+鹦鹉 🦜 yīng wǔ | 扇扇翅膀，学对方说话
+鲨鱼 🦈 shā yú | 手掌竖在头顶，绕圈游
+鲸鱼 🐳 jīng yú | 在头顶喷出一大股水
+海豚 🐬 hǎi tún | 手掌跃出水面，再钻回去
+章鱼 🐙 zhāng yú | 张开手指，扭动好多条腿
+蜘蛛 🕷️ zhī zhū | 十指弯弯，沿着网爬
+蜗牛 🐌 wō niú | 伸出两根触角，慢慢往前挪
+蚊子 🦟 wén zi | 嗡嗡飞来，叮一下再挠挠
 `],["food","美味食物",`
-苹果 🍎 píng guǒ
-香蕉 🍌 xiāng jiāo
-西瓜 🍉 xī guā
-葡萄 🍇 pú tao
-草莓 🍓 cǎo méi
-橙子 🍊 chéng zi
-菠萝 🍍 bō luó
-玉米 🌽 yù mǐ
-胡萝卜 🥕 hú luó bo
-汉堡包 🍔 hàn bǎo bāo
-面条 🍜 miàn tiáo
-饺子 🥟 jiǎo zi
-鸡腿 🍗 jī tuǐ
-米饭 🍚 mǐ fàn
-蛋糕 🎂 dàn gāo
-棒棒糖 🍭 bàng bàng táng
-冰淇淋 🍦 bīng qí lín
-牛奶 🥛 niú nǎi
-爆米花 🍿 bào mǐ huā
-披萨 🍕 pī sà
-巧克力 🍫 qiǎo kè lì
-柠檬 🍋 níng méng
-辣椒 🌶️ là jiāo
-鸡蛋 🥚 jī dàn
+苹果 🍎 píng guǒ | 擦擦圆果子，咔嚓咬一口
+香蕉 🍌 xiāng jiāo | 抓住弯弯的果子，往下剥皮
+西瓜 🍉 xī guā | 捧着一大片，边啃边吐籽
+葡萄 🍇 pú tao | 拎起一串，摘一颗吃一颗
+草莓 🍓 cǎo méi | 摘掉小绿帽，咬一口红尖尖
+橙子 🍊 chéng zi | 切成两半，转着挤果汁
+菠萝 🍍 bō luó | 头顶长叶子，身上画格子
+玉米 🌽 yù mǐ | 两手横着拿，一排排地啃
+胡萝卜 🥕 hú luó bo | 从地里拔出来，学兔子啃
+汉堡包 🍔 hàn bǎo bāo | 叠上好多层，双手捧着咬
+面条 🍜 miàn tiáo | 高高挑起来，吸溜一大口
+饺子 🥟 jiǎo zi | 手心放点馅，沿着边捏一圈
+鸡腿 🍗 jī tuǐ | 捏着小骨头，转着啃大头
+米饭 🍚 mǐ fàn | 一手端碗，一手往嘴里扒
+蛋糕 🎂 dàn gāo | 在圆盘上插蜡烛，再切一块
+棒棒糖 🍭 bàng bàng táng | 捏着小棍，转着舔大圆球
+冰淇淋 🍦 bīng qí lín | 举着甜筒，一边转一边舔
+牛奶 🥛 niú nǎi | 学小牛叫，举杯喝出白胡子
+爆米花 🍿 bào mǐ huā | 手指一个个炸开，捧一桶吃
+披萨 🍕 pī sà | 拿起三角块，拉出长长的丝
+巧克力 🍫 qiǎo kè lì | 撕开包装，掰一小格吃
+柠檬 🍋 níng méng | 咬一口，酸得眯起眼
+辣椒 🌶️ là jiāo | 咬了一口，伸舌头直扇风
+鸡蛋 🥚 jī dàn | 在碗边磕一磕，掰开两半
+樱桃 🍒 yīng táo | 拎着两个小红球当耳环
+椰子 🥥 yē zi | 抱个大圆果，插根吸管喝
+花生 🥜 huā shēng | 捏开长长的壳，倒出两颗豆
+薯条 🍟 shǔ tiáo | 从小盒抽出一根，蘸点酱吃
+三明治 🥪 sān míng zhì | 两片面包夹菜，对角切开
+甜甜圈 🍩 tián tián quān | 手指套个大圆环，转着吃
+面包 🍞 miàn bāo | 切下一片，抹上果酱
+火锅 🍲 huǒ guō | 围着热气腾腾的锅涮肉
+烤串 🍢 kǎo chuàn | 串起几块肉，转着烤一烤
+奶茶 🧋 nǎi chá | 插根粗吸管，吸到珍珠嚼嚼
+口香糖 🍬 kǒu xiāng táng | 嚼一嚼，吹个泡泡再爆掉
+虾 🦐 xiā | 掰掉长须，剥掉弯弯的壳
 `],["actions","动起来",`
-刷牙 🪥 shuā yá
-洗澡 🛁 xǐ zǎo
-睡觉 😴 shuì jiào
-打喷嚏 🤧 dǎ pēn tì
-拍手 👏 pāi shǒu
-挥手 👋 huī shǒu
-游泳 🏊 yóu yǒng
-跑步 🏃 pǎo bù
-跳舞 💃 tiào wǔ
-唱歌 🎤 chàng gē
-踢足球 ⚽ tī zú qiú
-打篮球 🏀 dǎ lán qiú
-骑车 🚴 qí chē
-滑雪 ⛷️ huá xuě
-举重 🏋️ jǔ zhòng
-打乒乓球 🏓 dǎ pīng pāng qiú
-打羽毛球 🏸 dǎ yǔ máo qiú
-打电话 🤙 dǎ diàn huà
-拍照 📸 pāi zhào
-看书 📖 kàn shū
-写字 ✍️ xiě zì
-哭 😭 kū
-大笑 😂 dà xiào
-打哈欠 🥱 dǎ hā qian
+游泳 🏊 yóu yǒng | 两只手轮流往后划水
+跑步 🏃 pǎo bù | 原地抬脚，双臂前后摆
+跳舞 💃 tiào wǔ | 扭扭腰，跟着节奏摆摆手
+唱歌 🎤 chàng gē | 握着话筒，张嘴拉长音
+踢足球 ⚽ tī zú qiú | 轻轻抬脚射门，举手庆祝
+打篮球 🏀 dǎ lán qiú | 拍两下球，举起手投篮
+滑雪 ⛷️ huá xuě | 双手撑杆，弯膝左右滑
+举重 🏋️ jǔ zhòng | 费力提起杠铃，举过头顶
+打乒乓球 🏓 dǎ pīng pāng qiú | 抛起小球，贴着桌子挥拍
+打羽毛球 🏸 dǎ yǔ máo qiú | 抬头看高处，向上挥球拍
+跳绳 🪢 tiào shéng | 手腕画圈，脚尖轻轻跳
+拔河 🪢 bá hé | 抓紧长绳，一起往后拉
+射箭 🏹 shè jiàn | 一手举弓，一手拉弦再松开
+打棒球 ⚾ dǎ bàng qiú | 双手握棒，侧身挥一下
+打排球 🏐 dǎ pái qiú | 两臂并拢，把球垫起来
+保龄球 🎳 bǎo líng qiú | 弯腰把球滚出去，瓶子全倒
+滑冰 ⛸️ huá bīng | 张开手臂，轮流向两边滑
+攀岩 🧗 pān yán | 一手抓高处，一脚往上踩
+骑马 🏇 qí mǎ | 双手拉缰绳，身体一上一下
+拳击 🥊 quán jī | 拳头护住脸，对着空气出拳
+打鼓 🥁 dǎ gǔ | 双手拿小棒，咚咚敲起来
+弹钢琴 🎹 tán gāng qín | 十指在一排琴键上跳舞
+拉小提琴 🎻 lā xiǎo tí qín | 下巴夹住琴，一手来回拉
+弹吉他 🎸 tán jí tā | 怀里抱着琴，一手拨琴弦
+吹笛子 🪈 chuī dí zi | 横着举到嘴边，手指轮流按
+钓鱼 🎣 diào yú | 甩出长线，等一等再提竿
+荡秋千 @swing dàng qiū qiān | 两手抓着绳，前后晃一晃
+滑滑梯 🛝 huá huá tī | 手指爬上台阶，一路滑下来
+捉迷藏 🫣 zhuō mí cáng | 捂眼数几下，再四处找人
+堆雪人 ☃️ duī xuě rén | 叠两个大雪球，插上长鼻子
+吹泡泡 🫧 chuī pào pao | 蘸一蘸，对着小圈轻轻吹
+搭积木 🧱 dā jī mù | 把小方块一块块叠高
+拼拼图 🧩 pīn pīn tú | 小块转个方向，拼进空位
+扔飞盘 🥏 rēng fēi pán | 横着甩手，让圆盘飞出去
+转呼啦圈 ⭕ zhuàn hū lā quān | 双手比个大圈，扭动腰
+猜拳 ✊ cāi quán | 先出石头，再出剪刀和布
 `],["things","日常用品",`
-椅子 🪑 yǐ zi
-眼镜 👓 yǎn jìng
-帽子 🧢 mào zi
-雨伞 ☂️ yǔ sǎn
-书包 🎒 shū bāo
-鞋子 👟 xié zi
-袜子 🧦 wà zi
-手套 🧤 shǒu tào
-围巾 🧣 wéi jīn
-手表 ⌚ shǒu biǎo
-闹钟 ⏰ nào zhōng
-手机 📱 shǒu jī
-耳机 🎧 ěr jī
-电视机 📺 diàn shì jī
-照相机 📷 zhào xiàng jī
-剪刀 ✂️ jiǎn dāo
-扫把 🧹 sào bǎ
-钥匙 🔑 yào shi
-手电筒 🔦 shǒu diàn tǒng
-筷子 🥢 kuài zi
-勺子 🥄 sháo zi
-气球 🎈 qì qiú
-风筝 🪁 fēng zheng
-望远镜 🔭 wàng yuǎn jìng
+椅子 🪑 yǐ zi | 拉过来坐下，往后一靠
+眼镜 👓 yǎn jìng | 两手画圆，架在鼻梁上
+帽子 🧢 mào zi | 扣到头上，压一压前沿
+雨伞 ☂️ yǔ sǎn | 抖一抖撑开，举在头顶
+书包 🎒 shū bāo | 装进几本书，背到肩上
+鞋子 👟 xié zi | 脚伸进去，提一提后跟
+袜子 🧦 wà zi | 从脚尖套进去，拉到小腿
+手套 🧤 shǒu tào | 五根手指一根根套进去
+围巾 🧣 wéi jīn | 绕着脖子围上两圈
+手表 ⌚ shǒu biǎo | 扣在手腕上，抬手看时间
+闹钟 ⏰ nào zhōng | 叮铃铃响，伸手拍一下
+手机 📱 shǒu jī | 在手心滑几下，放到耳边
+耳机 🎧 ěr jī | 两边耳朵一扣，跟着音乐摇
+电视机 📺 diàn shì jī | 比个大方框，按遥控器换台
+照相机 📷 zhào xiàng jī | 对着眼睛，按一下咔嚓
+剪刀 ✂️ jiǎn dāo | 两根手指开开合合裁纸
+扫把 🧹 sào bǎ | 双手握长柄，把灰扫成一堆
+钥匙 🔑 yào shi | 插进锁孔，转一转开门
+手电筒 🔦 shǒu diàn tǒng | 握紧小圆筒，打开照来照去
+筷子 🥢 kuài zi | 伸出两根手指，夹起菜来
+勺子 🥄 sháo zi | 舀起一口汤，吹凉了再喝
+气球 🎈 qì qiú | 越吹越大，松手就飞走了
+风筝 🪁 fēng zheng | 仰头看天，手里的线越放越长
+望远镜 🔭 wàng yuǎn jìng | 双手握成筒，放在眼前看
+尺子 📏 chǐ zi | 沿着一条直边画线，量一量
+背心 🎽 bèi xīn | 套上衣服，露出两条胳膊
+口罩 😷 kǒu zhào | 挂住两边耳朵，盖住口鼻
+电风扇 🌀 diàn fēng shàn | 手指转圈，脑袋左右摆
+吹风机 @dryer chuī fēng jī | 一手拨头发，一手对着吹
+冰箱 @fridge bīng xiāng | 拉开大门，拿出冰块冻得抖
+电脑 💻 diàn nǎo | 打打键盘，点点鼠标
+铅笔 ✏️ qiān bǐ | 转着削出尖尖的笔头
+放大镜 🔍 fàng dà jìng | 举起小圆圈，凑近看蚂蚁
+锤子 🔨 chuí zi | 握着把手，咚咚敲钉子
+铃铛 🔔 líng dang | 拎起来晃一晃，叮当响
+枕头 🛏️ zhěn tou | 拍拍软垫，歪头枕上去
 `],["transport","交通工具",`
-小汽车 🚗 xiǎo qì chē
-公交车 🚌 gōng jiāo chē
-火车 🚂 huǒ chē
-高铁 🚄 gāo tiě
-地铁 🚇 dì tiě
-自行车 🚲 zì xíng chē
-摩托车 🏍️ mó tuō chē
-滑板车 🛴 huá bǎn chē
-警车 🚓 jǐng chē
-救护车 🚑 jiù hù chē
-消防车 🚒 xiāo fáng chē
-卡车 🚚 kǎ chē
-拖拉机 🚜 tuō lā jī
-赛车 🏎️ sài chē
-飞机 ✈️ fēi jī
-直升机 🚁 zhí shēng jī
-火箭 🚀 huǒ jiàn
-帆船 ⛵ fān chuán
-小船 🚣 xiǎo chuán
-轮船 🚢 lún chuán
-`]],p=ct.map(([t,e,a])=>({id:t,name:e,cards:a.trim().split(`
-`).map(r=>{let[i,d,...s]=r.split(" ");return{word:i,picture:d,pinyin:s,category:t}})}));p.unshift({id:"all",name:"大杂烩",cards:p.flatMap(t=>t.cards)});var W={all:'<img src="./logo.svg" alt="">',animals:`<path d="M46 15Q55 2 65 16Q81 13 79 30Q94 38 84 51Q91 67 74 70Q71 86 56 80Q45 92 34 80Q17 85 17 70Q0 64 10 51Q1 38 16 30Q15 14 31 16Q39 6 46 15Z" fill="#ff9552"/>
+小汽车 🚗 xiǎo qì chē | 转方向盘，按两下喇叭
+公交车 🚌 gōng jiāo chē | 上车刷卡，拉住吊环晃一晃
+火车 🚂 huǒ chē | 手肘画圈，咔嚓咔嚓往前开
+地铁 🚇 dì tiě | 往地下走，等两扇门打开
+自行车 🚲 zì xíng chē | 手握车把，两脚轮流蹬
+摩托车 🏍️ mó tuō chē | 戴上头盔，手腕拧油门
+滑板车 🛴 huá bǎn chē | 双手扶把，一脚往后蹬
+警车 🚓 jǐng chē | 手在头顶转，响着警笛追人
+救护车 🚑 jiù hù chē | 学警报声，把担架抬上车
+消防车 🚒 xiāo fáng chē | 拉出长长的水管，对着火喷
+卡车 🚚 kǎ chē | 往车后搬大箱子，再开走
+拖拉机 🚜 tuō lā jī | 握着方向盘，突突突地耕地
+赛车 🏎️ sài chē | 身子压低，飞快地拐弯
+飞机 ✈️ fēi jī | 双臂平举，斜着飞上天
+直升机 🚁 zhí shēng jī | 一只手在头顶转圈，直直升起
+火箭 🚀 huǒ jiàn | 双手合成尖顶，倒数后升空
+帆船 ⛵ fān chuán | 升起三角帆，吹口气往前走
+小船 🚣 xiǎo chuán | 坐着握双桨，一起向后划
+轮船 🚢 lún chuán | 拉响长笛，在海浪里起伏
+挖掘机 @excavator wā jué jī | 手臂当大铲子，挖土转身倒
+潜水艇 @submarine qián shuǐ tǐng | 双手慢慢下沉，伸出潜望镜
+飞碟 🛸 fēi dié | 比个扁圆盘，转着飞上天
+滑板 🛹 huá bǎn | 侧身张开手臂，一脚蹬地
+缆车 🚠 lǎn chē | 手指钩住一条线，滑上山顶
+`],["daily","生活动作",`
+洗澡 🛁 xǐ zǎo | 搓搓胳膊，再搓搓背
+睡觉 😴 shuì jiào | 双手合在脸旁，闭眼打呼噜
+刷牙 🪥 shuā yá | 咧开嘴刷上下两排牙
+洗脸 💦 xǐ liǎn | 捧起水往脸上拍
+洗手 🧼 xǐ shǒu | 搓出好多泡泡，再冲一冲
+梳头 💇 shū tóu | 从头顶往下慢慢梳
+扎辫子 🎀 zā biàn zi | 拢起长头发，绑上皮筋
+穿裤子 👖 chuān kù zi | 两脚分别套进去，往上一提
+系鞋带 👟 jì xié dài | 弯下腰，打个蝴蝶结
+叠被子 🛏️ dié bèi zi | 铺平一大块，对折再对折
+晾衣服 👕 liàng yī fu | 抖开衣服，挂到高高的杆上
+洗衣服 🧺 xǐ yī fu | 在盆里搓一搓，拧干水
+擦桌子 🧽 cā zhuō zi | 手按抹布，来回擦平面
+拖地 🪣 tuō dì | 双手握杆，在地上来回推
+倒垃圾 🗑️ dào lā jī | 扎好袋口，拎到桶边扔进去
+擦玻璃 🪟 cā bō li | 对着窗哈口气，再画圈擦
+洗碗 🍽️ xǐ wǎn | 一手转着碗，一手擦里面
+炒菜 🍳 chǎo cài | 一手端锅，一手拿铲子翻
+买东西 🛒 mǎi dōng xi | 推着购物车，挑选好再付钱
+切菜 🥬 qiē cài | 手掌竖起来，在空中切几下
+拧瓶盖 🍼 nǐng píng gài | 一手握瓶，另一手使劲转
+吹蜡烛 🕯️ chuī là zhú | 闭眼许个愿，鼓起嘴吹气
+浇花 🌷 jiāo huā | 拎起水壶，给小花喝水
+遛狗 🐕 liù gǒu | 牵着绳子，被小狗拉着走
+敲门 🚪 qiāo mén | 握拳敲三下，等人来开
+照镜子 🪞 zhào jìng zi | 对着手心，左看看右看看
+看书 📖 kàn shū | 双手捧着，一页一页翻
+写字 ✍️ xiě zì | 一手按住本子，一手握笔写
+举手 🙋 jǔ shǒu | 坐得直直的，一只手举高
+拍手 👏 pāi shǒu | 两个手掌跟着节奏碰一碰
+挥手 👋 huī shǒu | 笑着摆摆手，和大家道别
+敬礼 🫡 jìng lǐ | 站直了，把手举到眉毛旁
+鞠躬 🙇 jū gōng | 站直了，弯腰再慢慢起来
+拥抱 🫂 yōng bào | 张开双臂，把自己抱紧
+开礼物 🎁 kāi lǐ wù | 解开蝴蝶结，打开盒子惊喜笑
+过马路 🚦 guò mǎ lù | 停下看灯，左右看看再走
+`],["faces","表情秀",`
+哭 😭 kū | 撇着嘴，抹一抹眼泪
+大笑 😂 dà xiào | 捧着肚子，笑得弯下腰
+生气 😡 shēng qì | 叉着腰，瞪大眼睛跺跺脚
+害怕 😱 hài pà | 缩起肩膀，躲到手掌后面
+害羞 😊 hài xiū | 双手捂住脸，偷偷看一眼
+惊讶 😮 jīng yà | 眼睛睁大，嘴巴变成圆圈
+得意 😏 dé yì | 扬起下巴，给自己竖个大拇指
+发呆 😶 fā dāi | 托着下巴，盯住一个地方
+打哈欠 🥱 dǎ hā qian | 闭起眼睛，张大嘴伸懒腰
+打喷嚏 🤧 dǎ pēn tì | 吸口气，对着手肘啊嚏一声
+打嗝 😯 dǎ gé | 摸摸肚子，肩膀一抖一抖
+眨眼 😉 zhǎ yǎn | 一只眼睛闭一下再睁开
+皱眉 😠 zhòu méi | 两条眉毛往中间挤
+吐舌头 😛 tǔ shé tou | 张开嘴，舌尖伸出来
+扮鬼脸 🤪 bàn guǐ liǎn | 歪歪嘴，翻翻眼，逗人笑
+嘟嘴 😗 dū zuǐ | 嘴唇往前翘，像小鸭子
+点头 🙂 diǎn tóu | 下巴往下动，表示同意
+摇头 🙅 yáo tóu | 脸转向左边，再转向右边
+好冷 🥶 hǎo lěng | 抱住胳膊，牙齿直打架
+好热 🥵 hǎo rè | 擦擦额头的汗，给自己扇风
+肚子疼 😣 dù zi téng | 双手捂肚子，弯腰皱眉
+牙疼 😫 yá téng | 捂住一边脸，咬一下就皱眉
+好臭 🤢 hǎo chòu | 捏住鼻子，另一只手直扇
+捂耳朵 🙉 wǔ ěr duo | 听到巨响，两手盖住耳朵
+`],["roles","猜角色",`
+医生 🩺 yī shēng | 挂上听诊器，听听心跳
+老师 🧑‍🏫 lǎo shī | 在黑板写字，点同学回答
+消防员 🧑‍🚒 xiāo fáng yuán | 戴好头盔，抱起水管灭火
+交警 👮 jiāo jǐng | 伸手让车停，再挥手放行
+理发师 💈 lǐ fà shī | 一手拿梳子，一手比剪刀
+厨师 🧑‍🍳 chú shī | 戴上高白帽，颠锅尝一口
+魔术师 🎩 mó shù shī | 敲敲帽子，变出一只兔子
+小丑 🤡 xiǎo chǒu | 戴上圆鼻子，抛接三个球
+机器人 🤖 jī qì rén | 手臂弯成直角，一顿一顿走
+小宝宝 👶 xiǎo bǎo bao | 握起小拳头，抱着奶瓶喝
+宇航员 🧑‍🚀 yǔ háng yuán | 戴个圆头盔，慢慢飘着走
+快递员 📦 kuài dì yuán | 抱箱子敲门，请人签收
+牙医 🦷 yá yī | 请人张大嘴，一颗颗数牙
+农民 🧑‍🌾 nóng mín | 弯腰插秧，边插边往后退
+画家 🧑‍🎨 huà jiā | 一手托颜料，一手在空中画
+指挥家 🎼 zhǐ huī jiā | 挥动小棒，让乐队一起演奏
+裁判 🏁 cái pàn | 吹响哨子，举起一张红牌
+海盗 🏴‍☠️ hǎi dào | 遮住一只眼，另一手弯成钩
+国王 🤴 guó wáng | 戴上王冠，举着宝杖下命令
+公主 👸 gōng zhǔ | 提起长裙，轻轻屈膝行礼
+巫婆 🧙‍♀️ wū pó | 戴尖帽子，骑着扫把飞
+美人鱼 🧜‍♀️ měi rén yú | 梳梳长发，摆动大鱼尾
+大力士 💪 dà lì shì | 秀出肌肉，轻松举起大石头
+侦探 🕵️ zhēn tàn | 拿着放大镜，弯腰找脚印
+`]],g=bt.map(([t,e,i])=>({id:t,name:e,cards:i.trim().split(`
+`).map(o=>{let[a,c]=o.split(" | "),[l,p,...d]=a.split(" ");return{word:l,picture:p,pinyin:d,cue:c,category:t}})}));g.unshift({id:"all",name:"大杂烩",cards:g.flatMap(t=>t.cards)});var X={all:'<img src="./logo.svg" alt="">',animals:`<path d="M46 15Q55 2 65 16Q81 13 79 30Q94 38 84 51Q91 67 74 70Q71 86 56 80Q45 92 34 80Q17 85 17 70Q0 64 10 51Q1 38 16 30Q15 14 31 16Q39 6 46 15Z" fill="#ff9552"/>
     <circle cx="26" cy="36" r="10" fill="#ffd467"/><circle cx="69" cy="36" r="10" fill="#ffd467"/>
     <path d="M19 53Q19 25 48 25Q75 25 76 53Q76 75 48 75Q19 75 19 53Z" fill="#ffda68"/>
     <g fill="#ff9b75" stroke="none"><ellipse cx="28" cy="56" rx="6" ry="4"/><ellipse cx="67" cy="56" rx="6" ry="4"/></g>
@@ -157,13 +308,77 @@
     <path d="M26 68h.1M69 68h.1" stroke="#fff" stroke-width="7"/>
     <path d="M88 51H81Q76 51 76 55Q76 60 81 60H88" fill="#ffdf75" stroke-width="3.5"/>
     <path d="M8 52h5M37 51h5" stroke-width="3.5"/>
-    </g>`};function Q(t){return t==="all"?W.all:`<svg aria-hidden="true" viewBox="0 0 96 88" fill="none" stroke="#26253f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">${W[t]}</svg>`}var dt={expand:'<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>',shrink:'<path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>',help:'<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5.2 2.1Q12 12.3 12 13.5M12 17h.01"/>',volume:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9q3 3 0 6M19 5q6 7 0 14"/>',muted:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9l6 6m0-6-6 6"/>',cards:'<path d="M5 17 3 6q-.3-2 2-2.5L14 2"/><rect x="8" y="6" width="13" height="16" rx="2" transform="rotate(8 14 14)"/><path d="m13 13 2-2 2 2-2 3Z" fill="currentColor"/>',time:'<circle cx="12" cy="13.5" r="8.5"/><path d="M12 9v5l3 1M10 2h4M18 7l2-2"/>',play:'<path d="M6 4.8Q6 2.7 8 3.8L20 11Q21.5 12 20 13L8 20.2Q6 21.3 6 19.2Z" fill="currentColor"/>',check:'<path d="m4 12 5 5L20 6" stroke-width="3.4"/>',close:'<path d="m6 6 12 12M6 18 18 6"/>',back:'<path d="M20 12H4m6-7-7 7 7 7"/>',undo:'<path d="M10 5 4 10l6 5M5 10h9q7 0 7 9"/>',pause:'<path d="M8 5v14m8-14v14" stroke-width="4.8"/>',skip:'<path d="m4 6 6 6-6 6m9-12 6 6-6 6" stroke-width="3"/>',again:'<path d="M4 10a8 8 0 1 1 1 7M3 4l1 6 6-1"/>'},o=t=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">${dt[t]}</svg>`;function D(t,e=[],a=Math.random){let r=t.filter(c=>!e.includes(c)),i=t.filter(c=>e.includes(c));function d(c){for(let h=c.length-1;h>0;h--){let q=Math.floor(a()*(h+1));[c[h],c[q]]=[c[q],c[h]]}return c}let s=[...d(r),...d(i)];if(s.length>1&&s[0]===e.at(-1)){let c=1+Math.floor(a()*(s.length-1));[s[0],s[c]]=[s[c],s[0]]}return s}var L=class{constructor(e,a){this.deck=e,this.seconds=a,this.remaining=a*1e3,this.history=[],this.state="ready"}get card(){return this.deck[this.history.length]}get score(){return this.history.filter(e=>e.right).length}resume(e){this.state!=="ready"&&this.state!=="paused"||(this.state="playing",this.deadline=e+this.remaining)}tick(e){this.state!=="playing"||!this.seconds||(this.remaining=Math.max(0,this.deadline-e),this.remaining===0&&this.finish("timeout"))}pause(e){this.tick(e),this.state==="playing"&&(this.state="paused")}answer(e,a){this.tick(a),this.state==="playing"&&(this.history.push({card:this.card,right:e}),this.card||this.finish("empty"))}undo(e){this.tick(e),this.state==="playing"&&this.history.pop()}revise(e){this.state!=="finished"||!this.history[e]||(this.history[e].right=!this.history[e].right)}finish(e="manual"){this.state="finished",this.reason=e}};var{release:ut="dev",version:T}=document.documentElement.dataset,ht="serviceWorker"in navigator&&window.isSecureContext,f=ht?navigator.serviceWorker:null,k=!1,H;function J(){return!f||!T?"":`<div class="updates">
-    <span role="status" id="version">版本 ${T}</span>
+    </g>`,daily:`<g transform="rotate(-6 48 44)">
+    <rect x="63" y="11" width="12" height="31" rx="3" fill="#ffb75f"/>
+    <rect x="16" y="32" width="64" height="47" rx="6" fill="#ffe387"/>
+    <path d="M10 34 42 9Q48 4 54 9L86 34Q94 42 86 47Q82 49 77 45L48 22 19 45Q13 50 8 45Q4 39 10 34Z" fill="#ff7864"/>
+    <path d="M28 79V58a10 10 0 0 1 20 0v21Z" fill="#79bcff"/>
+    <rect x="56" y="49" width="15" height="15" rx="4" fill="#fffef6" stroke-width="3.5"/>
+    <path d="M41 66h.2" stroke-width="4"/>
+    </g>`,faces:`<g transform="rotate(9 48 44)">
+    <circle cx="48" cy="44" r="37" fill="#ffda5c"/>
+    <path d="M24 29Q28 21 37 19" stroke="#fff3bf" stroke-width="5"/>
+    <path d="M34 36v6M58 38q6-8 11 0" stroke-width="5.5"/>
+    <g stroke="none" fill="#ff916a"><ellipse cx="25" cy="50" rx="7" ry="5"/><ellipse cx="72" cy="50" rx="7" ry="5"/></g>
+    <path d="M35 51Q47 55 61 51Q58 67 48 67Q38 67 35 51Z" fill="#ff7765" stroke-width="4"/>
+    </g>`,roles:`<g transform="rotate(-9 48 44)">
+    <path d="M25 69 19 24Q19 18 26 18H69Q77 18 76 26L70 69" fill="#9985fc"/>
+    <path d="M22 47Q46 54 73 47L71 65H24Z" fill="#ff826d"/>
+    <path d="M12 58Q48 68 84 58Q91 57 89 64Q86 77 48 77Q10 77 7 64Q5 57 12 58Z" fill="#b3a8ff"/>
+    <path d="m73 5 6 12 13 2-10 10 2 13-12-7-12 6 3-13-9-10 13-1Z" fill="#ffde64" stroke-width="4"/>
+    <path d="M34 30v8" stroke="#ded9ff" stroke-width="6"/>
+    </g>`,submarine:`<g stroke-width="3.5">
+    <path d="M44 25V15q0-8 7-8h12v9H53v9" fill="#76c9f9"/>
+    <rect x="31" y="22" width="31" height="19" rx="7" fill="#fb8747"/>
+    <path d="M20 51 7 39q-3-1-3 4v22q0 4 4 2l12-11" fill="#ff7564"/>
+    <rect x="14" y="33" width="77" height="42" rx="21" fill="#ffda57"/>
+    <path d="M20 62q6 11 18 11h30q13 0 18-11" stroke="none" fill="#ffa842"/>
+    <path d="M26 43q4-4 11-4" stroke="#fff9df"/>
+    <g fill="#66bef4"><circle cx="39" cy="54" r="8"/><circle cx="66" cy="54" r="8"/></g>
+    <path d="M36 53l2-2m25 2 2-2" stroke="white" stroke-width="3"/>
+    <g fill="#adeaff" stroke="#3b92d5" stroke-width="2"><circle cx="76" cy="24" r="3"/><circle cx="86" cy="11" r="5"/></g>
+  </g>`,excavator:`<g stroke-width="3.5">
+    <path d="M42 48 59 12Q62 6 68 11L89 38 83 47 66 25 57 53" fill="#ffb631"/>
+    <path d="M83 39 69 53 59 50Q61 69 80 61Q92 55 89 41Z" fill="#7885a0"/>
+    <circle cx="64" cy="16" r="2" fill="#fff3bc"/>
+    <path d="M19 50V25Q19 20 25 20H40Q45 20 46 26L50 52" fill="#9ddffe"/>
+    <path d="M25 32v6" stroke="white"/>
+    <rect x="6" y="45" width="51" height="18" rx="5" fill="#ffcd41"/>
+    <path d="M15 54h9"/>
+    <rect x="5" y="62" width="57" height="19" rx="9.5" fill="#5f6985"/>
+    <g fill="#c9d7e6" stroke="none"><circle cx="16" cy="71.5" r="4.5"/><circle cx="33" cy="71.5" r="4.5"/><circle cx="50" cy="71.5" r="4.5"/></g>
+  </g>`,swing:`<g stroke-width="3.5">
+    <path d="M8 77 22 12H74L88 77" stroke-width="10"/>
+    <path d="M8 77 22 12H74L88 77" stroke="#78c0fe" stroke-width="4"/>
+    <path d="M33 17 29 59M62 17 65 59" stroke="#755226" stroke-width="4"/>
+    <rect x="13" y="6" width="70" height="12" rx="6" fill="#ffbb56"/>
+    <rect x="23" y="56" width="48" height="11" rx="4" fill="#ff7e6b"/>
+    <path d="M24 71q21 9 46 0" stroke="#71bf8c" stroke-width="4"/>
+  </g>`,fridge:`<g stroke-width="3.5">
+    <path d="M30 78v4m36-4v4" stroke-width="7"/>
+    <rect x="20" y="6" width="56" height="72" rx="8" fill="#8de2d1"/>
+    <path d="M20 34h56M30 19v7m0 17v12"/>
+    <path d="M36 13h25" stroke="#d6fff1"/>
+    <rect x="51" y="44" width="16" height="20" rx="2" fill="#fff9e0" transform="rotate(10 59 54)" stroke-width="2"/>
+    <circle cx="60" cy="46" r="3.5" fill="#fd7261" stroke-width="2"/>
+    <path d="M55 54h7m-7 4h4" stroke-width="2"/>
+  </g>`,dryer:`<g transform="rotate(-9 48 44)" stroke-width="3.5">
+    <rect x="18" y="34" width="17" height="44" rx="7" fill="#ffa9a1"/>
+    <path d="M34 57h3v9h-3z" fill="#ffda68"/>
+    <path d="M27 12Q6 12 6 33Q6 54 28 54L64 46V20Z" fill="#ff7965"/>
+    <path d="M60 21h10v24H60Z" fill="#fff8df"/>
+    <path d="M18 23q5-5 12-4" stroke="#ffd2bb"/>
+    <path d="M78 23l10-4m-10 14h13M78 43l10 4" stroke="#4394ed" stroke-width="4.5"/>
+  </g>`};function $(t){return t==="all"?X.all:`<svg aria-hidden="true" viewBox="0 0 96 88" fill="none" stroke="#26253f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">${X[t]}</svg>`}var A=t=>t.startsWith("@")?$(t.slice(1)):t,wt={bulb:'<path d="M9 18c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9ZM10 22h4M12 18v-6m-3-2 3 2 3-2"/>',share:'<path d="M12 15V2m-4 4 4-4 4 4M6 9H5q-2 0-2 2v9q0 2 2 2h14q2 0 2-2v-9q0-2-2-2h-1"/>',expand:'<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>',shrink:'<path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>',help:'<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5.2 2.1Q12 12.3 12 13.5M12 17h.01"/>',volume:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9q3 3 0 6M19 5q6 7 0 14"/>',muted:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9l6 6m0-6-6 6"/>',cards:'<path d="M5 17 3 6q-.3-2 2-2.5L14 2"/><rect x="8" y="6" width="13" height="16" rx="2" transform="rotate(8 14 14)"/><path d="m13 13 2-2 2 2-2 3Z" fill="currentColor"/>',time:'<circle cx="12" cy="13.5" r="8.5"/><path d="M12 9v5l3 1M10 2h4M18 7l2-2"/>',play:'<path d="M6 4.8Q6 2.7 8 3.8L20 11Q21.5 12 20 13L8 20.2Q6 21.3 6 19.2Z" fill="currentColor"/>',check:'<path d="m4 12 5 5L20 6" stroke-width="3.4"/>',close:'<path d="m6 6 12 12M6 18 18 6"/>',back:'<path d="M20 12H4m6-7-7 7 7 7"/>',undo:'<path d="M10 5 4 10l6 5M5 10h9q7 0 7 9"/>',pause:'<path d="M8 5v14m8-14v14" stroke-width="4.8"/>',skip:'<path d="m4 6 6 6-6 6m9-12 6 6-6 6" stroke-width="3"/>',again:'<path d="M4 10a8 8 0 1 1 1 7M3 4l1 6 6-1"/>'},r=t=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">${wt[t]}</svg>`;function Y(t,e){if(!Array.isArray(e))return new Set;let i=new Set(t.map(o=>o.word));return new Set(e.filter(o=>i.has(o)))}function _(t,e=new Set,i=Math.random){let o=t.filter(s=>!e.has(s.word)),a=new Map(t.map(s=>[s.word,s])),c=[...e].map(s=>a.get(s)).filter(Boolean);function l(s){for(let h=s.length-1;h>0;h--){let L=Math.floor(i()*(h+1));[s[h],s[L]]=[s[L],s[h]]}return s}let p=l(o),d=Math.max(1,Math.floor(c.length/5));for(let s=0;s<c.length;s+=d)p.push(...l(c.slice(s,s+d)));return p}var S=class{constructor(e,i){this.deck=e,this.seconds=i,this.remaining=i*1e3,this.history=[],this.state="ready"}get card(){return this.deck[this.history.length]}get score(){return this.history.filter(e=>e.right).length}resume(e){this.state!=="ready"&&this.state!=="paused"||(this.state="playing",this.deadline=e+this.remaining)}tick(e){this.state!=="playing"||!this.seconds||(this.remaining=Math.max(0,this.deadline-e),this.remaining===0&&this.finish("timeout"))}pause(e){this.tick(e),this.state==="playing"&&(this.state="paused")}answer(e,i){this.tick(i),this.state==="playing"&&(this.history.push({card:this.card,right:e}),this.card||this.finish("empty"))}undo(e){this.tick(e),this.state==="playing"&&this.history.pop()}revise(e){this.state!=="finished"||!this.history[e]||(this.history[e].right=!this.history[e].right)}finish(e="manual"){this.state="finished",this.reason=e}};var{release:kt="dev",version:B}=document.documentElement.dataset,vt="serviceWorker"in navigator&&window.isSecureContext,m=vt?navigator.serviceWorker:null,x=!1,T;function tt(){return!m||!B?"":`<div class="updates">
+    <span role="status" id="version">版本 ${B}</span>
     <button type="button" data-do="update">检查更新</button>
-  </div>`}function w(){!k||document.hidden||document.querySelector("dialog[open]")||!document.querySelector("#app.home")||(k=!1,window.location.reload())}function j(t,e=!1){let a=document.querySelector("#version");a&&(a.textContent=t,document.querySelector('[data-do="update"]').disabled=e)}function E(){f.controller?.postMessage("get-release")}async function pt(){let t=await f.getRegistration();if(!t)throw new Error("尚未注册");t.installing||await t.update();let e=t.installing||t.waiting;e&&await new Promise((a,r)=>{let i=()=>{e.state==="activated"&&a(),e.state==="redundant"&&r(new Error("下载未完成"))};e.addEventListener("statechange",i),i()})}async function C(t=!1){if(!(k||document.hidden)){t&&j("正在检查…",!0);try{H??=pt().finally(()=>{H=null}),await H,t&&!k&&j(`已是最新版本 ${T}`),E()}catch{t&&!k&&j("暂时无法更新，请稍后再试")}}}function P(){if(!f)return;f.addEventListener("message",e=>{e.source!==f.controller||!e.data?.release||e.data.release===ut||(k=!0,j("新版已就绪，返回首页后更新",!0),w())}),f.addEventListener("controllerchange",E),f.register("./sw.js",{updateViaCache:"none"}).then(e=>{E(),e.active&&!e.installing&&C()}).catch(()=>{});let t=()=>{document.hidden||(w(),E(),C())};document.addEventListener("visibilitychange",t),window.addEventListener("online",t),window.addEventListener("pageshow",e=>{e.persisted&&t()}),document.querySelector('[data-do="update"]')?.addEventListener("click",()=>C(!0)),document.querySelectorAll("dialog").forEach(e=>e.addEventListener("close",w))}var Z=document.querySelector("#app"),Y=document.querySelector("#help"),_="family-playbox.charades.v1",tt=[0,60,90,120],l=p[0],u=0,m=!0,n,g,et,y,$=0,A=new Map;try{let t=JSON.parse(localStorage.getItem(_));l=p.find(e=>e.id===t?.topic)||l,tt.includes(t?.seconds)&&(u=t.seconds),m=t?.sound!==!1}catch{}function G(){try{localStorage.setItem(_,JSON.stringify({topic:l.id,seconds:u,sound:m}))}catch{}}function x(t){if(m)try{g??=new AudioContext,g.state==="suspended"&&g.resume();let[e,a,r]={yes:[560,1080,.14],skip:[430,245,.1],tap:[530,680,.07],tick:[640,640,.075],finish:[800,310,.5]}[t],i=g.createOscillator(),d=g.createGain();i.connect(d).connect(g.destination);let s=g.currentTime;i.frequency.setValueAtTime(e,s),i.frequency.exponentialRampToValueAtTime(a,s+r),d.gain.setValueAtTime(0,s),d.gain.linearRampToValueAtTime(.1,s+.009),d.gain.exponentialRampToValueAtTime(1e-4,s+r),i.start(s),i.stop(s+r)}catch{}}async function ft(){if(!(!navigator.wakeLock||y))try{let t=await navigator.wakeLock.request("screen");if(n?.state!=="playing"||y)return await t.release();y=t,t.addEventListener("release",()=>{y===t&&(y=null)})}catch{}}function B(){clearInterval(et),y?.release().catch(()=>{}),y=null}function M(t,e){Z.className=t,Z.innerHTML=e,window.scrollTo(0,0)}var R=t=>t?t+" 秒":"不限时",N=()=>`<button class="round-button" data-do="sound" aria-label="${m?"关闭音效":"打开音效"}">${o(m?"volume":"muted")}</button>`,V=()=>!!(document.fullscreenElement||document.webkitFullscreenElement),U=()=>document.fullscreenEnabled||document.webkitFullscreenEnabled;function z(){let t=V();if(!t&&(matchMedia("(display-mode: fullscreen)").matches||!U()&&(navigator.standalone||matchMedia("(display-mode: standalone)").matches)))return"";let e=t?"退出全屏":"全屏";return`<button class="round-button" data-do="fullscreen" title="${e}" aria-label="${e}">${o(t?"shrink":"expand")}</button>`}function K(){n?.state==="playing"&&O(),document.querySelector("#fullscreen-help").showModal()}async function mt(){let t=document.documentElement;try{V()?await(document.exitFullscreen||document.webkitExitFullscreen).call(document):U()?t.requestFullscreen?await t.requestFullscreen({navigationUI:"hide"}):await t.webkitRequestFullscreen():K()}catch{V()||K()}}function nt(){Z.querySelector('[data-do="fullscreen"]')?.replaceWith(document.createRange().createContextualFragment(z()))}document.addEventListener("fullscreenchange",nt);document.addEventListener("webkitfullscreenchange",nt);var at=()=>`<div class="tools">${N()}${z()}</div>`,it=()=>`<header><button data-do="home" class="plain">${o("back")}返回</button>${at()}</header>`,st=()=>`<span class="details">${l.name} · ${R(u)}</span>`;function ot(){B(),n=null,M("home",`
+  </div>`}function q(){!x||document.hidden||document.querySelector("dialog[open]")||!document.querySelector("#app.home")||(x=!1,window.location.reload())}function E(t,e=!1){let i=document.querySelector("#version");i&&(i.textContent=t,document.querySelector('[data-do="update"]').disabled=e)}function H(){m.controller?.postMessage("get-release")}async function xt(){let t=await m.getRegistration();if(!t)throw new Error("尚未注册");t.installing||await t.update();let e=t.installing||t.waiting;e&&await new Promise((i,o)=>{let a=()=>{e.state==="activated"&&i(),e.state==="redundant"&&o(new Error("下载未完成"))};e.addEventListener("statechange",a),a()})}async function V(t=!1){if(!(x||document.hidden)){t&&E("正在检查…",!0);try{T??=xt().finally(()=>{T=null}),await T,t&&!x&&E(`已是最新版本 ${B}`),H()}catch{t&&!x&&E("暂时无法更新，请稍后再试")}}}function et(){if(!m)return;m.addEventListener("message",e=>{e.source!==m.controller||!e.data?.release||e.data.release===kt||(x=!0,E("新版已就绪，返回首页后更新",!0),q())}),m.addEventListener("controllerchange",H),m.register("./sw.js",{updateViaCache:"none"}).then(e=>{H(),e.active&&!e.installing&&V()}).catch(()=>{});let t=()=>{document.hidden||(q(),H(),V())};document.addEventListener("visibilitychange",t),window.addEventListener("online",t),window.addEventListener("pageshow",e=>{e.persisted&&t()}),document.querySelector('[data-do="update"]')?.addEventListener("click",()=>V(!0)),document.querySelectorAll("dialog").forEach(e=>e.addEventListener("close",q))}function nt({userAgent:t,maxTouchPoints:e}){let i=/iPad/.test(t)||/Macintosh/.test(t)&&e>1,o=i||/iPhone|iPod/.test(t),a=/Android/.test(t),c=/MicroMessenger|QQ\/|Weibo|DingTalk|; wv\)/i.test(t),l=`<span class="share-icon">${r("share")} 分享</span>`,p=(d,...s)=>`
+    <p class="platform">${d}</p>
+    <ol>${s.map(h=>`<li>${h}</li>`).join("")}</ol>
+    <p class="install-note">以后点主屏幕上的「家庭游乐盒」就能玩。</p>`;if(c&&(o||a))return p("应用内浏览器","点右上角的菜单，选「在浏览器中打开」。",o?"在浏览器中点"+l+"，选「添加到主屏幕」，再点「添加」。":"在浏览器菜单中选「添加到主屏幕」或「安装应用」，按提示确认。");if(o){let d=i?"iPad":"iPhone",s=/CriOS\//.test(t),h=/Version\/.+Safari\//.test(t)&&!/FxiOS|EdgiOS|OPiOS/.test(t),L=s?d+" · Chrome":h?d+" · Safari":d,yt=s?`点地址栏旁的${l} 按钮。`:h?`点工具栏的${l}。没看到时，先打开页面菜单，再点「共享」。`:`在浏览器工具栏或菜单中找到${l}，点一下。`;return p(L,yt,"下滑，点「添加到主屏幕」。","如有「作为网页 App 打开」选项，先开启它，再点「添加」。")}return a&&/Chrome\//.test(t)&&!/EdgA|SamsungBrowser|OPR|UCBrowser|MiuiBrowser/.test(t)?p("安卓 · Chrome","点地址栏旁的「⋮」菜单。","选「安装并创建快捷方式」，再点「安装」。有些版本显示「添加到主屏幕」或「安装应用」。","按屏幕提示确认安装。"):p(a?"安卓浏览器":"在手机上打开","打开浏览器的菜单或分享面板。","找到「添加到主屏幕」或「安装应用」，按照提示确认。")}var F=document.querySelector("#app"),st=document.querySelector("#help"),ot="family-playbox.charades.v1",N="family-playbox.charades.seen.v1",rt=[0,60,90,120],f=g[0],u=0,y=!0,n,b,lt,w,Q=0,M=new Set;document.addEventListener("pointerdown",()=>document.documentElement.classList.add("pointer-input"),!0);document.addEventListener("keydown",()=>document.documentElement.classList.remove("pointer-input"),!0);try{let t=JSON.parse(localStorage.getItem(ot));f=g.find(e=>e.id===t?.topic)||f,rt.includes(t?.seconds)&&(u=t.seconds),y=t?.sound!==!1}catch{}function ct(){try{M=Y(g[0].cards,JSON.parse(localStorage.getItem(N)))}catch{}}ct();window.addEventListener("storage",t=>{t.key!==N&&t.key!==null||(ct(),n||(document.querySelector("#count").textContent=W()))});function Mt(){M.delete(n.card.word),M.add(n.card.word);try{localStorage.setItem(N,JSON.stringify([...M]))}catch{}}function W(){let t=f.cards.length,e=f.cards.filter(i=>!M.has(i.word)).length;return e===t?`共 ${t} 题`:`共 ${t} 题 · ${e?e+" 题未玩":"已玩遍"}`}function it(){try{localStorage.setItem(ot,JSON.stringify({topic:f.id,seconds:u,sound:y}))}catch{}}function j(t){if(y)try{b??=new AudioContext,b.state==="suspended"&&b.resume();let[e,i,o]={yes:[560,1080,.14],skip:[430,245,.1],tap:[530,680,.07],tick:[640,640,.075],finish:[800,310,.5]}[t],a=b.createOscillator(),c=b.createGain();a.connect(c).connect(b.destination);let l=b.currentTime;a.frequency.setValueAtTime(e,l),a.frequency.exponentialRampToValueAtTime(i,l+o),c.gain.setValueAtTime(0,l),c.gain.linearRampToValueAtTime(.1,l+.009),c.gain.exponentialRampToValueAtTime(1e-4,l+o),a.start(l),a.stop(l+o)}catch{}}async function $t(){if(!(!navigator.wakeLock||w))try{let t=await navigator.wakeLock.request("screen");if(n?.state!=="playing"||w)return await t.release();w=t,t.addEventListener("release",()=>{w===t&&(w=null)})}catch{}}function U(){clearInterval(lt),w?.release().catch(()=>{}),w=null}function z(t,e){F.className=t,F.innerHTML=e,window.scrollTo(0,0)}var J=t=>t?t+" 秒":"不限时",D=()=>`<button class="round-button" data-do="sound" aria-label="${y?"关闭音效":"打开音效"}">${r(y?"volume":"muted")}</button>`,I=()=>!!(document.fullscreenElement||document.webkitFullscreenElement),G=()=>document.fullscreenEnabled||document.webkitFullscreenEnabled,qt=()=>navigator.standalone||matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches;function Z(){let t=I();if(!t&&(matchMedia("(display-mode: fullscreen)").matches||!G()&&(navigator.standalone||matchMedia("(display-mode: standalone)").matches)))return"";let e=t?"退出全屏":"全屏";return`<button class="round-button" data-do="fullscreen" title="${e}" aria-label="${e}">${r(t?"shrink":"expand")}</button>`}function O(){n?.state==="playing"&&K(),document.querySelector("#install-guide").innerHTML=nt(navigator),document.querySelector("#fullscreen-help").showModal()}async function Qt(){let t=document.documentElement;try{I()?await(document.exitFullscreen||document.webkitExitFullscreen).call(document):G()?t.requestFullscreen?await t.requestFullscreen({navigationUI:"hide"}):await t.webkitRequestFullscreen():O()}catch{I()||O()}}function dt(){F.querySelector('[data-do="fullscreen"]')?.replaceWith(document.createRange().createContextualFragment(Z()))}document.addEventListener("fullscreenchange",dt);document.addEventListener("webkitfullscreenchange",dt);var ht=()=>`<div class="tools">${D()}${Z()}</div>`,ut=()=>`<header><button data-do="home" class="plain">${r("back")}返回</button>${ht()}</header>`,ft=()=>`<span class="details">${f.name} · ${J(u)}</span>`;function pt(){U(),n=null,z("home",`
     <header>
       <div class="brand"><img src="./logo.svg" alt="">家庭游乐盒</div>
-      <div class="tools">${N()}${z()}<button class="plain help-button" data-do="help" aria-label="玩法">${o("help")}玩法</button></div>
+      <div class="tools">${D()}${Z()}<button class="plain help-button" data-do="help" aria-label="玩法">${r("help")}玩法</button></div>
     </header>
     <div class="hero">
       <img src="${document.querySelector("#banner-image")?.href||"./bunny.svg"}" alt="">
@@ -171,93 +386,95 @@
     </div>
     <section aria-labelledby="category">
       <div class="section-title">
-        <h2 id="category">${o("cards")}选择题库</h2>
-        <span id="count">共 ${l.cards.length} 题</span>
+        <h2 id="category">${r("cards")}选择题库</h2>
+        <span id="count" aria-live="polite">${W()}</span>
       </div>
       <div class="topics" role="group" aria-labelledby="category">
-        ${p.map(t=>`<button class="topic" data-do="topic" data-id="${t.id}" aria-pressed="${l===t}">
-          <span class="badge">${o("check")}</span>
-          <span class="art">${Q(t.id)}</span>${t.name}</button>`).join("")}
+        ${g.map(t=>`<button class="topic" data-do="topic" data-id="${t.id}" aria-pressed="${f===t}">
+          <span class="badge">${r("check")}</span>
+          <span class="art">${$(t.id)}</span>${t.name}</button>`).join("")}
       </div>
     </section>
     <section aria-labelledby="duration">
-      <div class="section-title"><h2 id="duration">${o("time")}每轮时长</h2></div>
+      <div class="section-title"><h2 id="duration">${r("time")}每轮时长</h2></div>
       <div class="durations" role="group" aria-labelledby="duration">
-        ${tt.map(t=>`<button data-do="time" data-id="${t}" aria-pressed="${t===u}">${R(t)}</button>`).join("")}
+        ${rt.map(t=>`<button data-do="time" data-id="${t}" aria-pressed="${t===u}">${J(t)}</button>`).join("")}
       </div>
     </section>
-    <button class="primary start" data-do="ready">${o("play")}开始游戏</button>
-  `),w()}Y.innerHTML=`
-  <div class="section-title"><h2 id="help-title">怎么玩？</h2><button class="round-button" data-do="close" aria-label="关闭">${o("close")}</button></div>
+    <button class="primary start" data-do="ready">${r("play")}开始游戏</button>
+  `),q()}st.innerHTML=`
+  <div class="section-title"><h2 id="help-title" tabindex="-1" autofocus>怎么玩？</h2><button class="round-button" data-do="close" aria-label="关闭">${r("close")}</button></div>
   <ol>
     <li><b>一个人看题</b>拿手机的人负责比划，其他人来猜。屏幕朝自己，藏好答案。</li>
     <li><b>用动作演出来</b>可以模仿声音，别说出题目里的字。要用双手？点题卡藏起答案，再把手机放桌上。</li>
     <li><b>猜对就得一分</b>点「猜对了」或「跳过」。点错可撤回，结束后也能在回顾里改分。</li>
-    <li><b>换个人接着玩</b>时间到了或题卡用完会自动结算。也可以点暂停，提前结束。</li>
+    <li><b>换个人接着玩</b>时间到或题卡用完会结算，也能暂停后提前结束。下次优先出没看过的题。</li>
   </ol>
-  ${J()}
+  ${qt()?"":`<button class="install-button" data-do="install">${r("share")}添加到主屏幕</button>`}
+  ${tt()}
   <button class="primary" data-do="close">知道啦</button>
-`;function gt(){let t=A.get(l.id)||[];$=0,n=new L(D(l.cards,t),u),M("interlude",`
-    ${it()}
+`;function jt(){Q=0,n=new S(_(f.cards,M),u),z("interlude",`
+    ${ut()}
     <div class="center">
-      <div class="big-art">${Q(l.id)}</div>
-      ${st()}
+      <div class="big-art">${$(f.id)}</div>
+      ${ft()}
       <h1>轮到谁比划？</h1>
       <p>把手机交给比划的人<br>屏幕朝自己，别让猜的人看到哦</p>
     </div>
-    <button class="primary" data-do="resume">${o("play")}准备好了，看题</button>
-  `)}function yt(){let t=A.get(l.id)||[];t.length===l.cards.length&&(t.length=0),t.includes(n.card)||t.push(n.card),A.set(l.id,t)}var v=!1,b=!1;function F(t=""){!v&&!b&&(yt(),b=!0);let{word:e,picture:a,pinyin:r,category:i}=n.card,d=document.querySelector(".card"),s=`
-    <span class="tag">${p.find(h=>h.id===i).name}</span>
-    <span class="picture" aria-hidden="true">${a}</span>
+    <button class="primary" data-do="resume">${r("play")}准备好了，看题</button>
+  `)}var v=!1,k=!1;function P(t=""){!v&&!k&&(Mt(),k=!0);let{word:e,picture:i,pinyin:o,category:a,cue:c}=n.card,l=document.querySelector(".card"),p=`
+    <span class="tag">${g.find(s=>s.id===a).name}</span>
+    <span class="picture" aria-hidden="true">${A(i)}</span>
     <span class="word" style="--size:${Math.min(22,78/e.length)}cqw">
-      ${[...e].map((h,q)=>`<span><small>${r[q]}</small>${h}</span>`).join("")}
+      ${[...e].map((s,h)=>`<span><small>${o[h]}</small>${s}</span>`).join("")}
     </span>
+    <span class="cue">${r("bulb")}${c}</span>
     <span class="hint">轻点题卡藏起答案</span>
-  `,c=`
+  `,d=`
     <span class="tag">第 ${n.history.length+1} 题</span>
     <span class="mystery">?</span>
-    <span>${b?"答案藏好啦":"准备下一题"}</span>
-    <span class="hint">${b?"轻点再看一次":"拿起手机，轻点看题"}</span>
-  `;d.classList.toggle("covered",v),d.setAttribute("aria-label",v?"轻点看题":e+"，轻点藏起答案"),d.innerHTML=(v?c:s)+(t?`<span class="flash ${t}" aria-hidden="true">${t==="yes"?"猜对 +1":t==="undo"?"已撤回":"跳过"}</span>`:"");for(let h of document.querySelectorAll(".answers button"))h.disabled=!b;document.querySelector("#score").textContent=n.score,document.querySelector("#undo").disabled=!n.history.length}var I=t=>Math.floor(t/60)+":"+String(t%60).padStart(2,"0");function X(){if(n.tick(performance.now()),n.state==="finished")return S();let t=document.querySelector("#clock"),e=Math.ceil(n.remaining/1e3);e<=5&&t.textContent!==I(e)&&x("tick"),t.textContent=I(e),t.parentElement.classList.toggle("urgent",e<=10),document.querySelector(".progress i").style.transform=`scaleX(${n.remaining/(u*1e3)})`}function bt(){n.state==="ready"&&(v=!1,b=!1),n.resume(performance.now()),M("playing",`
+    <span>${k?"答案藏好啦":"准备下一题"}</span>
+    <span class="hint">${k?"轻点再看一次":"拿起手机，轻点看题"}</span>
+  `;l.classList.toggle("covered",v),l.setAttribute("aria-label",v?"轻点看题":`${e}，${c}。轻点藏起答案`),l.innerHTML=(v?d:p)+(t?`<span class="flash ${t}" aria-hidden="true">${t==="yes"?"猜对 +1":t==="undo"?"已撤回":"跳过"}</span>`:"");for(let s of document.querySelectorAll(".answers button"))s.disabled=!k;document.querySelector("#score").textContent=n.score,document.querySelector("#undo").disabled=!n.history.length}var R=t=>Math.floor(t/60)+":"+String(t%60).padStart(2,"0");function at(){if(n.tick(performance.now()),n.state==="finished")return C();let t=document.querySelector("#clock"),e=Math.ceil(n.remaining/1e3);e<=5&&t.textContent!==R(e)&&j("tick"),t.textContent=R(e),t.parentElement.classList.toggle("urgent",e<=10),document.querySelector(".progress i").style.transform=`scaleX(${n.remaining/(u*1e3)})`}function zt(){n.state==="ready"&&(v=!1,k=!1),n.resume(performance.now()),z("playing",`
     <header>
-      <div class="points">${o("check")}<strong id="score"></strong></div>
-      <div class="clock">${o("time")}<span id="clock">${u?"":"不限时"}</span></div>
-      <div class="tools">${U()?z():""}<button class="plain pause" data-do="pause">${o("pause")}暂停</button></div>
+      <div class="points">${r("check")}<strong id="score"></strong></div>
+      <div class="clock">${r("time")}<span id="clock">${u?"":"不限时"}</span></div>
+      <div class="tools">${G()?Z():""}<button class="plain pause" data-do="pause">${r("pause")}暂停</button></div>
     </header>
     ${u?'<div class="progress"><i></i></div>':""}
     <button class="card" data-do="flip" aria-live="polite" aria-atomic="true"></button>
-    <button data-do="undo" class="plain" id="undo">${o("undo")}撤回上一题</button>
+    <button data-do="undo" class="plain" id="undo">${r("undo")}撤回上一题</button>
     <div class="answers">
-      <button class="primary secondary" data-do="skip">${o("skip")}跳过</button>
-      <button class="primary" data-do="yes">${o("check")}猜对了</button>
+      <button class="primary secondary" data-do="skip">${r("skip")}跳过</button>
+      <button class="primary" data-do="yes">${r("check")}猜对了</button>
     </div>
-  `),F(),u&&(X(),et=setInterval(X,100)),ft()}function O(){if(n.pause(performance.now()),n.state==="finished")return S();B(),M("interlude",`
-    <header><div class="brand"><img src="./logo.svg" alt="">家庭游乐盒</div>${at()}</header>
+  `),P(),u&&(at(),lt=setInterval(at,100)),$t()}function K(){if(n.pause(performance.now()),n.state==="finished")return C();U(),z("interlude",`
+    <header><div class="brand"><img src="./logo.svg" alt="">家庭游乐盒</div>${ht()}</header>
     <div class="center">
-      <div class="big-art">${Q(l.id)}</div>
-      ${st()}
+      <div class="big-art">${$(f.id)}</div>
+      ${ft()}
       <h1>已暂停</h1>
-      <p>猜对了 ${n.score} 题${u?" · 剩余 "+I(Math.ceil(n.remaining/1e3)):""}</p>
+      <p>猜对了 ${n.score} 题${u?" · 剩余 "+R(Math.ceil(n.remaining/1e3)):""}</p>
     </div>
-    <button class="primary" data-do="resume">${o("play")}继续游戏</button>
+    <button class="primary" data-do="resume">${r("play")}继续游戏</button>
     <button class="plain footer-action" data-do="${n.history.length?"end":"home"}">${n.history.length?"结束本轮":"返回选题"}</button>
-  `)}function rt({card:t,right:e},a){let r=e?"猜对":"跳过";return`<button class="verdict${e?" correct":""}" data-do="revise" data-id="${a}"
-    aria-label="${t.word}，${r}，点按改为${e?"跳过":"猜对"}">
-    ${o(e?"check":"skip")}${r}</button>`}function S(){B(),n.reason!=="manual"&&x("finish");let t={timeout:"时间到啦！",empty:"题卡全部玩完啦！",manual:"本轮结束"}[n.reason];M("results",`
-    ${it()}
+  `)}function gt({card:t,right:e},i){let o=e?"猜对":"跳过";return`<button class="verdict${e?" correct":""}" data-do="revise" data-id="${i}"
+    aria-label="${t.word}，${o}，点按改为${e?"跳过":"猜对"}">
+    ${r(e?"check":"skip")}${o}</button>`}function C(){U(),n.reason!=="manual"&&j("finish");let t={timeout:"时间到啦！",empty:"题卡全部玩完啦！",manual:"本轮结束"}[n.reason];z("results",`
+    ${ut()}
     <div class="summary">
       <div class="trophy" aria-hidden="true">🏆</div>
       <p>${t}</p>
       <h1 aria-live="polite">猜对了 <strong id="final-score">${n.score}</strong> 题</h1>
-      <span class="details">${l.name} · ${R(u)} · 跳过 <span id="skips">${n.history.length-n.score}</span> 题</span>
+      <span class="details">${f.name} · ${J(u)} · 跳过 <span id="skips">${n.history.length-n.score}</span> 题</span>
     </div>
     <section>
       <div class="section-title"><h2>本轮回顾</h2>${n.history.length?"<span>点右侧结果可改分</span>":""}</div>
-      <ul>${n.history.map((e,a)=>`<li><span aria-hidden="true">${e.card.picture}</span>${e.card.word}
-          ${rt(e,a)}</li>`).join("")||'<li class="empty">这一轮还没答题，再试试吧！</li>'}</ul>
+      <ul>${n.history.map((e,i)=>`<li><span aria-hidden="true">${A(e.card.picture)}</span>${e.card.word}
+          ${gt(e,i)}</li>`).join("")||'<li class="empty">这一轮还没答题，再试试吧！</li>'}</ul>
     </section>
     <div class="replay">
-      <button class="primary" data-do="ready">${o("again")}再来一轮</button>
+      <button class="primary" data-do="ready">${r("again")}再来一轮</button>
       <button class="plain footer-action" data-do="home">重新选题</button>
     </div>
-  `)}document.addEventListener("click",t=>{let e=t.target.closest("button[data-do]");if(!e||e.disabled)return;let{do:a,id:r}=e.dataset;if(a==="sound"){m=!m,e.outerHTML=N(),G(),m&&x("tap");return}if(a==="topic"||a==="time"){a==="topic"?(l=p.find(i=>i.id===r),document.querySelector("#count").textContent="共 "+l.cards.length+" 题"):u=Number(r);for(let i of e.parentElement.children)i.setAttribute("aria-pressed",i===e);G();return}if(["yes","skip","undo"].includes(a)&&n?.state==="playing"){let i=performance.now();if(a==="undo")n.undo(i),$=0;else{if(i<$)return;n.answer(a==="yes",i),$=i+320}if(n.state==="finished")return S();b=a==="undo",x(a==="undo"?"tap":a),F(a);return}switch(a){case"revise":{let i=Number(r);n.revise(i),e.outerHTML=rt(n.history[i],i),document.querySelector("#final-score").textContent=n.score,document.querySelector("#skips").textContent=n.history.length-n.score;break}case"home":ot();break;case"help":Y.showModal();break;case"fullscreen":mt();break;case"close":e.closest("dialog").close();break;case"ready":(performance.now()>=$||!n)&&gt();break;case"flip":v=!v,F();break;case"resume":x("tap"),bt();break;case"pause":O();break;case"end":n.finish(),S();break}});function lt(){n?.state==="playing"&&O()}document.addEventListener("visibilitychange",()=>{document.hidden&&lt()});window.addEventListener("pagehide",lt);ot();P();})();
+  `)}document.addEventListener("click",t=>{let e=t.target.closest("button[data-do]");if(!e||e.disabled)return;let{do:i,id:o}=e.dataset;if(i==="sound"){y=!y,e.outerHTML=D(),it(),y&&j("tap");return}if(i==="topic"||i==="time"){i==="topic"?(f=g.find(a=>a.id===o),document.querySelector("#count").textContent=W()):u=Number(o);for(let a of e.parentElement.children)a.setAttribute("aria-pressed",a===e);it();return}if(["yes","skip","undo"].includes(i)&&n?.state==="playing"){let a=performance.now();if(i==="undo")n.undo(a),Q=0;else{if(a<Q)return;n.answer(i==="yes",a),Q=a+320}if(n.state==="finished")return C();k=i==="undo",j(i==="undo"?"tap":i),P(i);return}switch(i){case"revise":{let a=Number(o);n.revise(a),e.outerHTML=gt(n.history[a],a),document.querySelector("#final-score").textContent=n.score,document.querySelector("#skips").textContent=n.history.length-n.score;break}case"home":pt();break;case"help":st.showModal();break;case"install":O();break;case"fullscreen":Qt();break;case"close":e.closest("dialog").close();break;case"ready":(performance.now()>=Q||!n)&&jt();break;case"flip":v=!v,P();break;case"resume":j("tap"),zt();break;case"pause":K();break;case"end":n.finish(),C();break}});function mt(){n?.state==="playing"&&K()}document.addEventListener("visibilitychange",()=>{document.hidden&&mt()});window.addEventListener("pagehide",mt);pt();et();})();

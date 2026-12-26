@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-release="b1326e5e37560821" data-version="0.2.0">
+<html lang="zh-CN" data-release="9f7e21a3068657b8" data-version="0.3.0">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -11,20 +11,16 @@
     <link rel="icon" href="./logo.svg">
     <link rel="apple-touch-icon" href="./icon-180.png">
     <link rel="manifest" href="./app.webmanifest">
-    <link rel="stylesheet" href="./style.css?v=b1326e5e37560821">
-    <link id="banner-image" rel="preload" href="./bunny.svg?v=b1326e5e37560821" as="image">
-    <script type="module" src="./app.js?v=b1326e5e37560821"></script>
+    <link rel="stylesheet" href="./style.css?v=9f7e21a3068657b8">
+    <link id="banner-image" rel="preload" href="./bunny.svg?v=9f7e21a3068657b8" as="image">
+    <script type="module" src="./app.js?v=9f7e21a3068657b8"></script>
   </head>
   <body>
     <main id="app"></main>
     <dialog id="help" aria-labelledby="help-title"></dialog>
     <dialog id="fullscreen-help" aria-labelledby="fullscreen-title">
-      <h2 id="fullscreen-title">从主屏幕打开</h2>
-      <p>当前浏览器无法直接全屏。把游戏加到主屏幕，就能像 App 一样打开。</p>
-      <ol>
-        <li><b>iPhone</b>用 Safari 打开，点「共享」→「添加到主屏幕」。如果看到「作为网页 App 打开」，请开启它。</li>
-        <li><b>安卓手机</b>用 Chrome 打开，在菜单里选「添加到主屏幕」或「安装应用」。</li>
-      </ol>
+      <h2 id="fullscreen-title" tabindex="-1" autofocus>从主屏幕打开</h2>
+      <div id="install-guide"></div>
       <button class="primary" data-do="close">知道啦</button>
     </dialog>
     <noscript>请在浏览器中启用 JavaScript 来玩你比划我猜。</noscript>
