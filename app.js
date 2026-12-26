@@ -1,4 +1,4 @@
-(()=>{var zt=[["animals","动物王国",`
+(()=>{var At=[["animals","动物王国",`
 大象 🐘 dà xiàng | 手臂当长鼻子甩一甩
 小猫 🐱 xiǎo māo | 伸出小爪子，舔一舔
 小狗 🐶 xiǎo gǒu | 吐着舌头，摇摇尾巴
@@ -270,8 +270,18 @@
 美人鱼 🧜‍♀️ měi rén yú | 梳梳长发，摆动大鱼尾
 大力士 💪 dà lì shì | 秀出肌肉，轻松举起大石头
 侦探 🕵️ zhēn tàn | 拿着放大镜，弯腰找脚印
-`]],g=zt.map(([t,e,n])=>({id:t,name:e,cards:n.trim().split(`
-`).map(s=>{let[a,c]=s.split(" | "),[l,p,...u]=a.split(" ");return{word:l,picture:p,pinyin:u,cue:c,category:t}})}));g.unshift({id:"all",name:"大杂烩",cards:g.flatMap(t=>t.cards)});var at={all:'<img src="./logo.svg" alt="">',animals:`<path d="M46 15Q55 2 65 16Q81 13 79 30Q94 38 84 51Q91 67 74 70Q71 86 56 80Q45 92 34 80Q17 85 17 70Q0 64 10 51Q1 38 16 30Q15 14 31 16Q39 6 46 15Z" fill="#ff9552"/>
+`]],m=At.map(([t,e,n])=>({id:t,name:e,cards:n.trim().split(`
+`).map(s=>{let[a,h]=s.split(" | "),[l,p,...f]=a.split(" ");return{word:l,picture:p,pinyin:f,cue:h,category:t}})}));m.unshift({id:"all",name:"大杂烩",cards:m.flatMap(t=>t.cards)});var ct={partners:`<path fill="#ff7069" d="M48 26 36 15C29 6 41 0 48 9 55 0 67 6 60 15Z"/>
+    <g transform="rotate(-10 27 53)">
+      <circle cx="27" cy="53" r="23" fill="#ffce53"/>
+      <path d="M19 48v3m16-3v3m-12 7q4 6 8 0"/>
+      <path stroke="#ff8861" d="M13 56h3m22 0h3"/>
+    </g>
+    <g transform="rotate(12 69 55)">
+      <circle cx="69" cy="55" r="23" fill="#82d5ff"/>
+      <path d="M58 53q3-6 6 0m10 0q3-6 6 0m-16 7q5 8 10 0"/>
+      <path stroke="#f98e86" d="M55 59h3m22 0h3"/>
+    </g>`,all:'<img src="./logo.svg" alt="">',animals:`<path d="M46 15Q55 2 65 16Q81 13 79 30Q94 38 84 51Q91 67 74 70Q71 86 56 80Q45 92 34 80Q17 85 17 70Q0 64 10 51Q1 38 16 30Q15 14 31 16Q39 6 46 15Z" fill="#ff9552"/>
     <circle cx="26" cy="36" r="10" fill="#ffd467"/><circle cx="69" cy="36" r="10" fill="#ffd467"/>
     <path d="M19 53Q19 25 48 25Q75 25 76 53Q76 75 48 75Q19 75 19 53Z" fill="#ffda68"/>
     <g fill="#ff9b75" stroke="none"><ellipse cx="28" cy="56" rx="6" ry="4"/><ellipse cx="67" cy="56" rx="6" ry="4"/></g>
@@ -369,19 +379,23 @@
     <path d="M60 21h10v24H60Z" fill="#fff8df"/>
     <path d="M18 23q5-5 12-4" stroke="#ffd2bb"/>
     <path d="M78 23l10-4m-10 14h13M78 43l10 4" stroke="#4394ed" stroke-width="4.5"/>
-  </g>`};function Q(t){return t==="all"?at.all:`<svg aria-hidden="true" viewBox="0 0 96 88" fill="none" stroke="#26253f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">${at[t]}</svg>`}var P=t=>t.startsWith("@")?Q(t.slice(1)):t,Et={bulb:'<path d="M9 18c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9ZM10 22h4M12 18v-6m-3-2 3 2 3-2"/>',share:'<path d="M12 15V2m-4 4 4-4 4 4M6 9H5q-2 0-2 2v9q0 2 2 2h14q2 0 2-2v-9q0-2-2-2h-1"/>',expand:'<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>',shrink:'<path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>',help:'<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5.2 2.1Q12 12.3 12 13.5M12 17h.01"/>',volume:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9q3 3 0 6M19 5q6 7 0 14"/>',muted:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9l6 6m0-6-6 6"/>',cards:'<path d="M5 17 3 6q-.3-2 2-2.5L14 2"/><rect x="8" y="6" width="13" height="16" rx="2" transform="rotate(8 14 14)"/><path d="m13 13 2-2 2 2-2 3Z" fill="currentColor"/>',time:'<circle cx="12" cy="13.5" r="8.5"/><path d="M12 9v5l3 1M10 2h4M18 7l2-2"/>',play:'<path d="M6 4.8Q6 2.7 8 3.8L20 11Q21.5 12 20 13L8 20.2Q6 21.3 6 19.2Z" fill="currentColor"/>',check:'<path d="m4 12 5 5L20 6" stroke-width="3.4"/>',close:'<path d="m6 6 12 12M6 18 18 6"/>',back:'<path d="M20 12H4m6-7-7 7 7 7"/>',undo:'<path d="M10 5 4 10l6 5M5 10h9q7 0 7 9"/>',pause:'<path d="M8 5v14m8-14v14" stroke-width="4.8"/>',skip:'<path d="m4 6 6 6-6 6m9-12 6 6-6 6" stroke-width="3"/>',again:'<path d="M4 10a8 8 0 1 1 1 7M3 4l1 6 6-1"/>'},r=t=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">${Et[t]}</svg>`;function ot(t,e){if(!Array.isArray(e))return new Set;let n=new Set(t.map(s=>s.word));return new Set(e.filter(s=>n.has(s)))}function st(t,e=new Set,n=Math.random){let s=t.filter(o=>!e.has(o.word)),a=new Map(t.map(o=>[o.word,o])),c=[...e].map(o=>a.get(o)).filter(Boolean);function l(o){for(let f=o.length-1;f>0;f--){let E=Math.floor(n()*(f+1));[o[f],o[E]]=[o[E],o[f]]}return o}let p=l(s),u=Math.max(1,Math.floor(c.length/5));for(let o=0;o<c.length;o+=u)p.push(...l(c.slice(o,o+u)));return p}var H=class{constructor(e,n){this.deck=e,this.seconds=n,this.remaining=n*1e3,this.history=[],this.state="ready"}get card(){return this.deck[this.history.length]}get score(){return this.history.filter(e=>e.right).length}resume(e){this.state!=="ready"&&this.state!=="paused"||(this.state="playing",this.deadline=e+this.remaining)}tick(e){this.state!=="playing"||!this.seconds||(this.remaining=Math.max(0,this.deadline-e),this.remaining===0&&this.finish("timeout"))}pause(e){this.tick(e),this.state==="playing"&&(this.state="paused")}answer(e,n){this.tick(n),this.state==="playing"&&(this.history.push({card:this.card,right:e}),this.card||this.finish("empty"))}undo(e){this.tick(e),this.state==="playing"&&this.history.pop()}revise(e){this.state!=="finished"||!this.history[e]||(this.history[e].right=!this.history[e].right)}finish(e="manual"){this.state="finished",this.reason=e}};var{release:Ht="dev",version:F}=document.documentElement.dataset,Ct="serviceWorker"in navigator&&window.isSecureContext,m=Ct?navigator.serviceWorker:null,M=!1,I;function rt(){return!m||!F?"":`<div class="updates">
-    <span role="status" id="version">版本 ${F}</span>
+  </g>`};function $(t){return t==="all"?ct.all:`<svg aria-hidden="true" viewBox="0 0 96 88" fill="none" stroke="#26253f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">${ct[t]}</svg>`}var O=t=>t.startsWith("@")?$(t.slice(1)):t,Tt={bulb:'<path d="M9 18c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9ZM10 22h4M12 18v-6m-3-2 3 2 3-2"/>',share:'<path d="M12 15V2m-4 4 4-4 4 4M6 9H5q-2 0-2 2v9q0 2 2 2h14q2 0 2-2v-9q0-2-2-2h-1"/>',expand:'<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>',shrink:'<path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>',help:'<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5.2 2.1Q12 12.3 12 13.5M12 17h.01"/>',volume:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9q3 3 0 6M19 5q6 7 0 14"/>',muted:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9l6 6m0-6-6 6"/>',cards:'<path d="M5 17 3 6q-.3-2 2-2.5L14 2"/><rect x="8" y="6" width="13" height="16" rx="2" transform="rotate(8 14 14)"/><path d="m13 13 2-2 2 2-2 3Z" fill="currentColor"/>',time:'<circle cx="12" cy="13.5" r="8.5"/><path d="M12 9v5l3 1M10 2h4M18 7l2-2"/>',play:'<path d="M6 4.8Q6 2.7 8 3.8L20 11Q21.5 12 20 13L8 20.2Q6 21.3 6 19.2Z" fill="currentColor"/>',check:'<path d="m4 12 5 5L20 6" stroke-width="3.4"/>',close:'<path d="m6 6 12 12M6 18 18 6"/>',back:'<path d="M20 12H4m6-7-7 7 7 7"/>',undo:'<path d="M10 5 4 10l6 5M5 10h9q7 0 7 9"/>',pause:'<path d="M8 5v14m8-14v14" stroke-width="4.8"/>',skip:'<path d="m4 6 6 6-6 6m9-12 6 6-6 6" stroke-width="3"/>',again:'<path d="M4 10a8 8 0 1 1 1 7M3 4l1 6 6-1"/>'},r=t=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">${Tt[t]}</svg>`;function dt(t,e){if(!Array.isArray(e))return new Set;let n=new Set(t.map(s=>s.word));return new Set(e.filter(s=>n.has(s)))}function ht(t,e=new Set,n=Math.random){let s=t.filter(o=>!e.has(o.word)),a=new Map(t.map(o=>[o.word,o])),h=[...e].map(o=>a.get(o)).filter(Boolean);function l(o){for(let d=o.length-1;d>0;d--){let E=Math.floor(n()*(d+1));[o[d],o[E]]=[o[E],o[d]]}return o}let p=l(s),f=Math.max(1,Math.floor(h.length/5));for(let o=0;o<h.length;o+=f)p.push(...l(h.slice(o,o+f)));return p}var g=[{id:"0",label:"不限时"},{id:"5",label:"5 题",limit:5},{id:"10",label:"10 题",limit:10},...[60,90,120].map(t=>({id:String(t),label:t+" 秒",seconds:t})),{id:"family",label:"家庭挑战",family:!0,limit:10}];function ut(t){let e=t?.mode??String(t?.seconds);return g.find(n=>n.id===e)||g[0]}var Z=class{constructor(e,{seconds:n=0,limit:s=0,family:a=!1}={}){this.family=a,this.limit=s,this.deck=s?e.slice(0,s):e,this.seconds=n,this.remaining=n*1e3,this.history=[],this.state="ready"}get card(){if(!(this.state==="handoff"||this.state==="finished"))return this.deck[this.history.length]}get score(){return this.history.filter(e=>e.right).length}get streak(){let e=0;for(let n=this.history.length-1;n>=0&&this.history[n].right;n--)e++;return e}get atHalf(){return this.family&&this.history.length===this.limit/2}get canUndo(){return this.state==="playing"&&this.history.length>0&&!this.atHalf}get award(){if(!this.family||this.reason!=="limit")return"";let e=this.score;return e===10?"默契小天才":e>=8?"最佳拍档":e>=5?"快乐搭档":"一起加油"}resume(e){["ready","paused","handoff"].includes(this.state)&&(this.state="playing",this.deadline=e+this.remaining)}tick(e){this.state!=="playing"||!this.seconds||(this.remaining=Math.max(0,this.deadline-e),this.remaining===0&&this.finish("timeout"))}pause(e){this.tick(e),this.state==="playing"&&(this.state="paused")}answer(e,n){this.tick(n),this.state==="playing"&&(this.history.push({card:this.card,right:e}),this.card?this.atHalf&&(this.state="handoff"):this.finish(this.history.length===this.limit?"limit":"empty"))}undo(e){this.tick(e),this.canUndo&&this.history.pop()}revise(e){this.state!=="finished"||!this.history[e]||(this.history[e].right=!this.history[e].right)}finish(e="manual"){this.state="finished",this.reason=e}};var{release:Vt="dev",version:N}=document.documentElement.dataset,Bt="serviceWorker"in navigator&&window.isSecureContext,y=Bt?navigator.serviceWorker:null,q=!1,U;function ft(){return!y||!N?"":`<div class="updates">
+    <span role="status" id="version">版本 ${N}</span>
     <button type="button" data-do="update">检查更新</button>
-  </div>`}function L(){!M||document.hidden||document.querySelector("dialog[open]")||!document.querySelector("#app.home")||(M=!1,window.location.reload())}function C(t,e=!1){let n=document.querySelector("#version");n&&(n.textContent=t,document.querySelector('[data-do="update"]').disabled=e)}function Z(){m.controller?.postMessage("get-release")}async function Zt(){let t=await m.getRegistration();if(!t)throw new Error("尚未注册");t.installing||await t.update();let e=t.installing||t.waiting;e&&await new Promise((n,s)=>{let a=()=>{e.state==="activated"&&n(),e.state==="redundant"&&s(new Error("下载未完成"))};e.addEventListener("statechange",a),a()})}async function B(t=!1){if(!(M||document.hidden)){t&&C("正在检查…",!0);try{I??=Zt().finally(()=>{I=null}),await I,t&&!M&&C(`已是最新版本 ${F}`),Z()}catch{t&&!M&&C("暂时无法更新，请稍后再试")}}}function lt(){if(!m)return;m.addEventListener("message",e=>{e.source!==m.controller||!e.data?.release||e.data.release===Ht||(M=!0,C("新版已就绪，返回首页后更新",!0),L())}),m.addEventListener("controllerchange",Z),m.register("./sw.js",{updateViaCache:"none"}).then(e=>{Z(),e.active&&!e.installing&&B()}).catch(()=>{});let t=()=>{document.hidden||(L(),Z(),B())};document.addEventListener("visibilitychange",t),window.addEventListener("online",t),window.addEventListener("pageshow",e=>{e.persisted&&t()}),document.querySelector('[data-do="update"]')?.addEventListener("click",()=>B(!0)),document.querySelectorAll("dialog").forEach(e=>e.addEventListener("close",L))}function ct({userAgent:t,maxTouchPoints:e}){let n=/iPad/.test(t)||/Macintosh/.test(t)&&e>1,s=n||/iPhone|iPod/.test(t),a=/Android/.test(t),c=/MicroMessenger|QQ\/|Weibo|DingTalk|; wv\)/i.test(t),l=`<span class="share-icon">${r("share")} 分享</span>`,p=(u,...o)=>`
-    <p class="platform">${u}</p>
-    <ol>${o.map(f=>`<li>${f}</li>`).join("")}</ol>
-    <p class="install-note">以后点主屏幕上的「家庭游乐盒」就能玩。</p>`;if(c&&(s||a))return p("应用内浏览器","点右上角的菜单，选「在浏览器中打开」。",s?"在浏览器中点"+l+"，选「添加到主屏幕」，再点「添加」。":"在浏览器菜单中选「添加到主屏幕」或「安装应用」，按提示确认。");if(s){let u=n?"iPad":"iPhone",o=/CriOS\//.test(t),f=/Version\/.+Safari\//.test(t)&&!/FxiOS|EdgiOS|OPiOS/.test(t),E=o?u+" · Chrome":f?u+" · Safari":u,jt=o?`点地址栏旁的${l} 按钮。`:f?`点工具栏的${l}。没看到时，先打开页面菜单，再点「共享」。`:`在浏览器工具栏或菜单中找到${l}，点一下。`;return p(E,jt,"下滑，点「添加到主屏幕」。","如有「作为网页 App 打开」选项，先开启它，再点「添加」。")}return a&&/Chrome\//.test(t)&&!/EdgA|SamsungBrowser|OPR|UCBrowser|MiuiBrowser/.test(t)?p("安卓 · Chrome","点地址栏旁的「⋮」菜单。","选「安装并创建快捷方式」，再点「安装」。有些版本显示「添加到主屏幕」或「安装应用」。","按屏幕提示确认安装。"):p(a?"安卓浏览器":"在手机上打开","打开浏览器的菜单或分享面板。","找到「添加到主屏幕」或「安装应用」，按照提示确认。")}var dt="48e7ed5a-3be2-4d18-8771-88fd59f70c1f",$=new URL("https://seven88.github.io/family-playbox-web/"),ht="family-playbox.analytics.off",ut=location.origin===$.origin&&[$.pathname,$.pathname+"index.html"].includes(location.pathname),R=navigator.globalPrivacyControl||["1","yes"].includes(navigator.doNotTrack),b=!1;try{b=localStorage.getItem(ht)==="1"}catch{}new URLSearchParams(location.search).get("utm_source")==="x"&&$.searchParams.set("utm_source","x");var A;function O(){!ut||R||b||A||!navigator.onLine||(A=new Promise(t=>{let e=document.createElement("script");e.async=!0,e.src="https://cloud.umami.is/script.js",e.referrerPolicy="no-referrer",e.dataset.websiteId=dt,e.dataset.autoTrack="false",e.onload=()=>t(window.umami),e.onerror=()=>t(null),document.head.append(e)}),N({}))}async function N(t){if(!(!A||b||!navigator.onLine))try{let e=await A;if(!e||b||!navigator.onLine)return;await e.track({website:dt,hostname:$.hostname,url:$.href,title:document.title,...t})}catch{}}function ft(t,e){N({name:"game_start",data:{topic:t,seconds:e}})}function pt(t){N({name:"game_end",data:{reason:t}})}function gt(t){if(!ut)return;let e=document.createElement("details");if(e.className="privacy",e.innerHTML=`
+  </div>`}function H(){!q||document.hidden||document.querySelector("dialog[open]")||!document.querySelector("#app.home")||(q=!1,window.location.reload())}function A(t,e=!1){let n=document.querySelector("#version");n&&(n.textContent=t,document.querySelector('[data-do="update"]').disabled=e)}function T(){y.controller?.postMessage("get-release")}async function Pt(){let t=await y.getRegistration();if(!t)throw new Error("尚未注册");t.installing||await t.update();let e=t.installing||t.waiting;e&&await new Promise((n,s)=>{let a=()=>{e.state==="activated"&&n(),e.state==="redundant"&&s(new Error("下载未完成"))};e.addEventListener("statechange",a),a()})}async function R(t=!1){if(!(q||document.hidden)){t&&A("正在检查…",!0);try{U??=Pt().finally(()=>{U=null}),await U,t&&!q&&A(`已是最新版本 ${N}`),T()}catch{t&&!q&&A("暂时无法更新，请稍后再试")}}}function pt(){if(!y)return;y.addEventListener("message",e=>{e.source!==y.controller||!e.data?.release||e.data.release===Vt||(q=!0,A("新版已就绪，返回首页后更新",!0),H())}),y.addEventListener("controllerchange",T),y.register("./sw.js",{updateViaCache:"none"}).then(e=>{T(),e.active&&!e.installing&&R()}).catch(()=>{});let t=()=>{document.hidden||(H(),T(),R())};document.addEventListener("visibilitychange",t),window.addEventListener("online",t),window.addEventListener("pageshow",e=>{e.persisted&&t()}),document.querySelector('[data-do="update"]')?.addEventListener("click",()=>R(!0)),document.querySelectorAll("dialog").forEach(e=>e.addEventListener("close",H))}function mt({userAgent:t,maxTouchPoints:e}){let n=/iPad/.test(t)||/Macintosh/.test(t)&&e>1,s=n||/iPhone|iPod/.test(t),a=/Android/.test(t),h=/MicroMessenger|QQ\/|Weibo|DingTalk|; wv\)/i.test(t),l=`<span class="share-icon">${r("share")} 分享</span>`,p=(f,...o)=>`
+    <p class="platform">${f}</p>
+    <ol>${o.map(d=>`<li>${d}</li>`).join("")}</ol>
+    <p class="install-note">以后点主屏幕上的「家庭游乐盒」就能玩。</p>`;if(h&&(s||a))return p("应用内浏览器","点右上角的菜单，选「在浏览器中打开」。",s?"在浏览器中点"+l+"，选「添加到主屏幕」，再点「添加」。":"在浏览器菜单中选「添加到主屏幕」或「安装应用」，按提示确认。");if(s){let f=n?"iPad":"iPhone",o=/CriOS\//.test(t),d=/Version\/.+Safari\//.test(t)&&!/FxiOS|EdgiOS|OPiOS/.test(t),E=o?f+" · Chrome":d?f+" · Safari":f,Zt=o?`点地址栏旁的${l} 按钮。`:d?`点工具栏的${l}。没看到时，先打开页面菜单，再点「共享」。`:`在浏览器工具栏或菜单中找到${l}，点一下。`;return p(E,Zt,"下滑，点「添加到主屏幕」。","如有「作为网页 App 打开」选项，先开启它，再点「添加」。")}return a&&/Chrome\//.test(t)&&!/EdgA|SamsungBrowser|OPR|UCBrowser|MiuiBrowser/.test(t)?p("安卓 · Chrome","点地址栏旁的「⋮」菜单。","选「安装并创建快捷方式」，再点「安装」。有些版本显示「添加到主屏幕」或「安装应用」。","按屏幕提示确认安装。"):p(a?"安卓浏览器":"在手机上打开","打开浏览器的菜单或分享面板。","找到「添加到主屏幕」或「安装应用」，按照提示确认。")}var gt="48e7ed5a-3be2-4d18-8771-88fd59f70c1f",Q=new URL("https://seven88.github.io/family-playbox-web/"),yt="family-playbox.analytics.off",bt=location.origin===Q.origin&&[Q.pathname,Q.pathname+"index.html"].includes(location.pathname),_=navigator.globalPrivacyControl||["1","yes"].includes(navigator.doNotTrack),w=!1;try{w=localStorage.getItem(yt)==="1"}catch{}new URLSearchParams(location.search).get("utm_source")==="x"&&Q.searchParams.set("utm_source","x");var V;function W(){!bt||_||w||V||!navigator.onLine||(V=new Promise(t=>{let e=document.createElement("script");e.async=!0,e.src="https://cloud.umami.is/script.js",e.referrerPolicy="no-referrer",e.dataset.websiteId=gt,e.dataset.autoTrack="false",e.onload=()=>t(window.umami),e.onerror=()=>t(null),document.head.append(e)}),J({}))}async function J(t){if(!(!V||w||!navigator.onLine))try{let e=await V;if(!e||w||!navigator.onLine)return;await e.track({website:gt,hostname:Q.hostname,url:Q.href,title:document.title,...t})}catch{}}function wt(t,{seconds:e=0,limit:n,family:s}){J({name:"game_start",data:n?{topic:t,mode:s?"family":"count",limit:n}:{topic:t,seconds:e}})}function kt(t){J({name:"game_end",data:{reason:t}})}function vt(t){if(!bt)return;let e=document.createElement("details");if(e.className="privacy",e.innerHTML=`
     <summary>关于使用统计</summary>
     <p>我们用 Umami 统计访问、开局和结算，了解大家喜欢的题库和时长。不会上传题目、分数和答题记录。</p>
-    ${R?"<p>已按浏览器的隐私设置关闭统计。</p>":'<label><input type="checkbox"> 允许在此设备上统计</label>'}`,t.querySelector(".primary").before(e),R)return;let n=e.querySelector("input");n.checked=!b,n.addEventListener("change",()=>{b=!n.checked;try{localStorage.setItem(ht,b?"1":"0")}catch{}O()}),window.addEventListener("online",O),O()}var U=document.querySelector("#app"),G=document.querySelector("#help"),bt="family-playbox.charades.v1",K="family-playbox.charades.seen.v1",wt=[0,60,90,120],h=g[0],d=0,y=!0,i,w,kt,k,S=0,q=new Set;document.addEventListener("pointerdown",()=>document.documentElement.classList.add("pointer-input"),!0);document.addEventListener("keydown",()=>document.documentElement.classList.remove("pointer-input"),!0);try{let t=JSON.parse(localStorage.getItem(bt));h=g.find(e=>e.id===t?.topic)||h,wt.includes(t?.seconds)&&(d=t.seconds),y=t?.sound!==!1}catch{}function vt(){try{q=ot(g[0].cards,JSON.parse(localStorage.getItem(K)))}catch{}}vt();window.addEventListener("storage",t=>{t.key!==K&&t.key!==null||(vt(),i||(document.querySelector("#count").textContent=X()))});function At(){q.delete(i.card.word),q.add(i.card.word);try{localStorage.setItem(K,JSON.stringify([...q]))}catch{}}function X(){let t=h.cards.length,e=h.cards.filter(n=>!q.has(n.word)).length;return e===t?`共 ${t} 题`:`共 ${t} 题 · ${e?e+" 题未玩":"已玩遍"}`}function mt(){try{localStorage.setItem(bt,JSON.stringify({topic:h.id,seconds:d,sound:y}))}catch{}}function j(t){if(y)try{w??=new AudioContext,w.state==="suspended"&&w.resume();let[e,n,s]={yes:[560,1080,.14],skip:[430,245,.1],tap:[530,680,.07],tick:[640,640,.075],finish:[800,310,.5]}[t],a=w.createOscillator(),c=w.createGain();a.connect(c).connect(w.destination);let l=w.currentTime;a.frequency.setValueAtTime(e,l),a.frequency.exponentialRampToValueAtTime(n,l+s),c.gain.setValueAtTime(0,l),c.gain.linearRampToValueAtTime(.1,l+.009),c.gain.exponentialRampToValueAtTime(1e-4,l+s),a.start(l),a.stop(l+s)}catch{}}async function Tt(){if(!(!navigator.wakeLock||k))try{let t=await navigator.wakeLock.request("screen");if(i?.state!=="playing"||k)return await t.release();k=t,t.addEventListener("release",()=>{k===t&&(k=null)})}catch{}}function Y(){clearInterval(kt),k?.release().catch(()=>{}),k=null}function z(t,e){U.className=t,U.innerHTML=e,window.scrollTo(0,0)}var tt=t=>t?t+" 秒":"不限时",et=()=>`<button class="round-button" data-do="sound" aria-label="${y?"关闭音效":"打开音效"}">${r(y?"volume":"muted")}</button>`,W=()=>!!(document.fullscreenElement||document.webkitFullscreenElement),nt=()=>document.fullscreenEnabled||document.webkitFullscreenEnabled,Vt=()=>navigator.standalone||matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches;function V(){let t=W();if(!t&&(matchMedia("(display-mode: fullscreen)").matches||!nt()&&(navigator.standalone||matchMedia("(display-mode: standalone)").matches)))return"";let e=t?"退出全屏":"全屏";return`<button class="round-button" data-do="fullscreen" title="${e}" aria-label="${e}">${r(t?"shrink":"expand")}</button>`}function J(){i?.state==="playing"&&it(),document.querySelector("#install-guide").innerHTML=ct(navigator),document.querySelector("#fullscreen-help").showModal()}async function Pt(){let t=document.documentElement;try{W()?await(document.exitFullscreen||document.webkitExitFullscreen).call(document):nt()?t.requestFullscreen?await t.requestFullscreen({navigationUI:"hide"}):await t.webkitRequestFullscreen():J()}catch{W()||J()}}function xt(){U.querySelector('[data-do="fullscreen"]')?.replaceWith(document.createRange().createContextualFragment(V()))}document.addEventListener("fullscreenchange",xt);document.addEventListener("webkitfullscreenchange",xt);var Mt=()=>`<div class="tools">${et()}${V()}</div>`,$t=()=>`<header><button data-do="home" class="plain">${r("back")}返回</button>${Mt()}</header>`,qt=()=>`<span class="details">${h.name} · ${tt(d)}</span>`;function Qt(){Y(),i=null,z("home",`
+    ${_?"<p>已按浏览器的隐私设置关闭统计。</p>":'<label><input type="checkbox"> 允许在此设备上统计</label>'}`,t.querySelector(".primary").before(e),_)return;let n=e.querySelector("input");n.checked=!w,n.addEventListener("change",()=>{w=!n.checked;try{localStorage.setItem(yt,w?"1":"0")}catch{}W()}),window.addEventListener("online",W),W()}var C=document.querySelector("#app"),et=document.querySelector("#help"),Mt="family-playbox.charades.v1",it="family-playbox.charades.seen.v1",B=document.querySelector("#timer"),u=m[0],c=g[0],b=!0,i,k,$t,v,S=0,j=new Set;document.addEventListener("pointerdown",()=>document.documentElement.classList.add("pointer-input"),!0);document.addEventListener("keydown",()=>document.documentElement.classList.remove("pointer-input"),!0);try{let t=JSON.parse(localStorage.getItem(Mt));u=m.find(e=>e.id===t?.topic)||u,c=ut(t),b=t?.sound!==!1}catch{}function qt(){try{j=dt(m[0].cards,JSON.parse(localStorage.getItem(it)))}catch{}}qt();window.addEventListener("storage",t=>{t.key!==it&&t.key!==null||(qt(),i||(document.querySelector("#count").textContent=nt()))});function It(){j.delete(i.card.word),j.add(i.card.word);try{localStorage.setItem(it,JSON.stringify([...j]))}catch{}}function nt(){let t=u.cards.length,e=u.cards.filter(n=>!j.has(n.word)).length;return e===t?`共 ${t} 题`:`共 ${t} 题 · ${e?e+" 题未玩":"已玩遍"}`}function D(){try{localStorage.setItem(Mt,JSON.stringify({topic:u.id,mode:c.id,sound:b}))}catch{}}function L(t){if(b)try{k??=new AudioContext,k.state==="suspended"&&k.resume();let[e,n,s]={yes:[560,1080,.14],skip:[430,245,.1],tap:[530,680,.07],tick:[640,640,.075],finish:[800,310,.5]}[t],a=k.createOscillator(),h=k.createGain();a.connect(h).connect(k.destination);let l=k.currentTime;a.frequency.setValueAtTime(e,l),a.frequency.exponentialRampToValueAtTime(n,l+s),h.gain.setValueAtTime(0,l),h.gain.linearRampToValueAtTime(.1,l+.009),h.gain.exponentialRampToValueAtTime(1e-4,l+s),a.start(l),a.stop(l+s)}catch{}}async function Ft(){if(!(!navigator.wakeLock||v))try{let t=await navigator.wakeLock.request("screen");if(i?.state!=="playing"||v)return await t.release();v=t,t.addEventListener("release",()=>{v===t&&(v=null)})}catch{}}function I(){clearInterval($t),v?.release().catch(()=>{}),v=null}function z(t,e){C.className=t,C.innerHTML=e,window.scrollTo(0,0)}var at=()=>`<button class="round-button" data-do="sound" aria-label="${b?"关闭音效":"打开音效"}">${r(b?"volume":"muted")}</button>`,G=()=>!!(document.fullscreenElement||document.webkitFullscreenElement),st=()=>document.fullscreenEnabled||document.webkitFullscreenEnabled,Ot=()=>navigator.standalone||matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches;function F(){let t=G();if(!t&&(matchMedia("(display-mode: fullscreen)").matches||!st()&&(navigator.standalone||matchMedia("(display-mode: standalone)").matches)))return"";let e=t?"退出全屏":"全屏";return`<button class="round-button" data-do="fullscreen" title="${e}" aria-label="${e}">${r(t?"shrink":"expand")}</button>`}function K(){i?.state==="playing"&&lt(),document.querySelector("#install-guide").innerHTML=mt(navigator),document.querySelector("#fullscreen-help").showModal()}async function Ut(){let t=document.documentElement;try{G()?await(document.exitFullscreen||document.webkitExitFullscreen).call(document):st()?t.requestFullscreen?await t.requestFullscreen({navigationUI:"hide"}):await t.webkitRequestFullscreen():K()}catch{G()||K()}}function Qt(){C.querySelector('[data-do="fullscreen"]')?.replaceWith(document.createRange().createContextualFragment(F()))}document.addEventListener("fullscreenchange",Qt);document.addEventListener("webkitfullscreenchange",Qt);var ot=()=>`<div class="tools">${at()}${F()}</div>`,St=()=>`<header><button data-do="home" class="plain">${r("back")}返回</button>${ot()}</header>`,Lt=()=>`<span class="details">${u.name} · ${c.label}</span>`,X=t=>`<button data-do="mode" data-id="${t.id}" aria-pressed="${c===t}">${t.label}</button>`,jt=()=>c.seconds?c.label:"计时";function zt(){return c.family?"轮流比划 · 每人 5 题":c.seconds?"时间到就结算":c.limit?"答完就结算 · 不限时":"暂停后可提前结束"}function Rt(){B.innerHTML=`
+    <div class="section-title"><h2 id="timer-title" tabindex="-1" autofocus>每轮时长</h2>
+      <button class="round-button" data-do="close" aria-label="关闭">${r("close")}</button>
+    </div>
+    <div class="durations">${g.filter(t=>t.seconds).map(X).join("")}</div>`,B.showModal()}function Nt(t){c=g.find(n=>n.id===t),B.open&&B.close();for(let n of C.querySelectorAll('[data-do="mode"]'))n.setAttribute("aria-pressed",n.dataset.id===c.id);let e=C.querySelector('[data-do="timer"]');e.setAttribute("aria-pressed",!!c.seconds),e.textContent=jt(),document.querySelector("#mode-note").textContent=zt(),D()}function Et(){I(),i=null,z("home",`
     <header>
       <div class="brand"><img src="./logo.svg" alt="">家庭游乐盒</div>
-      <div class="tools">${et()}${V()}<button class="plain help-button" data-do="help" aria-label="玩法">${r("help")}玩法</button></div>
+      <div class="tools">${at()}${F()}<button class="plain help-button" data-do="help" aria-label="玩法">${r("help")}玩法</button></div>
     </header>
     <div class="hero">
       <img src="${document.querySelector("#banner-image")?.href||"./bunny.svg"}" alt="">
@@ -390,94 +404,107 @@
     <section aria-labelledby="category">
       <div class="section-title">
         <h2 id="category">${r("cards")}选择题库</h2>
-        <span id="count" aria-live="polite">${X()}</span>
+        <span id="count" aria-live="polite">${nt()}</span>
       </div>
       <div class="topics" role="group" aria-labelledby="category">
-        ${g.map(t=>`<button class="topic" data-do="topic" data-id="${t.id}" aria-pressed="${h===t}">
+        ${m.map(t=>`<button class="topic" data-do="topic" data-id="${t.id}" aria-pressed="${u===t}">
           <span class="badge">${r("check")}</span>
-          <span class="art">${Q(t.id)}</span>${t.name}</button>`).join("")}
+          <span class="art">${$(t.id)}</span>${t.name}</button>`).join("")}
       </div>
     </section>
-    <section aria-labelledby="duration">
-      <div class="section-title"><h2 id="duration">${r("time")}每轮时长</h2></div>
-      <div class="durations" role="group" aria-labelledby="duration">
-        ${wt.map(t=>`<button data-do="time" data-id="${t}" aria-pressed="${t===d}">${tt(t)}</button>`).join("")}
+    <section aria-labelledby="mode">
+      <div class="section-title"><h2 id="mode">${r("time")}选择玩法</h2><span id="mode-note" aria-live="polite">${zt()}</span></div>
+      <div class="durations" role="group" aria-labelledby="mode">
+        ${g.filter(t=>!t.seconds&&!t.family).map(X).join("")}
+        <button data-do="timer" aria-haspopup="dialog" aria-pressed="${!!c.seconds}">${jt()}</button>
+        ${X(g.find(t=>t.family))}
       </div>
     </section>
     <button class="primary start" data-do="ready">${r("play")}开始游戏</button>
-  `),L()}G.innerHTML=`
+  `),H()}et.innerHTML=`
   <div class="section-title"><h2 id="help-title" tabindex="-1" autofocus>怎么玩？</h2><button class="round-button" data-do="close" aria-label="关闭">${r("close")}</button></div>
   <ol>
     <li><b>一个人看题</b>拿手机的人负责比划，其他人来猜。屏幕朝自己，藏好答案。</li>
     <li><b>用动作演出来</b>可以模仿声音，别说出题目里的字。要用双手？点题卡藏起答案，再把手机放桌上。</li>
     <li><b>猜对就得一分</b>点「猜对了」或「跳过」。点错可撤回，结束后也能在回顾里改分。</li>
-    <li><b>换个人接着玩</b>时间到或题卡用完会结算，也能暂停后提前结束。下次优先出没看过的题。</li>
+    <li><b>家庭挑战</b>两人各比划 5 题，跳过也算一题。中途交换手机，最后一起得分。暂停后能提前结束。</li>
   </ol>
-  ${Vt()?"":`<button class="install-button" data-do="install">${r("share")}添加到主屏幕</button>`}
-  ${rt()}
+  ${Ot()?"":`<button class="install-button" data-do="install">${r("share")}添加到主屏幕</button>`}
+  ${ft()}
   <button class="primary" data-do="close">知道啦</button>
-`;function It(){S=0,i=new H(st(h.cards,q),d),z("interlude",`
-    ${$t()}
+`;function Wt(){S=0,i=new Z(ht(u.cards,j),c),z("interlude",`
+    ${St()}
     <div class="center">
-      <div class="big-art">${Q(h.id)}</div>
-      ${qt()}
-      <h1>轮到谁比划？</h1>
-      <p>把手机交给比划的人<br>屏幕朝自己，别让猜的人看到哦</p>
+      <div class="big-art">${$(i.family?"partners":u.id)}</div>
+      ${Lt()}
+      ${i.family?"<h1>谁先来比划？</h1><p>先拿手机的人比划 5 题<br>再交换角色，一起猜完 10 题！</p>":"<h1>轮到谁比划？</h1><p>把手机交给比划的人<br>屏幕朝自己，别让猜的人看到哦</p>"}
     </div>
     <button class="primary" data-do="resume">${r("play")}准备好了，看题</button>
-  `)}var x=!1,v=!1;function _(t=""){!x&&!v&&(At(),v=!0);let{word:e,picture:n,pinyin:s,category:a,cue:c}=i.card,l=document.querySelector(".card"),p=`
-    <span class="tag">${g.find(o=>o.id===a).name}</span>
-    <span class="picture" aria-hidden="true">${P(n)}</span>
+  `)}function _t(t){I(),z("interlude handoff",`
+    <header><button class="plain" data-do="end">提前结束</button>${ot()}</header>
+    <div class="center">
+      ${rt(t)}
+      <div class="big-art">${$("partners")}</div>
+      <span class="details">前 5 题完成 · 一起猜对 ${i.score} 题</span>
+      <h1>换人比划啦！</h1>
+      <p>把手机交给刚才猜题的人<br>屏幕朝自己，准备好再看题</p>
+    </div>
+    <button class="primary" data-do="resume">准备好了，看第 6 题</button>
+  `)}var M=!1,x=!1;function rt(t){if(!t)return"";let e=t==="yes",n=e&&i.streak,s=e?n>=3?`连对 ${n} 题！`:"猜对 +1":t==="undo"?"已撤回":"跳过",a=e?`<span class="burst"><i class="star"></i><i class="star"></i>
+    ${n>=3?'<i class="ribbon"></i><i class="ribbon"></i><i class="ribbon"></i>':""}</span>`:"";return`<span class="flash ${t}" aria-hidden="true">${a}${s}${a}</span>`}function Y(t=""){!M&&!x&&(It(),x=!0);let{word:e,picture:n,pinyin:s,category:a,cue:h}=i.card,l=document.querySelector(".card"),p=`
+    <span class="tag">${m.find(o=>o.id===a).name}</span>
+    <span class="picture" aria-hidden="true">${O(n)}</span>
     <span class="word" style="--size:${Math.min(22,78/e.length)}cqw">
-      ${[...e].map((o,f)=>`<span><small>${s[f]}</small>${o}</span>`).join("")}
+      ${[...e].map((o,d)=>`<span><small>${s[d]}</small>${o}</span>`).join("")}
     </span>
-    <span class="cue">${r("bulb")}${c}</span>
+    <span class="cue">${r("bulb")}${h}</span>
     <span class="hint">轻点题卡藏起答案</span>
-  `,u=`
+  `,f=`
     <span class="tag">第 ${i.history.length+1} 题</span>
     <span class="mystery">?</span>
-    <span>${v?"答案藏好啦":"准备下一题"}</span>
-    <span class="hint">${v?"轻点再看一次":"拿起手机，轻点看题"}</span>
-  `;l.classList.toggle("covered",x),l.setAttribute("aria-label",x?"轻点看题":`${e}，${c}。轻点藏起答案`),l.innerHTML=(x?u:p)+(t?`<span class="flash ${t}" aria-hidden="true">${t==="yes"?"猜对 +1":t==="undo"?"已撤回":"跳过"}</span>`:"");for(let o of document.querySelectorAll(".answers button"))o.disabled=!v;document.querySelector("#score").textContent=i.score,document.querySelector("#undo").disabled=!i.history.length}var D=t=>Math.floor(t/60)+":"+String(t%60).padStart(2,"0");function yt(){if(i.tick(performance.now()),i.state==="finished")return T();let t=document.querySelector("#clock"),e=Math.ceil(i.remaining/1e3);e<=5&&t.textContent!==D(e)&&j("tick"),t.textContent=D(e),t.parentElement.classList.toggle("urgent",e<=10),document.querySelector(".progress i").style.transform=`scaleX(${i.remaining/(d*1e3)})`}function Bt(){let t=i.state==="ready";t&&(x=!1,v=!1),i.resume(performance.now()),z("playing",`
+    <span>${x?"答案藏好啦":"准备下一题"}</span>
+    <span class="hint">${x?"轻点再看一次":"拿起手机，轻点看题"}</span>
+  `;l.classList.toggle("covered",M),l.setAttribute("aria-label",M?"轻点看题":`${e}，${h}。轻点藏起答案`),l.innerHTML=(M?f:p)+rt(t);for(let o of document.querySelectorAll(".answers button"))o.disabled=!x;document.querySelector("#score").textContent=i.score,i.limit&&(document.querySelector("#clock").textContent=`第 ${i.history.length+1} / ${i.limit} 题`,document.querySelector(".steps").innerHTML=i.deck.map((o,d)=>`<i class="${d===i.history.length?"current":i.history[d]?.right?"right":i.history[d]?"skip":""}"></i>`).join("")),document.querySelector("#undo").disabled=!i.canUndo}var tt=t=>Math.floor(t/60)+":"+String(t%60).padStart(2,"0");function xt(){if(i.tick(performance.now()),i.state==="finished")return P();let t=document.querySelector("#clock"),e=Math.ceil(i.remaining/1e3);e<=5&&t.textContent!==tt(e)&&L("tick"),t.textContent=tt(e),t.parentElement.classList.toggle("urgent",e<=10),document.querySelector(".progress i").style.transform=`scaleX(${i.remaining/(i.seconds*1e3)})`}function Jt(){let t=i.state==="ready";(t||i.state==="handoff")&&(M=!1,x=!1),i.resume(performance.now()),z("playing",`
     <header>
       <div class="points">${r("check")}<strong id="score"></strong></div>
-      <div class="clock">${r("time")}<span id="clock">${d?"":"不限时"}</span></div>
-      <div class="tools">${nt()?V():""}<button class="plain pause" data-do="pause">${r("pause")}暂停</button></div>
+      <div class="clock">${i.limit?"":r("time")}<span id="clock">${c.label}</span></div>
+      <div class="tools">${st()?F():""}<button class="plain pause" data-do="pause">${r("pause")}暂停</button></div>
     </header>
-    ${d?'<div class="progress"><i></i></div>':""}
+    ${i.seconds?'<div class="progress"><i></i></div>':""}
+    ${i.limit?`<div class="steps${i.family?" halves":""}" aria-hidden="true"></div>`:""}
     <button class="card" data-do="flip" aria-live="polite" aria-atomic="true"></button>
     <button data-do="undo" class="plain" id="undo">${r("undo")}撤回上一题</button>
     <div class="answers">
       <button class="primary secondary" data-do="skip">${r("skip")}跳过</button>
       <button class="primary" data-do="yes">${r("check")}猜对了</button>
     </div>
-  `),_(),t&&ft(h.name,d),d&&(yt(),kt=setInterval(yt,100)),Tt()}function it(){if(i.pause(performance.now()),i.state==="finished")return T();Y(),z("interlude",`
-    <header><div class="brand"><img src="./logo.svg" alt="">家庭游乐盒</div>${Mt()}</header>
+  `),Y(),t&&wt(u.name,c),i.seconds&&(xt(),$t=setInterval(xt,100)),Ft()}function lt(){if(i.pause(performance.now()),i.state==="finished")return P();I(),z("interlude",`
+    <header><div class="brand"><img src="./logo.svg" alt="">家庭游乐盒</div>${ot()}</header>
     <div class="center">
-      <div class="big-art">${Q(h.id)}</div>
-      ${qt()}
+      <div class="big-art">${$(u.id)}</div>
+      ${Lt()}
       <h1>已暂停</h1>
-      <p>猜对了 ${i.score} 题${d?" · 剩余 "+D(Math.ceil(i.remaining/1e3)):""}</p>
+      <p>猜对了 ${i.score} 题${i.seconds?" · 剩余 "+tt(Math.ceil(i.remaining/1e3)):""}</p>
     </div>
     <button class="primary" data-do="resume">${r("play")}继续游戏</button>
     <button class="plain footer-action" data-do="${i.history.length?"end":"home"}">${i.history.length?"结束本轮":"返回选题"}</button>
-  `)}function Lt({card:t,right:e},n){let s=e?"猜对":"跳过";return`<button class="verdict${e?" correct":""}" data-do="revise" data-id="${n}"
+  `)}function Ht({card:t,right:e},n){let s=e?"猜对":"跳过";return`<button class="verdict${e?" correct":""}" data-do="revise" data-id="${n}"
     aria-label="${t.word}，${s}，点按改为${e?"跳过":"猜对"}">
-    ${r(e?"check":"skip")}${s}</button>`}function T(){Y(),pt(i.reason),i.reason!=="manual"&&j("finish");let t={timeout:"时间到啦！",empty:"题卡全部玩完啦！",manual:"本轮结束"}[i.reason];z("results",`
-    ${$t()}
-    <div class="summary">
-      <div class="trophy" aria-hidden="true">🏆</div>
-      <p>${t}</p>
-      <h1 aria-live="polite">猜对了 <strong id="final-score">${i.score}</strong> 题</h1>
-      <span class="details">${h.name} · ${tt(d)} · 跳过 <span id="skips">${i.history.length-i.score}</span> 题</span>
+    ${r(e?"check":"skip")}${s}</button>`}function P(t=""){I(),kt(i.reason),i.reason!=="manual"&&L("finish");let e={timeout:"时间到啦！",empty:"题卡全部玩完啦！",limit:"本轮完成！",manual:"本轮结束"}[i.reason];z("results",`
+    ${St()}
+    <div class="summary${i.award?" win":""}">
+      <div class="trophy" aria-hidden="true">🏆${rt(t)}</div>
+      <p id="subtitle" aria-live="polite">${i.award||e}</p>
+      <h1 aria-live="polite">${i.family?"一起猜对":"猜对了"} <strong id="final-score">${i.score}</strong> 题</h1>
+      <span class="details">${u.name} · ${i.limit?"已答 "+i.history.length+" 题":c.label} · 跳过 <span id="skips">${i.history.length-i.score}</span> 题</span>
     </div>
     <section>
       <div class="section-title"><h2>本轮回顾</h2>${i.history.length?"<span>点右侧结果可改分</span>":""}</div>
-      <ul>${i.history.map((e,n)=>`<li><span aria-hidden="true">${P(e.card.picture)}</span>${e.card.word}
-          ${Lt(e,n)}</li>`).join("")||'<li class="empty">这一轮还没答题，再试试吧！</li>'}</ul>
+      <ul>${i.history.map((n,s)=>`<li><span aria-hidden="true">${O(n.card.picture)}</span>${n.card.word}
+          ${Ht(n,s)}</li>`).join("")||'<li class="empty">这一轮还没答题，再试试吧！</li>'}</ul>
     </section>
     <div class="replay">
       <button class="primary" data-do="ready">${r("again")}再来一轮</button>
       <button class="plain footer-action" data-do="home">重新选题</button>
     </div>
-  `)}document.addEventListener("click",t=>{let e=t.target.closest("button[data-do]");if(!e||e.disabled)return;let{do:n,id:s}=e.dataset;if(n==="sound"){y=!y,e.outerHTML=et(),mt(),y&&j("tap");return}if(n==="topic"||n==="time"){n==="topic"?(h=g.find(a=>a.id===s),document.querySelector("#count").textContent=X()):d=Number(s);for(let a of e.parentElement.children)a.setAttribute("aria-pressed",a===e);mt();return}if(["yes","skip","undo"].includes(n)&&i?.state==="playing"){let a=performance.now();if(n==="undo")i.undo(a),S=0;else{if(a<S)return;i.answer(n==="yes",a),S=a+320}if(i.state==="finished")return T();v=n==="undo",j(n==="undo"?"tap":n),_(n);return}switch(n){case"revise":{let a=Number(s);i.revise(a),e.outerHTML=Lt(i.history[a],a),document.querySelector("#final-score").textContent=i.score,document.querySelector("#skips").textContent=i.history.length-i.score;break}case"home":Qt();break;case"help":G.showModal();break;case"install":J();break;case"fullscreen":Pt();break;case"close":e.closest("dialog").close();break;case"ready":(performance.now()>=S||!i)&&It();break;case"flip":x=!x,_();break;case"resume":j("tap"),Bt();break;case"pause":it();break;case"end":i.finish(),T();break}});function St(){i?.state==="playing"&&it()}document.addEventListener("visibilitychange",()=>{document.hidden&&St()});window.addEventListener("pagehide",St);Qt();lt();gt(G);})();
+  `)}document.addEventListener("click",t=>{let e=t.target.closest("button[data-do]");if(!e||e.disabled)return;let{do:n,id:s}=e.dataset;if(!(i?.state==="handoff"&&performance.now()<S&&["resume","end"].includes(n))){if(n==="sound"){b=!b,e.outerHTML=at(),D(),b&&L("tap");return}if(n==="topic"){u=m.find(a=>a.id===s),document.querySelector("#count").textContent=nt();for(let a of e.parentElement.children)a.setAttribute("aria-pressed",a===e);D();return}if(["yes","skip","undo"].includes(n)&&i?.state==="playing"){let a=performance.now();if(n==="undo")i.undo(a),S=0;else{if(a<S)return;i.answer(n==="yes",a),S=a+320}if(i.state==="finished")return P(i.reason==="timeout"?"":n);if(i.state==="handoff")return L(n),_t(n);x=n==="undo",L(n==="undo"?"tap":n),Y(n);return}switch(n){case"revise":{let a=Number(s);i.revise(a),e.outerHTML=Ht(i.history[a],a),document.querySelector("#final-score").textContent=i.score,i.award&&(document.querySelector("#subtitle").textContent=i.award),document.querySelector("#skips").textContent=i.history.length-i.score;break}case"home":Et();break;case"help":et.showModal();break;case"timer":Rt();break;case"mode":Nt(s);break;case"install":K();break;case"fullscreen":Ut();break;case"close":e.closest("dialog").close();break;case"ready":(performance.now()>=S||!i)&&Wt();break;case"flip":M=!M,Y();break;case"resume":L("tap"),Jt();break;case"pause":lt();break;case"end":i.finish(),P();break}}});function Ct(){i?.state==="playing"&&lt()}document.addEventListener("visibilitychange",()=>{document.hidden&&Ct()});window.addEventListener("pagehide",Ct);Et();pt();vt(et);})();
