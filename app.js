@@ -1,4 +1,4 @@
-(()=>{var qa=[["animals","动物王国",`
+(()=>{var La=[["animals","动物王国",`
 *大象 @elephant dà xiàng | 手臂当长鼻子甩一甩
 *小猫 @cat xiǎo māo | 伸出小爪子，舔一舔
 *小狗 @dog xiǎo gǒu | 吐着舌头，摇摇尾巴
@@ -270,16 +270,16 @@
 美人鱼 @mermaid měi rén yú | 梳梳长发，摆动大鱼尾
 *大力士 @strong dà lì shì | 秀出肌肉，轻松举起大石头
 侦探 @sleuth zhēn tàn | 拿着放大镜，弯腰找脚印
-`]],lt=qa.map(([t,e,a])=>({id:t,name:e,cards:a.trim().split(`
-`).map(r=>{let[o,d]=r.split(" | "),[n,b,...p]=o.replace(/^\*/,"").split(" "),Z=o.startsWith("*")?"easy":"normal";return{word:n,picture:b,pinyin:p,cue:d,category:t,level:Z}})}));lt.unshift({id:"all",name:"大杂烩",cards:lt.flatMap(t=>t.cards)});var $="#29263f",E="#fff9e7",ut="#bd7954",S="#ffc050",J="#ff775e",ct="#88c3fc",c=t=>t+`<g transform="translate(96 0) scale(-1 1)">${t}</g>`,i=(t,e,a,r,o,d=!0)=>`<ellipse cx="${t}" cy="${e}" rx="${a}" ry="${r}" fill="${o}"${d?"":' stroke="none"'}/>`,x=(t,e=14)=>c(i(48-e,t,3.7,5,$,!1)+i(49-e,t-2,1.4,1.4,"white",!1)),N=t=>c(i(25,t,6,3.5,"#ff9a83",!1)),et=t=>`<path d="M13 50C14 27 29 17 48 17C67 17 82 27 83 50C85 69 68 78 48 78C28 78 11 69 13 50Z" fill="${t}"/>`,Vt=`${i(48,60,16,12,E,!1)}
-  <path d="m44 56 4 3 4-3Z" fill="${$}"/><path d="M48 59q-3 9-9 4m9-4q3 9 9 4" stroke-width="2.6"/>`,Nt=t=>c(i(23,24,13,13,t)+i(23,24,7,7,"#ffb294",!1)),L1=(t,e)=>`${c('<path d="M27 32 21 6Q38 9 38 23Z" fill="'+t+'"/>')}
+`]],lt=La.map(([t,e,a])=>({id:t,name:e,cards:a.trim().split(`
+`).map(r=>{let[o,d]=r.split(" | "),[n,b,...h]=o.replace(/^\*/,"").split(" "),Z=o.startsWith("*")?"easy":"normal";return{word:n,picture:b,pinyin:h,cue:d,category:t,level:Z}})}));lt.unshift({id:"all",name:"大杂烩",cards:lt.flatMap(t=>t.cards)});var $="#29263f",E="#fff9e7",Mt="#bd7954",S="#ffc050",J="#ff775e",ct="#88c3fc",p=t=>t+`<g transform="translate(96 0) scale(-1 1)">${t}</g>`,i=(t,e,a,r,o,d=!0)=>`<ellipse cx="${t}" cy="${e}" rx="${a}" ry="${r}" fill="${o}"${d?"":' stroke="none"'}/>`,x=(t,e=14)=>p(i(48-e,t,3.7,5,$,!1)+i(49-e,t-2,1.4,1.4,"white",!1)),N=t=>p(i(25,t,6,3.5,"#ff9a83",!1)),tt=t=>`<path d="M13 50C14 27 29 17 48 17C67 17 82 27 83 50C85 69 68 78 48 78C28 78 11 69 13 50Z" fill="${t}"/>`,Ct=`${i(48,60,16,12,E,!1)}
+  <path d="m44 56 4 3 4-3Z" fill="${$}"/><path d="M48 59q-3 9-9 4m9-4q3 9 9 4" stroke-width="2.6"/>`,Nt=t=>p(i(23,24,13,13,t)+i(23,24,7,7,"#ffb294",!1)),L1=(t,e)=>`${p('<path d="M27 32 21 6Q38 9 38 23Z" fill="'+t+'"/>')}
   ${i(48,44,26,31,t)}${x(41,10)}${i(48,65,23,16,"#ffd7ab")}
-  <path d="M38 63v3m20-3v3M32 19Q43 3 69 19L58 21Q60 28 44 34L48 25 35 29Z" fill="${e}"/>`,V1=`<path d="M32 24 27 7l13 7 8-11 8 11 13-7-5 17Z" fill="${S}"/>`,La='<path d="M23 39Q22 15 47 14T73 39Q58 39 48 28Q41 39 23 39Z" fill="#714231"/>',F=`${i(48,41,27,25,"#ffd29d")}${La}${x(43,11)}
-  <path d="M42 52q6 7 12 0" stroke-width="2.8"/>`,R=t=>`<path d="M19 81Q21 56 48 56T77 81Z" fill="${t}"/>`,A=(t="#ffdb69")=>i(48,44,35,34,t),Ut=c('<path d="m27 32 11 6-11 4" stroke-width="4"/>'),Ue=c('<path d="M26 28q8-1 11-6"/>'),me='<path d="M39 60q9-10 18 0"/>',C1=`<path d="M73 25Q64 25 66 16L73 4 80 16Q82 25 73 25Z" fill="${ct}"/>`,Va=`<path d="M31 48Q48 51 65 48Q63 66 48 66Q33 66 31 48Z" fill="${J}"/>`,S1=t=>`${i(10,20,12,12,t)}${i(28,34,32,31,t)}
-  <path d="M26 30q7 6 14 0"/>${i(51,39,5,4,$,!1)}${i(22,40,7,4,"#ff9a83",!1)}`,Oe=`${R(E)}<path d="m36 61 12 20 12-20" fill="${ct}"/>`,Ca='<path d="M43 24v-8m0 4 9-5m-9 5 9 6m-9-6-8-5m8 5-8 6m8-6v10" stroke="#408cc4"/>',j1={octopus:`${i(48,35,31,28,"#ff8686")}
-    ${c('<path d="M24 50Q18 65 8 52Q-1 74 22 68Q19 82 35 77Q45 84 48 68" fill="#ff8686"/>')}
-    ${x(32)}${N(44)}${i(48,46,7,6,"#ffd1b1")}${i(48,46,3,2,$,!1)}`,spider:`${c('<path d="M22 38 14 26 16 13M19 44 6 39 4 26M19 52 4 58v11m22-9L16 73l2 8" stroke-width="5"/>')}
-    <path d="M48 21V2"/>${i(48,45,31,28,"#444461")}${c(i(37,42,9,11,E,!1)+i(39,44,4,5,$,!1))}
+  <path d="M38 63v3m20-3v3M32 19Q43 3 69 19L58 21Q60 28 44 34L48 25 35 29Z" fill="${e}"/>`,V1=`<path d="M32 24 27 7l13 7 8-11 8 11 13-7-5 17Z" fill="${S}"/>`,Va='<path d="M23 39Q22 15 47 14T73 39Q58 39 48 28Q41 39 23 39Z" fill="#714231"/>',F=`${i(48,41,27,25,"#ffd29d")}${Va}${x(43,11)}
+  <path d="M42 52q6 7 12 0" stroke-width="2.8"/>`,R=t=>`<path d="M19 81Q21 56 48 56T77 81Z" fill="${t}"/>`,A=(t="#ffdb69")=>i(48,44,35,34,t),Ut=p('<path d="m27 32 11 6-11 4" stroke-width="4"/>'),Ue=p('<path d="M26 28q8-1 11-6"/>'),me='<path d="M39 60q9-10 18 0"/>',C1=`<path d="M73 25Q64 25 66 16L73 4 80 16Q82 25 73 25Z" fill="${ct}"/>`,Ca=`<path d="M31 48Q48 51 65 48Q63 66 48 66Q33 66 31 48Z" fill="${J}"/>`,S1=t=>`${i(10,20,12,12,t)}${i(28,34,32,31,t)}
+  <path d="M26 30q7 6 14 0"/>${i(51,39,5,4,$,!1)}${i(22,40,7,4,"#ff9a83",!1)}`,Oe=`${R(E)}<path d="m36 61 12 20 12-20" fill="${ct}"/>`,Sa='<path d="M43 24v-8m0 4 9-5m-9 5 9 6m-9-6-8-5m8 5-8 6m8-6v10" stroke="#408cc4"/>',j1={octopus:`${i(48,35,31,28,"#ff8686")}
+    ${p('<path d="M24 50Q18 65 8 52Q-1 74 22 68Q19 82 35 77Q45 84 48 68" fill="#ff8686"/>')}
+    ${x(32)}${N(44)}${i(48,46,7,6,"#ffd1b1")}${i(48,46,3,2,$,!1)}`,spider:`${p('<path d="M22 38 14 26 16 13M19 44 6 39 4 26M19 52 4 58v11m22-9L16 73l2 8" stroke-width="5"/>')}
+    <path d="M48 21V2"/>${i(48,45,31,28,"#444461")}${p(i(37,42,9,11,E,!1)+i(39,44,4,5,$,!1))}
     <path d="M42 58q6 5 12 0" stroke="white"/>`,mosquito:`<path d="M23 43 4 66M35 51 22 71M47 50 58 77m-8-25 26 9" stroke-width="4"/>
     ${i(45,27,10,18,"#c7edfe")}<ellipse cx="63" cy="27" rx="10" ry="21" transform="rotate(49 63 27)" fill="#c7edfe"/>
     ${i(60,45,29,10,"#8f89b6")}<path d="M55 36v17m12-17v17m11-15v13"/>
@@ -296,58 +296,58 @@
     <path d="M47 61Q36 29 54 48Q74 30 66 60" fill="#e8a268"/>
     ${i(56,56,13,10,"#ffd39d")}<path d="M51 54v1m10-1v1"/>
     <path d="M31 56Q52 66 72 59Q61 96 31 56Z" fill="#ffdfac"/>`,frog:`${i(48,50,39,28,"#80d064")}
-    ${c(i(28,29,16,17,"#80d064")+i(28,29,10,11,"white",!1)+i(30,30,5,6,$,!1))}
+    ${p(i(28,29,16,17,"#80d064")+i(28,29,10,11,"white",!1)+i(30,30,5,6,$,!1))}
     ${N(53)}<path d="M31 55q18 18 34 0"/>`,rooster:`<path d="M29 34Q9 6 34 13Q42-6 53 12Q79 1 71 31" fill="${J}"/>
     ${i(47,49,32,29,E)}${x(47)}${i(48,69,8,13,J)}
     <path d="M36 57 48 49 60 57 48 66Z" fill="${S}"/>`,fish:`<path d="M29 24 49 8 61 28M30 62 55 78 60 58M64 42 89 24V64Z" fill="#ffa74f"/>
     ${i(40,44,33,23,"#74cafa")}${i(23,40,4,5,$,!1)}
-    <path d="M37 24Q54 44 37 65M10 49l7 2M47 44 58 37V52Z" fill="#ffe49a"/>`,crab:`${c('<path d="M26 45 16 34Q-3 29 7 9L16 20 27 12Q37 29 21 34M21 47 7 55m15 2L9 68m21-5-7 14" fill="#ff8269"/>')}
+    <path d="M37 24Q54 44 37 65M10 49l7 2M47 44 58 37V52Z" fill="#ffe49a"/>`,crab:`${p('<path d="M26 45 16 34Q-3 29 7 9L16 20 27 12Q37 29 21 34M21 47 7 55m15 2L9 68m21-5-7 14" fill="#ff8269"/>')}
     ${i(48,49,30,21,"#ff7763")}${x(44,10)}
-    <path d="M42 55q6 6 12 0"/>`,turtle:`${c(i(21,35,13,10,"#94d979")+i(24,72,10,8,"#94d979"))}
+    <path d="M42 55q6 6 12 0"/>`,turtle:`${p(i(21,35,13,10,"#94d979")+i(24,72,10,8,"#94d979"))}
     ${i(48,53,28,27,"#76be5f")}
     <path d="M35 45H61L65 60 48 71 31 60ZM48 71v8M31 60l-9 4m43-4 9 4" fill="#b7dc67"/>
     ${i(48,21,18,16,"#94d979")}${x(21,9)}`,snake:`<path d="M16 57C-13 84 90 91 83 62Q81 51 59 52Q80 14 49 14L29 35Q7 76 64 64Q31 77 16 57Z" fill="#83d07d"/>
     ${i(37,25,27,19,"#97de76")}${i(23,24,4,5,$,!1)}${i(45,24,4,5,$,!1)}
     <path d="M29 35 16 46 8 44m8 2-2 7" stroke="#e15251"/>`,horse:`${L1("#c77d4b","#683920")}`,zebra:`${L1(E,$)}
-    ${c('<path d="m25 36 8 6m-8 4 6 5m2-24 6 6" stroke-width="4"/>')}`,mouse:`${c(i(19,25,16,16,"#b2bfd6")+i(19,25,10,10,"#f8aeaa",!1))}
-    ${et("#b2bfd6")}${x(43)}${Vt}${c('<path d="M26 57 6 53m20 12L9 69"/>')}`,crocodile:`<path d="M7 40 43 34Q49 15 66 20L75 15 79 28 89 30 82 41Q92 71 66 71H18Q1 65 7 40Z" fill="#76c374"/>
+    ${p('<path d="m25 36 8 6m-8 4 6 5m2-24 6 6" stroke-width="4"/>')}`,mouse:`${p(i(19,25,16,16,"#b2bfd6")+i(19,25,10,10,"#f8aeaa",!1))}
+    ${tt("#b2bfd6")}${x(43)}${Ct}${p('<path d="M26 57 6 53m20 12L9 69"/>')}`,crocodile:`<path d="M7 40 43 34Q49 15 66 20L75 15 79 28 89 30 82 41Q92 71 66 71H18Q1 65 7 40Z" fill="#76c374"/>
     ${i(57,31,8,9,"white")}${i(54,31,3,4,$,!1)}
-    <path d="M7 51H68M15 51l5 9 5-9m6 0 5 9 5-9m6 0 5 9 5-9M18 43h2" fill="white"/>`,cow:`${c('<path d="M29 29Q4 7 4 32Q8 43 29 33M38 23 25 6 21 24" fill="#e9af6f"/>')}
-    ${et(E)}${i(29,38,12,16,$,!1)}${x(42)}${i(33,42,3,5,"white",!1)}
-    ${i(48,62,28,17,"#ffb2af")}${c(i(38,61,3,5,$,!1))}`,sheep:`${c(i(14,44,10,9,ut))}
+    <path d="M7 51H68M15 51l5 9 5-9m6 0 5 9 5-9m6 0 5 9 5-9M18 43h2" fill="white"/>`,cow:`${p('<path d="M29 29Q4 7 4 32Q8 43 29 33M38 23 25 6 21 24" fill="#e9af6f"/>')}
+    ${tt(E)}${i(29,38,12,16,$,!1)}${x(42)}${i(33,42,3,5,"white",!1)}
+    ${i(48,62,28,17,"#ffb2af")}${p(i(38,61,3,5,$,!1))}`,sheep:`${p(i(14,44,10,9,Mt))}
     ${Array.from({length:10},(t,e)=>i(48+Math.round(25*Math.cos(e*.628)),44+Math.round(25*Math.sin(e*.628)),13,13,E)).join("")}
-    ${i(48,44,29,29,E,!1)}${i(48,48,24,23,"#e7b981")}${x(44,10)}${Vt}`,gorilla:`${Nt("#575678")}${et("#565878")}
+    ${i(48,44,29,29,E,!1)}${i(48,48,24,23,"#e7b981")}${x(44,10)}${Ct}`,gorilla:`${Nt("#575678")}${tt("#565878")}
     <path d="M48 39Q21 21 25 48L30 61H66L71 48Q75 21 48 39Z" fill="#aa9da8" stroke="none"/>
     ${x(46)}${i(48,65,23,15,"#b6a6a8")}
     <path d="M42 59h1m10 0h1M39 71h19"/>`,camel:`<path d="M17 20Q12 60 27 62L28 79H36L39 63H67L70 79H78V58Q84 16 61 36Q51 45 47 31Q37 18 30 47L31 20Z" fill="#e6b16d"/>
     ${i(20,18,17,11,"#ffcf82")}${i(26,16,3,3,$,!1)}
     <path d="M5 20h9M77 48l12 10" />`,rhino:`<path d="M24 40Q34 18 51 22L67 10 70 31Q98 70 54 73H24Q3 69 9 49Z" fill="#aab9c8"/>
     <path d="M11 50Q6 31 14 14Q17 32 34 43Z" fill="${E}"/>${i(48,40,4,5,$,!1)}
-    <path d="M20 61h4m12 0q5 7 11 0"/>`,hippo:`${Nt("#ada1dc")}${et("#aea0d7")}${x(31)}
-    ${i(48,58,36,21,"#d1bceb")}${c(i(27,53,4,5,$,!1))}
+    <path d="M20 61h4m12 0q5 7 11 0"/>`,hippo:`${Nt("#ada1dc")}${tt("#aea0d7")}${x(31)}
+    ${i(48,58,36,21,"#d1bceb")}${p(i(27,53,4,5,$,!1))}
     <path d="M29 63H67M35 63v9h8v-9m10 0v9h8v-9" fill="white"/>`,hedgehog:`<path d="M10 64 7 43 19 39 13 22 32 24 35 8 48 16 60 4 67 20 82 17 79 32 92 37 81 50 90 62 70 73Z" fill="#a97151"/>
     <path d="M8 62 32 41Q46 32 57 64H79Q68 84 18 75Z" fill="#ffe4b5"/>${i(33,53,3,4,$)}${i(9,62,5,5,$)}`,owl:`<path d="M17 54 15 9 37 19Q48 16 60 19L81 9 79 54C79 91 17 91 17 54Z" fill="#c7855c"/>
-    ${c(i(32,40,15,16,E)+i(34,40,8,9,$,!1)+i(32,37,3,3,"white",!1))}
-    <path d="M40 52 48 45 56 52 48 62Z" fill="${S}"/><path d="m35 63 4 5 3-4m12 0 4 5 4-6"/>`,shy:`${A()}${c(i(28,51,10,7,"#ff8d87",!1)+'<path d="M25 39q6-10 14-1m-16 15 3-5m3 6 3-5" stroke-width="2.8"/>')}
+    ${p(i(32,40,15,16,E)+i(34,40,8,9,$,!1)+i(32,37,3,3,"white",!1))}
+    <path d="M40 52 48 45 56 52 48 62Z" fill="${S}"/><path d="m35 63 4 5 3-4m12 0 4 5 4-6"/>`,shy:`${A()}${p(i(28,51,10,7,"#ff8d87",!1)+'<path d="M25 39q6-10 14-1m-16 15 3-5m3 6 3-5" stroke-width="2.8"/>')}
     <path d="M40 55q8 10 16 0"/>`,surprised:`${A()}${x(36,15)}${i(48,57,8,9,$)}
-    ${c('<path d="M23 26q6-6 13-4M10 29 3 21M17 18 14 8"/>')}`,smug:`<g transform="rotate(-13 48 44)">${A()}${N(50)}
+    ${p('<path d="M23 26q6-6 13-4M10 29 3 21M17 18 14 8"/>')}`,smug:`<g transform="rotate(-13 48 44)">${A()}${N(50)}
     <path d="m23 37 16 1m18-2 14-4M37 54Q58 61 65 47M27 27l9 2m23-6 9-4"/>
     <path d="M77 9 80 17 88 20 80 23 77 31 74 23 66 20 74 17Z" fill="white" stroke-width="2.6"/></g>`,blank:`${A()}${x(43,17)}
     <path d="M43 57h10" stroke-width="3"/>
     ${[64,76,88].map(t=>i(t,13,4,4,E,!1)+i(t,13,2.8,2.8,$,!1)).join("")}`,yawn:`${A()}${Ue}
-    ${c('<path d="M24 37q6 7 14 0"/>')}${i(48,57,11,15,"#874342")}
+    ${p('<path d="M24 37q6 7 14 0"/>')}${i(48,57,11,15,"#874342")}
     <path d="M55 83Q39 61 53 58Q53 47 65 50Q78 51 71 76Z" fill="#ffb451"/>
     <path d="M6 49Q1 40 9 38m-4 26q-4-8 3-8" stroke="#66a7e4"/>`,wink:`${A()}${N(47)}${i(33,38,4,6,$,!1)}
     <path d="M70 32 57 39 70 42M37 53q13 14 24-2"/>
     <path d="m76 23 5 9 10 3-10 3-5 9-4-9-10-3 10-3Z" fill="${E}" stroke-width="2.2"/>`,frown:`${A()}${x(43)}
-    ${c('<path d="M25 27 40 35M34 20l7 5m1-11 1 6"/>')}
+    ${p('<path d="M25 27 40 35M34 20l7 5m1-11 1 6"/>')}
     <path d="M38 61q9-7 20 0"/>`,tongue:`${A()}${x(37)}${N(46)}
     <path d="M29 49Q48 54 67 49Q64 68 48 69Q32 68 29 49Z" fill="${$}"/>
     <path d="M37 57Q48 53 59 57V69Q48 91 37 69ZM48 57v7" fill="#ff7681"/>`,silly:`<g transform="rotate(14 48 44)">${A()}
     ${i(32,35,13,14,"white")}${i(60,38,9,9,"white")}
     ${i(37,32,5,5,$,!1)}${i(58,41,4,4,$,!1)}
-    <path d="M34 61Q48 71 71 48M57 61Q75 45 77 67Q72 84 57 61Z" fill="#ff817a"/></g>`,pout:`${A()}${x(38)}${c(i(28,55,11,9,"#ffae64",!1))}
-    <path d="M43 51q15 0 7 7 9 8-7 7" stroke-width="4"/>`,coverEars:`${A()}${Ut}${me}${c('<path d="M9 32Q1 35 6 58L17 73Q32 77 21 53L19 36Q18 30 9 32Z" fill="#ffba57"/><path d="M15 25 6 17m17-2-4-9" stroke="#ff814b"/>')}`,policeOfficer:`${R("#557dd6")}${F}
+    <path d="M34 61Q48 71 71 48M57 61Q75 45 77 67Q72 84 57 61Z" fill="#ff817a"/></g>`,pout:`${A()}${x(38)}${p(i(28,55,11,9,"#ffae64",!1))}
+    <path d="M43 51q15 0 7 7 9 8-7 7" stroke-width="4"/>`,coverEars:`${A()}${Ut}${me}${p('<path d="M9 32Q1 35 6 58L17 73Q32 77 21 53L19 36Q18 30 9 32Z" fill="#ffba57"/><path d="M15 25 6 17m17-2-4-9" stroke="#ff814b"/>')}`,policeOfficer:`${R("#557dd6")}${F}
     <path d="M25 24Q6 17 14 14L48 4 82 14Q90 17 71 24V32H25Z" fill="#6085d6"/>
     <path d="M39 15 48 12 57 15V22L48 28 39 22Z" fill="${S}"/>
     <path d="M32 65 62 80" stroke="white" stroke-width="6"/>
@@ -376,24 +376,24 @@
     <path d="M71 81 86 39"/><path d="M74 59 90 65V81L65 75Z" fill="#d4965d"/>`,dentist:`${Oe}${F}
     <path d="M28 47Q48 42 68 47V57Q48 75 28 57Z" fill="#a4e8fa"/>
     <path d="M26 59Q12 49 6 62L11 80Q15 86 18 70Q23 86 27 79L31 62Z" fill="white"/>
-    <path d="M79 80 83 58"/>${i(84,49,8,10,ct)}`,tiger:`${Nt(S)}${et("#ffac42")}${x(43)}${Vt}
+    <path d="M79 80 83 58"/>${i(84,49,8,10,ct)}`,tiger:`${Nt(S)}${tt("#ffac42")}${x(43)}${Ct}
     <path d="M37 23H59M48 19V37m-8-8h16m-18 8h20M16 41l8 4m-9 9h9m-6 9 7-3m55-19-8 4m9 9h-9m6 9-7-3" stroke-width="3"/>`,squirrel:`<path d="M29 68C-23 5 26-8 40 19Q47 39 26 33Q48 47 52 71Z" fill="#c78151"/>
-    <g transform="translate(30 18) scale(.75)">${Nt(ut)}${et(ut)}${x(41)}
-    ${i(48,60,25,17,"#ffe2af",!1)}${Vt}
+    <g transform="translate(30 18) scale(.75)">${Nt(Mt)}${tt(Mt)}${x(41)}
+    ${i(48,60,25,17,"#ffe2af",!1)}${Ct}
     <path d="M41 67v10h14V67m-7 0v10" stroke-width="2.5" fill="white"/></g>`,duck:`<path d="M28 43Q4 12 45 6Q74 6 65 40L91 37Q88 90 31 79Q-12 70 28 43Z" fill="#ffdb57"/>
     <path d="M26 22Q17 31 6 29Q6 45 30 40Z" fill="#ff8f46"/>
     ${i(40,25,4,5,$,!1)}${i(50,34,7,4,"#ffa582",!1)}
     <path d="M39 59Q39 48 75 51Q65 77 39 64Z" fill="#fff2ad"/>`,chick:`<path d="M40 29Q25 8 37 7L48 16Q52 2 63 7L55 26M36 68v12h-7m30-12v12h7" fill="${S}"/>
-    ${c(i(18,53,12,10,S))}${i(48,46,30,29,"#ffe260")}${x(39)}${N(50)}
+    ${p(i(18,53,12,10,S))}${i(48,46,30,29,"#ffe260")}${x(39)}${N(50)}
     <path d="M37 51 48 45 59 51 48 58Z" fill="#ffa452"/>`,giraffe:`<path d="M32 39V10m31 29V10" stroke-width="7"/>
-    ${c(i(32,10,6,6,ut)+i(18,27,13,8,S))}
+    ${p(i(32,10,6,6,Mt)+i(18,27,13,8,S))}
     ${i(48,45,24,28,"#ffd269")}${x(41,11)}${i(48,64,25,16,"#ffda9f")}
-    ${c(i(39,61,3,3,ut,!1)+i(30,39,4,7,ut,!1))}
+    ${p(i(39,61,3,3,Mt,!1)+i(30,39,4,7,Mt,!1))}
     <path d="M38 68q10 8 20 0" stroke-width="2.7"/>`,shark:`<path d="M6 50Q17 29 38 30L44 10Q59 16 62 32L74 43 90 27Q95 47 87 51Q95 60 91 73L73 57Q25 82 6 50Z" fill="#7baad4"/>
     <path d="M7 51H51Q29 83 7 51Z" fill="#fff9ef"/>
     <path d="M12 51l6 9 6-9 6 9 6-9 5 7 6-7M57 40l-2 10m8-7-2 10" stroke-width="2.8"/>
-    ${i(29,40,4,4,$,!1)}`,butterfly:`${c('<path d="M48 47C14-22-16 30 20 51C-7 79 36 93 48 55Z" fill="#b59bfc"/><path d="M48 32Q45 15 33 9"/>'+i(23,35,9,10,"#ffb9bc")+i(28,63,6,6,"#ffe177"))}
-    ${i(48,55,6,20,S)}${i(48,37,9,9,"#ffdd85")}`,bee:`${c(i(37,28,14,20,"#c6edff"))}
+    ${i(29,40,4,4,$,!1)}`,butterfly:`${p('<path d="M48 47C14-22-16 30 20 51C-7 79 36 93 48 55Z" fill="#b59bfc"/><path d="M48 32Q45 15 33 9"/>'+i(23,35,9,10,"#ffb9bc")+i(28,63,6,6,"#ffe177"))}
+    ${i(48,55,6,20,S)}${i(48,37,9,9,"#ffdd85")}`,bee:`${p(i(37,28,14,20,"#c6edff"))}
     <path d="M73 47 92 56 72 62Z" fill="${$}"/>${i(51,55,30,22,"#ffdf6f")}
     <path d="M52 34Q62 56 52 76M67 38Q77 56 67 73" stroke-width="7"/>
     <path d="M22 37 11 21m23 16 6-16"/>
@@ -405,16 +405,16 @@
     <path d="m82 22 3 7 8 1-6 6 1 8-7-4-7 4 1-8-5-6 8-1Z" fill="${S}" stroke-width="2.7"/>`,teacher:`<rect x="4" y="10" width="67" height="54" rx="6" fill="#4ab6a0"/>
     <path d="M14 27h18m-9-9v18m-9 8h24" stroke="white"/>
     <g transform="translate(23 11) scale(.86)">${R(S)}${F}
-    ${c(i(36,43,11,10,"none"))}<path d="M45 42h5M16 72 1 34"/>
+    ${p(i(36,43,11,10,"none"))}<path d="M45 42h5M16 72 1 34"/>
     ${i(14,69,6,6,"#ffd29d")}</g>`,fireman:`${R("#ff6c52")}<path d="M25 74h46" stroke="${S}" stroke-width="6"/>
     ${F}<path d="M14 33Q17 6 49 6Q79 6 82 33Z" fill="#f65d4e"/>
     <rect x="10" y="28" width="76" height="9" rx="4" fill="#ff735f"/>
-    <path d="M37 16 48 12 59 16V26Q48 37 37 26Z" fill="${S}"/>`,sleuth:`${R(ut)}${F}
+    <path d="M37 16 48 12 59 16V26Q48 37 37 26Z" fill="${S}"/>`,sleuth:`${R(Mt)}${F}
     <path d="M15 31Q14 9 41 7Q66 5 71 28Z" fill="#d79a5a"/>
     <path d="M10 33Q58 22 87 30L76 36 10 36Z" fill="#ffbe66"/>
     <path d="M65 58 84 79" stroke-width="10"/><path d="M65 58 84 79" stroke="${S}" stroke-width="4"/>
     ${i(60,48,17,17,"#b6ebff")}${i(58,47,6,8,$,!1)}${i(60,44,2,2,"white",!1)}`,strong:`<g transform="translate(11 14) scale(.78)">${R(J)}${F}</g>
-    ${c('<path d="M33 72Q24 54 15 65L18 52Q28 51 21 41Q3 34 5 60Q3 80 29 80Z" fill="#ffd29d"/><path d="M15 27V15M9 30l-6-8" stroke="#ff994a"/>')}`,baby:`${c(i(17,44,11,11,"#ffc7a4"))}${i(48,44,32,30,"#ffdaa8")}
+    ${p('<path d="M33 72Q24 54 15 65L18 52Q28 51 21 41Q3 34 5 60Q3 80 29 80Z" fill="#ffd29d"/><path d="M15 27V15M9 30l-6-8" stroke="#ff994a"/>')}`,baby:`${p(i(17,44,11,11,"#ffc7a4"))}${i(48,44,32,30,"#ffdaa8")}
     <path d="M50 24Q33 14 47 6Q60 0 62 14Q61 21 54 15"/>
     ${x(41)}${N(52)}${i(48,60,13,9,"#88d7fc")}${i(48,68,7,7,"#ffd477")}`,snail:`<path d="M68 50 62 20m15 29 9-28" stroke-width="4"/>
     ${i(61,16,6,6,E)}${i(86,17,6,6,E)}
@@ -429,10 +429,10 @@
     <path d="M18 59Q21 81 53 76Q64 66 46 65L34 60" fill="#e7a878"/>
     <path d="M76 57Q64 70 43 65Q32 58 43 54L60 53" fill="${E}"/>
     <path d="M48 25C19 12 40-4 48 9C56-4 76 12 48 25Z" fill="#ff827d"/>`,scared:`${A()}${Ue}${x(38)}${i(48,59,7,10,$)}
-    ${c('<path d="M15 76Q-1 35 16 44Q33 50 29 73Q24 85 15 76Z" fill="#ffbe5b"/>')}
+    ${p('<path d="M15 76Q-1 35 16 44Q33 50 29 73Q24 85 15 76Z" fill="#ffbe5b"/>')}
     <path d="M11 26 4 15m14 4-2-12m62 11 5-12m1 20 9-7" stroke="#7592ec"/>`,angry:`${A("#ff8065")}${x(41)}${me}
-    ${c('<path d="m24 26 16 8" stroke-width="5"/>')}
-    <path d="M70 8q0 8-8 8m22 0q-8 0-8-8m0 22q0-8 8-8m-22 0q8 0 8 8" stroke="#be352b" stroke-width="3"/>`,cry:`${A()}${Ue}${c('<path d="M23 39q7 5 15 0M27 43v19m6-19v26" stroke="#5baefe" stroke-width="5"/><path d="M23 39q7 5 15 0"/>')}
+    ${p('<path d="m24 26 16 8" stroke-width="5"/>')}
+    <path d="M70 8q0 8-8 8m22 0q-8 0-8-8m0 22q0-8 8-8m-22 0q8 0 8 8" stroke="#be352b" stroke-width="3"/>`,cry:`${A()}${Ue}${p('<path d="M23 39q7 5 15 0M27 43v19m6-19v26" stroke="#5baefe" stroke-width="5"/><path d="M23 39q7 5 15 0"/>')}
     <path d="M39 61q9-28 18 0Z" fill="#d8605a"/>`,hot:`${A("#ffac67")}${Ut}${N(49)}${C1}
     <path d="M30 55h36m-19 1v12q0 13 8 13t8-13V56Z" fill="#ff737b"/>
     <path d="M55 57v9" stroke-width="2.5"/>
@@ -443,44 +443,44 @@
     <path d="M62 54C57 42 64 39 72 43C82 39 88 44 83 54L80 66Q76 72 72 59Q67 72 64 64Z" fill="white" stroke-width="3"/>
     <path d="m85 22-8 8 10-1-8 9" stroke="#e34538"/>`,tummy:`${R("#ff8f71")}
     <g transform="translate(14 -4) scale(.71)">${A()}${Ut}${me}${C1}</g>
-    ${c('<path d="M24 58q-17 14 9 18l10-1q9-9-6-11" fill="#ffcc96"/>')}
+    ${p('<path d="M24 58q-17 14 9 18l10-1q9-9-6-11" fill="#ffcc96"/>')}
     <path d="m10 46-7 7 8 2-5 8m77-18 8 7-8 5 6 7" stroke="#e34538"/>`,hiccup:`${A()}${x(37)}${N(47)}${i(48,57,6,7,$)}
     ${i(66,62,6,6,"#e9faff")+i(82,47,9,9,"#afddff")}
     <path d="M14 21 5 9m18 6L20 4M4 27h9M84 14l5-7" stroke="#6292e4"/>`,stink:`${A("#b1dd81")}${Ut}
     <path d="M32 62Q24 55 38 56Q48 46 58 56Q72 55 64 62Q48 56 32 62Z" fill="#679d56"/>
-    ${c('<path d="M10 48Q2 41 10 34T10 20M20 24q-6-6 0-13" stroke="#56a783"/>')}`,laugh:`${A()}${N(46)}${c('<path d="M26 38q7-13 15 0" stroke-width="4"/>')}${Va}
-    ${c('<path d="M11 33Q-6 50 8 52Q18 52 11 33Z" fill="#8ddaff" stroke-width="2.6"/>')}`,sleep:`${A()}${N(49)}${c('<path d="M24 40q8 9 15 0"/>')}
+    ${p('<path d="M10 48Q2 41 10 34T10 20M20 24q-6-6 0-13" stroke="#56a783"/>')}`,laugh:`${A()}${N(46)}${p('<path d="M26 38q7-13 15 0" stroke-width="4"/>')}${Ca}
+    ${p('<path d="M11 33Q-6 50 8 52Q18 52 11 33Z" fill="#8ddaff" stroke-width="2.6"/>')}`,sleep:`${A()}${N(49)}${p('<path d="M24 40q8 9 15 0"/>')}
     ${i(48,58,4,5,$)}${i(57,50,7,7,"#c3ebff")}
-    <path d="M59 22h8l-8 10h8M73 6h14L73 22h14" stroke="#486ace" stroke-width="4.8"/>`,elephant:`${c(i(20,40,16,26,ct)+i(18,40,7,17,"#efb5b9",!1))}
+    <path d="M59 22h8l-8 10h8M73 6h14L73 22h14" stroke="#486ace" stroke-width="4.8"/>`,elephant:`${p(i(20,40,16,26,ct)+i(18,40,7,17,"#efb5b9",!1))}
     ${i(48,40,27,29,"#a6d6fa")}${x(40,12)}
-    ${c('<path d="M32 52q-10 16-4 17l13-10" fill="#fffbe9"/>')}
+    ${p('<path d="M32 52q-10 16-4 17l13-10" fill="#fffbe9"/>')}
     <path d="M40 52v15Q39 83 57 81Q79 79 75 62H64Q61 73 56 66V52" fill="#a6d6fa"/>
-    <path d="M41 61h6m-6 8h6M43 25h10m-7 5h4" stroke-width="2.5" stroke="#5488bc"/>`,cat:`${c('<path d="M14 49 12 13Q12 5 19 9L42 22" fill="#ffc050"/>')}
-    ${et(S)}${c('<path d="m19 18 12 6-12 9Z" fill="#ff9a83" stroke="none"/>')}
+    <path d="M41 61h6m-6 8h6M43 25h10m-7 5h4" stroke-width="2.5" stroke="#5488bc"/>`,cat:`${p('<path d="M14 49 12 13Q12 5 19 9L42 22" fill="#ffc050"/>')}
+    ${tt(S)}${p('<path d="m19 18 12 6-12 9Z" fill="#ff9a83" stroke="none"/>')}
     <path d="M48 22v9m-12-7 2 6m22-6-2 6" stroke="#db7e38"/>
-    ${N(54)}${x(44)}${Vt}
-    ${c('<path d="m24 59-19-3m18 9L8 69" stroke-width="3"/>')}`,dog:`${et(E)}
-    ${c('<path d="M28 21Q7 5 5 43Q5 60 16 53Q23 45 28 21Z" fill="#be7854"/>')}
+    ${N(54)}${x(44)}${Ct}
+    ${p('<path d="m24 59-19-3m18 9L8 69" stroke-width="3"/>')}`,dog:`${tt(E)}
+    ${p('<path d="M28 21Q7 5 5 43Q5 60 16 53Q23 45 28 21Z" fill="#be7854"/>')}
     ${i(34,42,11,14,"#e9a775",!1)}${x(43)}
     <path d="M42 61v8q0 10 7 10t7-10v-8" fill="#ff7d78"/>
-    ${i(48,56,7,4,$,!1)}<path d="M38 60q5 8 10-1 5 9 10 1" stroke-width="3"/>`,rabbit:`${c('<path d="M24 41Q4 3 23 4Q36 3 40 34" fill="#fffdf5"/><path d="M27 34Q17 10 24 13L34 33" stroke="none" fill="#ffada0"/>')}
+    ${i(48,56,7,4,$,!1)}<path d="M38 60q5 8 10-1 5 9 10 1" stroke-width="3"/>`,rabbit:`${p('<path d="M24 41Q4 3 23 4Q36 3 40 34" fill="#fffdf5"/><path d="M27 34Q17 10 24 13L34 33" stroke="none" fill="#ffada0"/>')}
     <path d="M48 29Q76 29 82 56Q86 80 48 81Q10 80 14 56Q20 29 48 29Z" fill="#fffdf5"/>
     ${x(53,13)}${N(61)}
-    <path d="m45 60 3 2 3-2m-11 6q8 3 16 0-8 17-16 0Z" fill="#ff7967" stroke-width="2.5"/>`,bear:`${Nt(ut)}${et("#dc9766")}${x(43)}${N(55)}${Vt}`,panda:`${Nt($)}${et("#fffdf5")}${c(i(32,45,10,13,$)+i(34,42,3,4,"white",!1))}
-    ${N(59)}${Vt}`,monkey:`${c(i(15,47,11,13,ut)+i(15,47,6,7,"#ffcc8a",!1))}${et("#b57448")}
+    <path d="m45 60 3 2 3-2m-11 6q8 3 16 0-8 17-16 0Z" fill="#ff7967" stroke-width="2.5"/>`,bear:`${Nt(Mt)}${tt("#dc9766")}${x(43)}${N(55)}${Ct}`,panda:`${Nt($)}${tt("#fffdf5")}${p(i(32,45,10,13,$)+i(34,42,3,4,"white",!1))}
+    ${N(59)}${Ct}`,monkey:`${p(i(15,47,11,13,Mt)+i(15,47,6,7,"#ffcc8a",!1))}${tt("#b57448")}
     <path d="M48 33C16 9 8 71 48 71S80 9 48 33" fill="#ffdb9a" stroke="none"/>
     ${x(44,12)}${N(53)}<path d="M37 56q11 13 22 0M41 17l-3-7 10 5 7-8 1 10"/>`,penguin:`${i(48,44,34,37,"#4b577e")}
     <path d="M48 32C29 14 20 38 19 54Q18 80 48 80Q78 80 77 54C76 38 67 14 48 32Z" fill="#fffdf5"/>
     ${x(44,13)}${N(54)}
-    <path d="M37 55Q48 45 59 55Q48 68 37 55Z" fill="${S}"/>`,pig:`${c('<path d="M17 44Q-2 13 18 13L39 21" fill="#ff9ea3"/>')}${et("#ffc2bd")}
-    ${x(42)}${N(54)}${i(48,59,15,10,"#ff9099")}${c(i(43,59,2,4,$,!1))}`,whale:`<path d="M7 53Q8 21 38 25Q63 26 66 56Q84 54 79 40C66 40 68 24 68 24Q76 23 81 32Q84 23 93 23Q94 37 87 40Q93 76 45 78Q7 80 7 53Z" fill="#72bbfa"/>
+    <path d="M37 55Q48 45 59 55Q48 68 37 55Z" fill="${S}"/>`,pig:`${p('<path d="M17 44Q-2 13 18 13L39 21" fill="#ff9ea3"/>')}${tt("#ffc2bd")}
+    ${x(42)}${N(54)}${i(48,59,15,10,"#ff9099")}${p(i(43,59,2,4,$,!1))}`,whale:`<path d="M7 53Q8 21 38 25Q63 26 66 56Q84 54 79 40C66 40 68 24 68 24Q76 23 81 32Q84 23 93 23Q94 37 87 40Q93 76 45 78Q7 80 7 53Z" fill="#72bbfa"/>
     <path d="M10 60Q32 72 64 64Q78 61 85 55Q75 79 32 76Q16 73 10 60Z" fill="#e0fcff" stroke="none"/>
     ${i(25,49,3.5,4.5,$,!1)}${i(35,56,6,3,"#ff9880",!1)}
     <path d="M8 57q7 3 13 0M34 20Q29 4 21 13m17 6q5-18 14-9m-16 2V5" stroke-width="3.5"/>`,robot:`<path d="M48 15v12"/>${i(48,11,7,7,J)}
     <rect x="4" y="35" width="88" height="26" rx="6" fill="${J}"/>
     <rect x="13" y="22" width="70" height="55" rx="12" fill="#d6e9ff"/>
     <rect x="21" y="30" width="54" height="27" rx="8" fill="${$}"/>
-    ${c(i(36,44,4,7,"#88f3dd",!1))}<path d="M36 66h24" stroke-width="5"/>`,clown:`${c(i(19,44,15,21,J))}${i(48,47,31,30,E)}${x(42,12)}
+    ${p(i(36,44,4,7,"#88f3dd",!1))}<path d="M36 66h24" stroke-width="5"/>`,clown:`${p(i(19,44,15,21,J))}${i(48,47,31,30,E)}${x(42,12)}
     ${i(48,50,9,8,J)}<path d="M34 58q14 18 28 0" stroke="#e85347" stroke-width="5"/>
     <path d="M26 23 42 7l11 15Z" fill="${ct}"/>${i(40,8,5,5,S)}`,mermaid:`<path d="M23 55C12 33 21 5 45 7Q67 4 71 29L79 51Z" fill="#fd8161"/>
     ${R("#ac8adb")}${F}
@@ -498,58 +498,58 @@
     <path d="M28 37q0-10 12-13" stroke="white" stroke-width="5"/>
     <rect x="35" y="67" width="26" height="14" rx="4" fill="${ct}"/>${i(43,74,3,3,J,!1)}`,king:`${R("#c19aff")}${F}${V1}`,princess:`${R("#ffaabd")}<path d="M12 72Q21 68 18 36Q16 10 48 12T78 36Q75 68 84 72L60 69H31Z" fill="${S}"/>${F}${V1}`,cold:`${i(49,44,34,33,"#a4e5ff")}${x(40)}
     <path d="M29 58l6-5 6 6 6-6 6 6 6-6 7 6m14-30 7 4-2 9 6 5M12 36l-7 5 5 6-5 10"/>
-    ${Ca}`};var pt="#fff8dc",Y="#ffcb54",Qt="#aee9ff",$t="#ff7857",Ct="#75cd79",z1="#29263f",z=(t,e,a,r)=>`<circle cx="${t}" cy="${e}" r="${a}" fill="${r}"/>`,j=(t,e,a,r,o,d)=>`<rect x="${t}" y="${e}" width="${a}" height="${r}" rx="${o}" fill="${d}"/>`,wt=(t,e)=>`<g transform="rotate(${t} 48 44)">${e}</g>`,We=[23,73].map(t=>z(t,67,10,"#505879")+z(t,67,3,pt)).join(""),T1=`<path d="M55 25H75L91 43V65H55Z" fill="${$t}"/><path d="M64 32H81L91 45H64Z" fill="${Qt}"/>`,Sa=`<path d="M46 26Q24 28 19 9Q41 7 46 26Z" fill="${Ct}"/>`,ja='<path d="M27 23q-7-5 0-14m21 14q7-6 0-17m21 17q-7-5 0-14" stroke="#e28544"/>',za='<path d="M18 10v15m-7-7h14m51 44v17m-8-9h16" stroke="#ff9f3f" stroke-width="4.5"/>',E1={ambulance:`${j(5,18,53,48,6,"#fffdf5")}${T1}
+    ${Sa}`};var pt="#fff8dc",Y="#ffcb54",yt="#aee9ff",$t="#ff7857",St="#75cd79",z1="#29263f",z=(t,e,a,r)=>`<circle cx="${t}" cy="${e}" r="${a}" fill="${r}"/>`,j=(t,e,a,r,o,d)=>`<rect x="${t}" y="${e}" width="${a}" height="${r}" rx="${o}" fill="${d}"/>`,Qt=(t,e)=>`<g transform="rotate(${t} 48 44)">${e}</g>`,We=[23,73].map(t=>z(t,67,10,"#505879")+z(t,67,3,pt)).join(""),T1=`<path d="M55 25H75L91 43V65H55Z" fill="${$t}"/><path d="M64 32H81L91 45H64Z" fill="${yt}"/>`,ja=`<path d="M46 26Q24 28 19 9Q41 7 46 26Z" fill="${St}"/>`,za='<path d="M27 23q-7-5 0-14m21 14q7-6 0-17m21 17q-7-5 0-14" stroke="#e28544"/>',Ta='<path d="M18 10v15m-7-7h14m51 44v17m-8-9h16" stroke="#ff9f3f" stroke-width="4.5"/>',E1={ambulance:`${j(5,18,53,48,6,"#fffdf5")}${T1}
     <path d="M12 57H86" stroke="white" stroke-width="5"/>
     <path d="M24 38H42M33 29V47M21 15V9H35V15" stroke="#e64f49" stroke-width="7"/>${We}`,truck:`${T1}${j(5,11,50,53,5,Y)}<path d="M17 23v25m12-25v25m12-25v25" stroke="#db8a33"/>
     <path d="M6 62H91"/>${We}`,tractor:`<path d="M11 51V15H47L51 38H86V65H19Z" fill="#7cce71"/>
-    <path d="M19 23H40L43 38H19Z" fill="${Qt}"/>
+    <path d="M19 23H40L43 38H19Z" fill="${yt}"/>
     <path d="M68 38V19H75M7 14H52M78 47v7m-8-7v7"/>
     ${z(26,59,21,"#505879")}${z(26,59,10,Y)}${z(73,67,13,"#505879")}${z(73,67,5,Y)}`,racer:`<path d="M8 29H28V39H8ZM13 43H28L35 31H51L57 42 87 51 92 65H7Z" fill="#ff635d"/>
-    <path d="M37 42 41 27Q53 18 59 35L55 42Z" fill="${Qt}"/>
+    <path d="M37 42 41 27Q53 18 59 35L55 42Z" fill="${yt}"/>
     <path d="m42 49-6 14h8l6-14" fill="${Y}"/>${We}
     <path d="M5 14h23M36 9h11" stroke="#559adf"/>`,ship:`<path d="M38 26V8H57V26M21 49V24H74V49" fill="${pt}"/>
     <path d="M5 45 48 35 91 45 75 73H21Z" fill="#518dee"/>
     <path d="M48 37v38M27 30h10m7 0h9m7 0h8"/>
-    <path d="M6 73q10 11 21 0 10 11 21 0 10 11 21 0 10 11 21 0" stroke="#5bcdf3" stroke-width="6"/>`,board:`${wt(-16,`${[28,68].map(t=>z(t,57,9,$t)).join("")}
+    <path d="M6 73q10 11 21 0 10 11 21 0 10 11 21 0 10 11 21 0" stroke="#5bcdf3" stroke-width="6"/>`,board:`${Qt(-16,`${[28,68].map(t=>z(t,57,9,$t)).join("")}
     <path d="M5 32Q48 44 91 32Q91 49 74 49H22Q5 49 5 32Z" fill="${Y}"/>`)}
     <path d="M7 29h24M20 17h24" stroke="#5588ed"/>`,cableCar:`<path d="M4 20 91 5M38 15 49 26 68 10"/>
-    ${j(13,25,70,51,17,"#ff765c")}<path d="M20 37H76V56H20ZM39 38v18m18-18v18" fill="${Qt}"/>
+    ${j(13,25,70,51,17,"#ff765c")}<path d="M20 37H76V56H20ZM39 38v18m18-18v18" fill="${yt}"/>
     <path d="M35 66h26" stroke="#fff3c9"/>`,chair:`${j(19,6,58,39,8,"#ffc264")}<path d="M32 16v19m16-19v19m16-19v19M23 57 18 81M73 57l5 24" stroke-width="6"/>
     ${j(11,43,74,17,6,"#e99848")}`,umbrella:`<path d="M48 7V71C48 86 27 86 27 71" stroke-width="5"/>
     <path d="M6 47C8 2 87 2 90 47Q76 35 62 47Q48 35 34 47Q20 35 6 47Z" fill="#ff7565"/>
     <path d="M34 47Q33 22 48 13Q63 22 62 47Q48 35 34 47Z" fill="${Y}"/>`,shoe:`<path d="M12 26Q20 35 33 26L45 17Q60 38 85 44L90 64Q48 77 7 66V43Z" fill="#679afb"/>
     <path d="M7 56H90V67H7Z" fill="${pt}"/>
     <path d="m51 28-8 8m17-2-8 8M19 43l14 7 10-4" stroke="white" stroke-width="5"/>`,socks:`${[0,31].map((t,e)=>`<g transform="translate(${t} ${e*5}) rotate(8 35 45)">
-    <path d="M20 9H48V47Q46 68 22 75Q2 77 5 58L21 45Z" fill="${e?Qt:"#ffb8a5"}"/>
+    <path d="M20 9H48V47Q46 68 22 75Q2 77 5 58L21 45Z" fill="${e?yt:"#ffb8a5"}"/>
     <path d="M20 9H48V23H20ZM9 56 23 71Q-2 77 9 56Z" fill="${e?"#568cf7":$t}"/></g>`).join("")}`,gloves:`<g transform="rotate(-13 48 44)">
     <path d="M20 69Q3 54 6 39Q11 31 21 40V20Q19 5 34 9Q44 5 50 21L52 69Z" fill="#78adf9"/>
     ${j(19,62,34,14,4,pt)}</g>
     <path d="M47 67V36C45 11 81 10 79 38Q93 29 92 45Q90 56 80 68Z" fill="#5992f4"/>
-    ${j(46,64,36,14,4,pt)}<path d="M64 33V55M54 44H74m-17-7 14 14m-14 0 14-14" stroke="white" stroke-width="3"/>`,phone:`${wt(10,j(24,4,48,80,9,"#53587d")+j(29,13,38,59,4,Qt)+z(48,78,1,pt)+'<path d="M36 33 48 21M37 48l19-19" stroke="white" stroke-width="5"/>')}`,headphones:`<path d="M13 51C9 1 87 1 83 51" stroke-width="11"/>
+    ${j(46,64,36,14,4,pt)}<path d="M64 33V55M54 44H74m-17-7 14 14m-14 0 14-14" stroke="white" stroke-width="3"/>`,phone:`${Qt(10,j(24,4,48,80,9,"#53587d")+j(29,13,38,59,4,yt)+z(48,78,1,pt)+'<path d="M36 33 48 21M37 48l19-19" stroke="white" stroke-width="5"/>')}`,headphones:`<path d="M13 51C9 1 87 1 83 51" stroke-width="11"/>
     <path d="M13 51C9 1 87 1 83 51" stroke="#78b6fe" stroke-width="5"/>
     ${[7,64].map(t=>j(t,39,25,37,10,Y)).join("")}
     <path d="M23 47v20m50-20v20" stroke="#fa8d41" stroke-width="5"/>`,tv:`<path d="M31 6 47 22 65 6m-38 61-6 13m48 0-6-13" stroke-width="5"/>
-    ${j(5,20,86,50,9,"#ffad57")}${j(12,27,55,36,6,Qt)}
+    ${j(5,20,86,50,9,"#ffad57")}${j(12,27,55,36,6,yt)}
     ${z(79,37,4,pt)}${z(79,52,4,pt)}
     <path d="M20 42l7-7m-4 17 14-16" stroke="white"/>`,scissors:`<path d="M33 62 69 6Q83 18 46 48M65 62 27 6Q13 18 50 48" fill="#bddbf2"/>
     ${z(27,66,14,$t)}${z(69,66,14,$t)}${z(27,66,6,pt)}${z(69,66,6,pt)}${z(48,41,3,z1)}`,broom:`<path d="M43 47 81 7" stroke-width="10"/><path d="M43 47 81 7" stroke="#c7834b" stroke-width="4"/>
     <path d="M41 35 7 50Q8 75 43 82L57 51Z" fill="${Y}"/>
     <path d="m18 68 14-14m-1 21 12-14m-3-23 14 14" stroke="#b9732d"/>
-    <path d="M59 74q19 1 27-9m-24 1q8-1 11-6" stroke="#6aa4f9"/>`,flashlight:`${wt(38,j(33,32,30,49,6,"#648fef")+'<path d="M23 9H73L63 39H33Z" fill="#ffcc60"/>'+j(22,6,52,11,5,"#fffac9")+z(48,53,6,$t))}${za}`,ruler:`${wt(-37,j(2,30,92,28,4,"#ffda6e")+Array.from({length:10},(t,e)=>`<path d="M${12+e*8} 31v${e%2?7:13}" stroke-width="2.6"/>`).join(""))}`,vest:`<path d="M32 8Q48 34 64 8L74 13Q66 34 82 37V79H14V37Q30 34 22 13Z" fill="#72c9fe"/>
+    <path d="M59 74q19 1 27-9m-24 1q8-1 11-6" stroke="#6aa4f9"/>`,flashlight:`${Qt(38,j(33,32,30,49,6,"#648fef")+'<path d="M23 9H73L63 39H33Z" fill="#ffcc60"/>'+j(22,6,52,11,5,"#fffac9")+z(48,53,6,$t))}${Ta}`,ruler:`${Qt(-37,j(2,30,92,28,4,"#ffda6e")+Array.from({length:10},(t,e)=>`<path d="M${12+e*8} 31v${e%2?7:13}" stroke-width="2.6"/>`).join(""))}`,vest:`<path d="M32 8Q48 34 64 8L74 13Q66 34 82 37V79H14V37Q30 34 22 13Z" fill="#72c9fe"/>
     <path d="M29 11Q48 44 67 11M16 68H80" stroke="white" stroke-width="5"/>`,mask:`<path d="M20 35Q-9 18 14 57L26 62M75 35Q106 18 82 57L70 62"/>
     <path d="M17 21Q48 12 79 21V60Q48 83 17 60Z" fill="#abdef9"/>
-    <path d="M27 32H69M27 43H69M27 54H69" stroke="#5397cb" stroke-width="3"/>`,laptop:`${j(12,13,72,47,6,"#465372")}${j(19,20,58,35,2,Qt)}
+    <path d="M27 32H69M27 43H69M27 54H69" stroke="#5397cb" stroke-width="3"/>`,laptop:`${j(12,13,72,47,6,"#465372")}${j(19,20,58,35,2,yt)}
     <path d="M12 60H84L93 73H3Z" fill="#bfcfe0"/><path d="M42 67h12"/>
-    <path d="M27 35 36 26m-6 20 16-16" stroke="white" stroke-width="4"/>`,pencil:`${wt(45,j(36,3,24,65,4,Y)+'<path d="M36 16H60V6H36Z" fill="#ff827a"/><path d="M36 67H60L48 85Z" fill="#fff3da"/><path d="M48 21v39" stroke="#f99131"/><path d="M48 81v1"/>')}`,hammer:`${wt(32,j(40,26,16,55,5,"#e28a54")+'<path d="M13 12H63Q79 12 84 32L66 27 58 34H13Z" fill="#adbad5"/><path d="M27 13v19"/>')}`,bell:`${z(48,12,8,Y)}${z(48,72,10,"#ff9e43")}
+    <path d="M27 35 36 26m-6 20 16-16" stroke="white" stroke-width="4"/>`,pencil:`${Qt(45,j(36,3,24,65,4,Y)+'<path d="M36 16H60V6H36Z" fill="#ff827a"/><path d="M36 67H60L48 85Z" fill="#fff3da"/><path d="M48 21v39" stroke="#f99131"/><path d="M48 81v1"/>')}`,hammer:`${Qt(32,j(40,26,16,55,5,"#e28a54")+'<path d="M13 12H63Q79 12 84 32L66 27 58 34H13Z" fill="#adbad5"/><path d="M27 13v19"/>')}`,bell:`${z(48,12,8,Y)}${z(48,72,10,"#ff9e43")}
     <path d="M15 67Q24 59 24 41C24 5 72 5 72 41Q72 59 81 67Z" fill="${Y}"/>
     <path d="M33 42q0-11 8-15" stroke="white" stroke-width="5"/>
     <path d="M14 17Q6 23 6 38m76-21q8 6 8 21" stroke="#ec8f3f"/>`,banana:`<path d="M11 61Q54 57 59 14L57 6H69L71 18Q96 78 26 79L9 69Z" fill="#ffdb54"/>
     <path d="M13 63Q52 70 67 29" stroke="#fff4a9" stroke-width="5"/>
-    <path d="M28 74Q65 75 76 48M57 11H68M13 62 8 66l6 6M60 16l10 1"/>`,grapes:`${Sa}<path d="M42 33Q48 5 73 6"/>
-    ${[[27,32],[48,29],[69,32],[36,51],[58,51],[47,69]].map(([t,e])=>z(t,e,13,"#a780ec")+`<path d="M${t-6} ${e-2}l3-4" stroke="#ead6fc" stroke-width="3"/>`).join("")}`,pineapple:`<path d="M38 39 17 10 36 17 48 3 57 18 78 11 60 38" fill="${Ct}"/>
+    <path d="M28 74Q65 75 76 48M57 11H68M13 62 8 66l6 6M60 16l10 1"/>`,grapes:`${ja}<path d="M42 33Q48 5 73 6"/>
+    ${[[27,32],[48,29],[69,32],[36,51],[58,51],[47,69]].map(([t,e])=>z(t,e,13,"#a780ec")+`<path d="M${t-6} ${e-2}l3-4" stroke="#ead6fc" stroke-width="3"/>`).join("")}`,pineapple:`<path d="M38 39 17 10 36 17 48 3 57 18 78 11 60 38" fill="${St}"/>
     ${j(22,27,52,55,21,Y)}
-    <path d="m26 50 30 29M37 33l32 34M56 32l14 15M27 65l31-32M43 78l28-28M26 47l12-12" stroke="#bc7631" stroke-width="2.5"/>`,corn:`${wt(22,j(29,6,38,72,18,Y)+`<path d="M41 13v53m13-53v53M31 25h34M31 37h34M31 49h34" stroke="#e58c31" stroke-width="2.6"/>
-    <path d="M48 81Q18 75 18 33Q48 52 48 81Q45 49 76 32Q77 70 48 81Z" fill="${Ct}"/>`)}`,carrot:`<path d="M56 30Q38 0 60 6L66 17Q80-5 86 13L78 23Q97 23 86 37L64 36" fill="${Ct}"/>
+    <path d="m26 50 30 29M37 33l32 34M56 32l14 15M27 65l31-32M43 78l28-28M26 47l12-12" stroke="#bc7631" stroke-width="2.5"/>`,corn:`${Qt(22,j(29,6,38,72,18,Y)+`<path d="M41 13v53m13-53v53M31 25h34M31 37h34M31 49h34" stroke="#e58c31" stroke-width="2.6"/>
+    <path d="M48 81Q18 75 18 33Q48 52 48 81Q45 49 76 32Q77 70 48 81Z" fill="${St}"/>`)}`,carrot:`<path d="M56 30Q38 0 60 6L66 17Q80-5 86 13L78 23Q97 23 86 37L64 36" fill="${St}"/>
     <path d="M12 81Q3 76 31 29Q49 10 65 32Q89 57 12 81Z" fill="#ff9648"/>
     <path d="m29 35 11 7m13 9 5 9M19 55l10 7" stroke="#d05833"/>`,drumstick:`<path d="M34 45 14 62Q-2 64 7 74L14 75Q21 91 29 73L49 58Z" fill="#fff3d9"/>
     <path d="M28 50C26 21 51 3 71 10C103 24 86 62 48 65Q38 63 28 50Z" fill="#d57e39"/>
@@ -562,37 +562,37 @@
     <path d="m42 50-3 3m8-22 4 1M20 31l1-1" stroke="#fff8d3"/>`,lemon:`<g transform="rotate(-25 48 44)"><path d="M10 37Q25 7 62 18Q79 22 84 36Q101 46 84 54Q70 81 36 71Q18 67 10 53Q-3 45 10 37Z" fill="#ffe048"/>
     <path d="M27 39Q34 28 47 28" stroke="#fff9c4" stroke-width="6"/>
     <path d="M56 61h1m9-7h1" stroke="#cd8128"/></g>`,pepper:`<path d="M8 71Q37 62 42 32Q48 14 68 26Q90 35 72 57Q48 83 8 71Z" fill="#ff5f52"/>
-    <path d="M47 26Q53 13 68 20L79 5 87 10 73 24Q84 32 78 44L63 31 54 38Z" fill="${Ct}"/>
+    <path d="M47 26Q53 13 68 20L79 5 87 10 73 24Q84 32 78 44L63 31 54 38Z" fill="${St}"/>
     <path d="M42 55q8-8 9-14" stroke="#ffc69f"/>`,egg:`<path d="M48 5C28 5 14 40 16 57C23 91 73 91 80 57C83 40 65 5 48 5Z" fill="#fffdf4"/>
     ${z(48,52,20,"#ffc347")}<path d="M35 50q1-6 8-9" stroke="#fff3c9" stroke-width="5"/>`,cherries:`<path d="M25 57Q49 35 57 7Q68 23 66 57"/>
-    <path d="M56 10Q32 2 18 26Q41 34 56 10Z" fill="${Ct}"/>
+    <path d="M56 10Q32 2 18 26Q41 34 56 10Z" fill="${St}"/>
     ${z(26,59,19,"#fb5860")}${z(68,62,18,"#ee505c")}
     <path d="M16 55l4-5m38 9 4-5" stroke="#ffcfbc" stroke-width="5"/>`,peanut:`<path d="M9 55Q12 40 28 37Q38 36 46 21Q59-2 80 14Q100 30 78 46Q65 50 59 64Q45 96 16 75Q6 67 9 55Z" fill="#efb769"/>
-    <path d="M20 45l24 25M36 40l18 19M48 29l18 17M58 18l19 18M21 65l47-45M32 72l43-43" stroke="#b77640" stroke-width="2.8"/>`,hotpot:`${ja}<path d="M20 46H4V56L22 60M75 46H92V56L73 60"/>
+    <path d="M20 45l24 25M36 40l18 19M48 29l18 17M58 18l19 18M21 65l47-45M32 72l43-43" stroke="#b77640" stroke-width="2.8"/>`,hotpot:`${za}<path d="M20 46H4V56L22 60M75 46H92V56L73 60"/>
     <path d="M13 39H83Q83 66 63 73H33Q13 66 13 39Z" fill="#ef7161"/>
     <ellipse cx="48" cy="39" rx="35" ry="10" fill="#ffc55c"/>
     <path d="m24 38 9 1m28-1h10" stroke="#b43e2b"/>
     <path d="M41 41 44 25H52L55 41Z" fill="#fed486"/>
     <path d="M27 78H69" stroke-width="6"/>`,skewers:`<path d="M15 80 76 8" stroke-width="5"/>
-    ${wt(40,j(30,7,36,17,5,"#e08c51")+j(35,25,26,9,2,Ct)+j(29,34,38,16,4,"#cf7643")+j(31,51,34,8,3,Y)+j(33,60,30,12,3,"#e47653"))}`,shrimp:`<path d="M16 41Q12 10 45 11Q84 14 78 50Q72 75 40 67L42 78 15 70 31 53Q43 64 60 49L34 45 8 55Z" fill="#ff9575"/>
+    ${Qt(40,j(30,7,36,17,5,"#e08c51")+j(35,25,26,9,2,St)+j(29,34,38,16,4,"#cf7643")+j(31,51,34,8,3,Y)+j(33,60,30,12,3,"#e47653"))}`,shrimp:`<path d="M16 41Q12 10 45 11Q84 14 78 50Q72 75 40 67L42 78 15 70 31 53Q43 64 60 49L34 45 8 55Z" fill="#ff9575"/>
     <path d="M46 13 40 45M67 21 54 46m24-7-16 8m5 16-7-10M16 39Q1 29 14 19M40 48l-7 6m17-5-6 6"/>
-    ${z(30,30,3,z1)}`};var G="#ffca53",P="#ff725c",_="#639bfa",nt="#bde9ff",X="#ffcf91",St="#7ad49e",V="#29263f",k=(t,e,a,r)=>`<circle cx="${t}" cy="${e}" r="${a}" fill="${r}"/>`,w=(t,e,a,r,o,d)=>`<rect x="${t}" y="${e}" width="${a}" height="${r}" rx="${o}" fill="${d}"/>`,m=(t,e=V,a=4)=>`<path d="${t}" stroke-width="${a}" stroke="${e}"/>`,y=(t,e)=>`<path d="${t}" fill="${e}"/>`,u=(t,e,a,r,o)=>`<g transform="translate(${t} ${e}) rotate(${a}) scale(${r})">${o}</g>`,yt=t=>t+`<g transform="translate(96 0) scale(-1 1)">${t}</g>`,Me=k(0,0,15,X)+y("M-15-2Q-16-17 0-17Q15-17 15-1L3-8Q-4-2-15-2Z","#804633")+m("M-6 0v1m12-1v1M-3 7q3 2 6 0",V,2.5),Ot=u(0,-18,0,.85,Me)+w(-11,-5,22,22,6,P),ae=t=>m(t,V,8),W=t=>m(t,"#4885df",3.5),ie=t=>m(t,"#f48e39",3.5),Ta=k(20,27,11,"white"),_e=k(17,30,7,"#d0f6ff")+k(29,18,5,nt)+k(76,21,10,"#d0f6ff"),Ea=W("M10 35 5 27m11 0-1-10m69 18 7-9m-13 0 2-10"),dt=y("M-13 21Q-23 7-23 0Q-20-7-14 0L-11 3V-19Q-9-27-3-22V-28Q2-34 6-28V-24Q13-29 14-20Q21-21 21-14L20 7Q19 17 13 21V28H-12Z",X)+m("M-3-22V-6M6-24V-7m8-13v17m-25 4q10-4 13 7",V,2.5),De=u(48,40,0,1.9,Me),Aa=y("M10 48H86Q84 78 48 78T10 48Z",_)+m("M20 59h56","white",5),A1=y("M8 44H88L78 75H18Z",nt)+w(4,42,88,10,5,_),Je=w(-15,-9,30,18,4,G)+m("M-9 2v.1m7-4v.1m10 4v.1","#bf762c",3),Wt=y("M0-11 4-3 11 0 4 3 0 11-4 3-11 0-4-3Z",G),P1=m("M76 26V13l13-6v14",V,3)+k(72,26,4,_)+k(85,21,4,_),I1={bath:u(44,32,9,1.27,Me)+_e+A1+m("M22 75v5m52-5v5",V,6),brush:De+w(33,45,30,11,5,"white")+m("M40 46v8m8-8v8m8-8v8",V,2)+u(59,60,16,1,w(-18,-7,25,12,2,nt)+w(-20,3,56,7,3,P))+W("M12 72H45m-6-5 6 5-6 5"),washFace:De+yt(u(27,59,-22,.68,dt))+Ea+k(49,42,5,nt)+k(40,38,3,"white")+k(62,32,4,"white"),washHands:u(37,42,-37,1,dt)+u(62,53,-57,.98,dt)+_e+k(26,51,8,"white")+k(15,63,4,nt),hair:yt([0,1,2].map(t=>k(20-t*2,41+13*t,8,"#804633")).join("")+y("M16 71 6 65V82L17 76 27 81V66Z",P))+u(48,34,0,1.58,Me)+m("M31 16q13-12 30 0",P,4),pants:y("M22 23H74L81 79H55L48 44 41 79H15Z",_)+m("M22 32H74M30 33v6h6m30-6v6h-6",V,2.6)+yt(W("M8 52V20m-5 7 5-7 5 7"))+m("M47 28h2","white",3),hang:m("M4 9Q48 26 92 9")+y("M29 18 6 33 17 52 28 45V76H68V45L79 52 90 33 66 18Q48 37 29 18Z",P)+m("M29 11v13M66 11v13",V,7)+u(48,50,0,1,Wt),laundry:y("M25 10Q51 35 71 10L82 27 65 56H26L13 27Z",St)+m("M23 22 36 38M68 31 53 40","white",4)+yt(k(29,25,11,X))+_e+A1,table:m("M16 57v23m64-23v23",V,7)+w(5,49,86,12,3,"#e7a966")+u(42,40,0,1,Je)+y("M33 7 34 33Q54 42 62 32L55 24 47 21V7",X)+W("M6 33h16m44 9h21m-7-6 7 6-7 6")+u(74,17,0,.82,Wt),trash:y("M8 40H65L57 80H16Z","#76cbab")+w(5,35,63,10,4,St)+m("M26 53v17m11-17v17m11-17v17")+y("M43 30 52 11 72 9 78 23 65 33Z","#a6b8d8")+W("M32 7 23 26m-5-9 5 10 10-5")+u(81,48,21,.42,dt),window:w(9,7,76,74,5,nt)+m("M48 7V81M9 43H85")+u(27,26,0,1,Wt)+u(61,45,-18,1,Je)+u(76,57,-36,.66,dt)+W("M20 56q4 21 20 13m-9-4 9 4-6 7M62 25l6-8"),dishes:Aa+y("M10 46Q8 32 26 28Q35 20 48 32Q71 23 83 46Z","white")+u(62,35,17,1,Je)+u(75,22,-155,.52,dt)+k(26,34,8,nt)+k(15,16,5,nt),cook:m("M55 60 91 36",V,9)+y("M7 50H69Q64 83 36 79T7 50Z","#607096")+u(23,30,29,1,w(-8,-6,16,12,4,St))+k(52,34,8,P)+k(39,15,7,G)+W("M7 38Q7 11 24 14m-7-8 7 8-9 4M61 14l12 12"),shopping:k(36,75,7,_)+k(72,75,7,_)+k(44,29,13,P)+u(65,24,22,1,w(-8,-19,16,38,7,G))+m("M5 15h12l12 46h50",V,5)+y("M20 30H90L80 58H30Z",nt)+m("M37 31l4 26m13-26v26m18-26-4 26M24 44H84",V,2.6),cut:w(5,56,86,19,5,"#e9b173")+w(12,41,43,17,7,"#ff974a")+w(63,43,12,15,3,"#ff974a")+u(52,38,24,1,y("M-16 0 -5-25 25-25V-11Z","#b1bfd7")+w(16,-26,21,10,4,"#65688a"))+ie("M21 13v18m-6-6 6 6 6-6"),capTwist:y("M36 29H60L69 42V80H26V42Z",nt)+w(33,18,30,14,4,_)+w(26,48,43,22,3,"white")+u(48,58,0,.75,Wt)+W("M9 30Q8 6 41 6Q87 4 86 29m-6-8 6 8 6-8"),candle:w(57,38,19,42,3,P)+m("M67 28V37")+y("M66 31Q59 13 84 7Q75 14 79 25Q77 35 66 31Z",G)+W("M5 24H37q16-5 8-13M9 35h31q19 4 2 14M5 48h14")+m("M59 59 73 48M59 72 73 61","white",4),water:k(20,47,11,P)+k(20,47,4,G)+m("M20 59v18m0-7-9-6m9 6 9-6","#4f9d5f")+u(63,35,-26,1,k(20,1,11,"none")+y("M-17-10-31-23-40-18-19 11H-13",St)+w(-15,-16,35,37,6,St))+W("M10 26 8 31m13-9-1 6m11-2 3 5"),walkDog:u(25,34,0,.88,Ot)+ae("M21 48 11 75M29 48 39 74M18 34 7 47m25-13 13 10")+m("M45 44Q51 66 61 57",_,3.5)+w(58,54,26,17,7,"#edaa55")+m("M62 70v8m16-8v8m5-19 8-11")+k(58,51,11,"#ffe0a7")+k(64,46,6,"#b47945")+k(52,50,1,V),knock:w(11,6,52,76,4,"#dea16a")+w(18,13,38,61,4,"#ffce82")+k(24,50,4,G)+u(68,49,-77,.66,w(-18,-16,36,33,7,X)+m("M-14-4H8m-22-8H8M-14 4H3")+w(0,-5,22,16,6,X))+ie("M47 36 38 24m16 9-1-12M39 44l-9-2"),write:w(10,20,60,60,5,"white")+m("M19 35h20M19 45h13M19 60q6-10 8 0t9-2",_,3.5)+u(62,34,42,1,w(-6,-34,12,58,3,G)+y("M-6 24H6L0 34Z","#fff3be"))+u(74,48,-44,.6,dt),raise:u(41,58,0,1.35,Ot)+ae("M31 57 12 74M51 56 72 46V29")+u(72,19,6,.52,dt)+ie("M50 21l-9-7m43 12 8-7"),clap:u(48,49,32,1,dt)+u(40,55,36,1,dt)+ie("M25 29 13 18m23 4-2-14m40 38 12-8m-8 17 12 4"),wave:u(47,44,-19,1.15,dt)+W("M65 10q17 6 16 26m-7-33q18 9 17 27M8 47q-2 20 19 28M4 66q2 9 13 15"),salute:De+y("M73 35 43 27Q37 23 44 19L79 24 91 53 79 59Z",X)+m("M53 24l17 3","#c3845d",2.5)+y("M74 53 90 47 94 68 84 75Z",_),bow:w(26,24,44,47,10,P)+yt(w(12,46,13,33,6,X))+k(48,42,25,X)+y("M23 46C14-3 82-1 73 47L54 36 55 47 38 38Z","#704634")+m("M33 53h9m12 0h9",V,3)+yt(W("M11 14v22m-6-7 6 7 6-7")),gift:w(15,44,66,35,4,P)+m("M48 45v33",G,10)+u(46,29,-12,1,w(-37,-7,74,15,4,P)+y("M0-7Q-31-13-16-23Q-4-25 0-7Q13-36 22-17Q20-8 0-7",G))+u(83,11,0,.65,Wt)+u(7,44,0,.6,Wt),crossing:y("M27 44H68L91 80H5Z","#75819a")+m("M28 52h40M21 63h54M15 74h66","white",5)+w(29,6,38,32,6,"#415276")+k(48,22,10,St)+m("M48 38v8M37 12h1",V,5),run:ae("M37 46 24 32 13 44M51 44 65 50 78 35M37 58 25 73H10M47 55 61 58 70 78h8")+u(46,39,22,1.06,Ot)+W("M7 22h21M10 55h12M2 62h13"),lift:ae("M39 50 22 46 20 25M57 50 74 46 76 25M42 67 31 80H22M54 67 65 80H74")+u(48,54,0,.97,Ot)+m("M6 21H90",V,6)+yt(w(7,6,10,30,3,_)+k(22,23,5,X)),badminton:u(55,37,35,1,`<ellipse cy="-8" rx="20" ry="26" fill="#acebfb"/>
+    ${z(30,30,3,z1)}`};var G="#ffca53",P="#ff725c",_="#639bfa",nt="#bde9ff",X="#ffcf91",jt="#7ad49e",V="#29263f",k=(t,e,a,r)=>`<circle cx="${t}" cy="${e}" r="${a}" fill="${r}"/>`,w=(t,e,a,r,o,d)=>`<rect x="${t}" y="${e}" width="${a}" height="${r}" rx="${o}" fill="${d}"/>`,m=(t,e=V,a=4)=>`<path d="${t}" stroke-width="${a}" stroke="${e}"/>`,y=(t,e)=>`<path d="${t}" fill="${e}"/>`,M=(t,e,a,r,o)=>`<g transform="translate(${t} ${e}) rotate(${a}) scale(${r})">${o}</g>`,vt=t=>t+`<g transform="translate(96 0) scale(-1 1)">${t}</g>`,ue=k(0,0,15,X)+y("M-15-2Q-16-17 0-17Q15-17 15-1L3-8Q-4-2-15-2Z","#804633")+m("M-6 0v1m12-1v1M-3 7q3 2 6 0",V,2.5),Ot=M(0,-18,0,.85,ue)+w(-11,-5,22,22,6,P),ae=t=>m(t,V,8),W=t=>m(t,"#4885df",3.5),ie=t=>m(t,"#f48e39",3.5),Ea=k(20,27,11,"white"),_e=k(17,30,7,"#d0f6ff")+k(29,18,5,nt)+k(76,21,10,"#d0f6ff"),Aa=W("M10 35 5 27m11 0-1-10m69 18 7-9m-13 0 2-10"),dt=y("M-13 21Q-23 7-23 0Q-20-7-14 0L-11 3V-19Q-9-27-3-22V-28Q2-34 6-28V-24Q13-29 14-20Q21-21 21-14L20 7Q19 17 13 21V28H-12Z",X)+m("M-3-22V-6M6-24V-7m8-13v17m-25 4q10-4 13 7",V,2.5),De=M(48,40,0,1.9,ue),Pa=y("M10 48H86Q84 78 48 78T10 48Z",_)+m("M20 59h56","white",5),A1=y("M8 44H88L78 75H18Z",nt)+w(4,42,88,10,5,_),Je=w(-15,-9,30,18,4,G)+m("M-9 2v.1m7-4v.1m10 4v.1","#bf762c",3),Wt=y("M0-11 4-3 11 0 4 3 0 11-4 3-11 0-4-3Z",G),P1=m("M76 26V13l13-6v14",V,3)+k(72,26,4,_)+k(85,21,4,_),I1={bath:M(44,32,9,1.27,ue)+_e+A1+m("M22 75v5m52-5v5",V,6),brush:De+w(33,45,30,11,5,"white")+m("M40 46v8m8-8v8m8-8v8",V,2)+M(59,60,16,1,w(-18,-7,25,12,2,nt)+w(-20,3,56,7,3,P))+W("M12 72H45m-6-5 6 5-6 5"),washFace:De+vt(M(27,59,-22,.68,dt))+Aa+k(49,42,5,nt)+k(40,38,3,"white")+k(62,32,4,"white"),washHands:M(37,42,-37,1,dt)+M(62,53,-57,.98,dt)+_e+k(26,51,8,"white")+k(15,63,4,nt),hair:vt([0,1,2].map(t=>k(20-t*2,41+13*t,8,"#804633")).join("")+y("M16 71 6 65V82L17 76 27 81V66Z",P))+M(48,34,0,1.58,ue)+m("M31 16q13-12 30 0",P,4),pants:y("M22 23H74L81 79H55L48 44 41 79H15Z",_)+m("M22 32H74M30 33v6h6m30-6v6h-6",V,2.6)+vt(W("M8 52V20m-5 7 5-7 5 7"))+m("M47 28h2","white",3),hang:m("M4 9Q48 26 92 9")+y("M29 18 6 33 17 52 28 45V76H68V45L79 52 90 33 66 18Q48 37 29 18Z",P)+m("M29 11v13M66 11v13",V,7)+M(48,50,0,1,Wt),laundry:y("M25 10Q51 35 71 10L82 27 65 56H26L13 27Z",jt)+m("M23 22 36 38M68 31 53 40","white",4)+vt(k(29,25,11,X))+_e+A1,table:m("M16 57v23m64-23v23",V,7)+w(5,49,86,12,3,"#e7a966")+M(42,40,0,1,Je)+y("M33 7 34 33Q54 42 62 32L55 24 47 21V7",X)+W("M6 33h16m44 9h21m-7-6 7 6-7 6")+M(74,17,0,.82,Wt),trash:y("M8 40H65L57 80H16Z","#76cbab")+w(5,35,63,10,4,jt)+m("M26 53v17m11-17v17m11-17v17")+y("M43 30 52 11 72 9 78 23 65 33Z","#a6b8d8")+W("M32 7 23 26m-5-9 5 10 10-5")+M(81,48,21,.42,dt),window:w(9,7,76,74,5,nt)+m("M48 7V81M9 43H85")+M(27,26,0,1,Wt)+M(61,45,-18,1,Je)+M(76,57,-36,.66,dt)+W("M20 56q4 21 20 13m-9-4 9 4-6 7M62 25l6-8"),dishes:Pa+y("M10 46Q8 32 26 28Q35 20 48 32Q71 23 83 46Z","white")+M(62,35,17,1,Je)+M(75,22,-155,.52,dt)+k(26,34,8,nt)+k(15,16,5,nt),cook:m("M55 60 91 36",V,9)+y("M7 50H69Q64 83 36 79T7 50Z","#607096")+M(23,30,29,1,w(-8,-6,16,12,4,jt))+k(52,34,8,P)+k(39,15,7,G)+W("M7 38Q7 11 24 14m-7-8 7 8-9 4M61 14l12 12"),shopping:k(36,75,7,_)+k(72,75,7,_)+k(44,29,13,P)+M(65,24,22,1,w(-8,-19,16,38,7,G))+m("M5 15h12l12 46h50",V,5)+y("M20 30H90L80 58H30Z",nt)+m("M37 31l4 26m13-26v26m18-26-4 26M24 44H84",V,2.6),cut:w(5,56,86,19,5,"#e9b173")+w(12,41,43,17,7,"#ff974a")+w(63,43,12,15,3,"#ff974a")+M(52,38,24,1,y("M-16 0 -5-25 25-25V-11Z","#b1bfd7")+w(16,-26,21,10,4,"#65688a"))+ie("M21 13v18m-6-6 6 6 6-6"),capTwist:y("M36 29H60L69 42V80H26V42Z",nt)+w(33,18,30,14,4,_)+w(26,48,43,22,3,"white")+M(48,58,0,.75,Wt)+W("M9 30Q8 6 41 6Q87 4 86 29m-6-8 6 8 6-8"),candle:w(57,38,19,42,3,P)+m("M67 28V37")+y("M66 31Q59 13 84 7Q75 14 79 25Q77 35 66 31Z",G)+W("M5 24H37q16-5 8-13M9 35h31q19 4 2 14M5 48h14")+m("M59 59 73 48M59 72 73 61","white",4),water:k(20,47,11,P)+k(20,47,4,G)+m("M20 59v18m0-7-9-6m9 6 9-6","#4f9d5f")+M(63,35,-26,1,k(20,1,11,"none")+y("M-17-10-31-23-40-18-19 11H-13",jt)+w(-15,-16,35,37,6,jt))+W("M10 26 8 31m13-9-1 6m11-2 3 5"),walkDog:M(25,34,0,.88,Ot)+ae("M21 48 11 75M29 48 39 74M18 34 7 47m25-13 13 10")+m("M45 44Q51 66 61 57",_,3.5)+w(58,54,26,17,7,"#edaa55")+m("M62 70v8m16-8v8m5-19 8-11")+k(58,51,11,"#ffe0a7")+k(64,46,6,"#b47945")+k(52,50,1,V),knock:w(11,6,52,76,4,"#dea16a")+w(18,13,38,61,4,"#ffce82")+k(24,50,4,G)+M(68,49,-77,.66,w(-18,-16,36,33,7,X)+m("M-14-4H8m-22-8H8M-14 4H3")+w(0,-5,22,16,6,X))+ie("M47 36 38 24m16 9-1-12M39 44l-9-2"),write:w(10,20,60,60,5,"white")+m("M19 35h20M19 45h13M19 60q6-10 8 0t9-2",_,3.5)+M(62,34,42,1,w(-6,-34,12,58,3,G)+y("M-6 24H6L0 34Z","#fff3be"))+M(74,48,-44,.6,dt),raise:M(41,58,0,1.35,Ot)+ae("M31 57 12 74M51 56 72 46V29")+M(72,19,6,.52,dt)+ie("M50 21l-9-7m43 12 8-7"),clap:M(48,49,32,1,dt)+M(40,55,36,1,dt)+ie("M25 29 13 18m23 4-2-14m40 38 12-8m-8 17 12 4"),wave:M(47,44,-19,1.15,dt)+W("M65 10q17 6 16 26m-7-33q18 9 17 27M8 47q-2 20 19 28M4 66q2 9 13 15"),salute:De+y("M73 35 43 27Q37 23 44 19L79 24 91 53 79 59Z",X)+m("M53 24l17 3","#c3845d",2.5)+y("M74 53 90 47 94 68 84 75Z",_),bow:w(26,24,44,47,10,P)+vt(w(12,46,13,33,6,X))+k(48,42,25,X)+y("M23 46C14-3 82-1 73 47L54 36 55 47 38 38Z","#704634")+m("M33 53h9m12 0h9",V,3)+vt(W("M11 14v22m-6-7 6 7 6-7")),gift:w(15,44,66,35,4,P)+m("M48 45v33",G,10)+M(46,29,-12,1,w(-37,-7,74,15,4,P)+y("M0-7Q-31-13-16-23Q-4-25 0-7Q13-36 22-17Q20-8 0-7",G))+M(83,11,0,.65,Wt)+M(7,44,0,.6,Wt),crossing:y("M27 44H68L91 80H5Z","#75819a")+m("M28 52h40M21 63h54M15 74h66","white",5)+w(29,6,38,32,6,"#415276")+k(48,22,10,jt)+m("M48 38v8M37 12h1",V,5),run:ae("M37 46 24 32 13 44M51 44 65 50 78 35M37 58 25 73H10M47 55 61 58 70 78h8")+M(46,39,22,1.06,Ot)+W("M7 22h21M10 55h12M2 62h13"),lift:ae("M39 50 22 46 20 25M57 50 74 46 76 25M42 67 31 80H22M54 67 65 80H74")+M(48,54,0,.97,Ot)+m("M6 21H90",V,6)+vt(w(7,6,10,30,3,_)+k(22,23,5,X)),badminton:M(55,37,35,1,`<ellipse cy="-8" rx="20" ry="26" fill="#acebfb"/>
     ${m("M-15-15h30M-17-5h34M-14 5h28M-6-29v40M6-29v40","#5399cb",2)}
-    ${w(-4,17,8,35,4,P)}`)+u(21,34,-25,.84,k(0,0,7,G)+y("M-6-4-15-26H15L6-4Z","white")+m("M0-8V-22",V,2.5)),arrow:m("M16 9Q91 44 16 79","#b06031",6)+m("M16 9 8 44 16 79M5 44H75")+y("M70 33 90 44 70 55Z",P)+m("M19 38 24 44 19 50"),baseball:u(20,71,45,1,y("M-4 7V-20L-10-74Q0-91 10-74L4-20V7Z","#ecae5e")+m("M-7 6H7M-3-12H3"))+u(43,33,0,1.13,Ta+m("M14 19q7 8 0 16m12-16q-7 8 0 16",P,2.5))+W("M5 38q8-16 21-23M11 50l11-13"),volleyball:k(48,43,36,"white")+[0,120,240].map(t=>u(48,43,t,1,y("M0 0Q-21-9-16-32Q-8-36 0-36Q-7-14 0 0Z",t===120?_:G))).join(""),bowling:yt(y("M16 70Q8 65 16 40Q20 32 16 25Q13 14 23 14Q33 14 30 25Q26 32 30 40Q38 65 30 70Z","white")+m("M19 32h8",P,5))+k(48,58,24,"#8570e1")+k(40,49,2,V)+k(51,44,2,V)+k(52,55,2,V),climb:y("M5 81V7H46L31 31 45 48 27 63 40 81Z","#f8cd92")+ae("M56 38 37 25M62 39 76 26 75 13M52 54 36 47 27 59M57 56 50 74 39 77")+u(58,39,11,.98,Ot)+k(34,22,6,_)+k(24,60,6,St)+W("M84 66V40m-6 7 6-8 6 8"),ride:m("M22 56 27 79m9-21 5 21M66 57l2 22m8-25 8 20M76 46l15 14",V,6)+w(20,41,60,22,10,"#cd8962")+y("M32 52 26 19 7 33Q1 43 18 41L21 54","#cd8962")+k(18,32,1,V)+u(48,29,-9,.75,Ot)+m("M40 28 25 36M48 40 41 56h6",V,5),box:y("M48 68Q29 72 15 45Q-2 17 28 10Q63-3 72 28Q88 25 86 44Q83 62 67 68Z",P)+y("M74 31Q61 30 56 43Q54 54 66 56",P)+w(36,63,41,17,4,_)+m("M17 27q5-8 15-8","#ffd3b7",5),violin:u(36,47,26,.95,y("M0-21C-34-29-12-3-18 2Q-32 15-16 26Q0 36 16 26Q32 15 18 2Q12-3 21-12Q22-27 0-21Z","#e19549")+w(-4,-42,8,52,3,"#835439")+m("M-7-38H7M-9 13H9M-9-3v7m18-7v7"))+m("M8 22 78 73",V,4)+m("M6 27 76 78","#ce8441",3)+P1,guitar:u(33,55,45,1,y("M-16 0Q-27-23 0-20Q27-23 16 0Q33 25 0 27Q-33 25-16 0Z",G)+w(-5,-59,10,50,3,"#b27643")+k(0,1,8,"#75402e")+m("M-8-54H8M-8-47H8M-8 16H8"))+u(-60,0,0,1,P1),fishRod:m("M8 75 44 13Q65 6 74 27","#a86a43",6)+m("M74 27V53q-1 9-7 3",V,2.5)+k(28,56,9,_)+k(74,40,5,P)+y("M35 67 45 74 35 81V67Q62 49 80 65Q64 83 45 74Z",nt)+k(67,65,1,V),frisbee:u(55,35,-17,1,`<ellipse rx="35" ry="14" fill="${P}"/><ellipse cy="-4" rx="32" ry="11" fill="${G}"/>
+    ${w(-4,17,8,35,4,P)}`)+M(21,34,-25,.84,k(0,0,7,G)+y("M-6-4-15-26H15L6-4Z","white")+m("M0-8V-22",V,2.5)),arrow:m("M16 9Q91 44 16 79","#b06031",6)+m("M16 9 8 44 16 79M5 44H75")+y("M70 33 90 44 70 55Z",P)+m("M19 38 24 44 19 50"),baseball:M(20,71,45,1,y("M-4 7V-20L-10-74Q0-91 10-74L4-20V7Z","#ecae5e")+m("M-7 6H7M-3-12H3"))+M(43,33,0,1.13,Ea+m("M14 19q7 8 0 16m12-16q-7 8 0 16",P,2.5))+W("M5 38q8-16 21-23M11 50l11-13"),volleyball:k(48,43,36,"white")+[0,120,240].map(t=>M(48,43,t,1,y("M0 0Q-21-9-16-32Q-8-36 0-36Q-7-14 0 0Z",t===120?_:G))).join(""),bowling:vt(y("M16 70Q8 65 16 40Q20 32 16 25Q13 14 23 14Q33 14 30 25Q26 32 30 40Q38 65 30 70Z","white")+m("M19 32h8",P,5))+k(48,58,24,"#8570e1")+k(40,49,2,V)+k(51,44,2,V)+k(52,55,2,V),climb:y("M5 81V7H46L31 31 45 48 27 63 40 81Z","#f8cd92")+ae("M56 38 37 25M62 39 76 26 75 13M52 54 36 47 27 59M57 56 50 74 39 77")+M(58,39,11,.98,Ot)+k(34,22,6,_)+k(24,60,6,jt)+W("M84 66V40m-6 7 6-8 6 8"),ride:m("M22 56 27 79m9-21 5 21M66 57l2 22m8-25 8 20M76 46l15 14",V,6)+w(20,41,60,22,10,"#cd8962")+y("M32 52 26 19 7 33Q1 43 18 41L21 54","#cd8962")+k(18,32,1,V)+M(48,29,-9,.75,Ot)+m("M40 28 25 36M48 40 41 56h6",V,5),box:y("M48 68Q29 72 15 45Q-2 17 28 10Q63-3 72 28Q88 25 86 44Q83 62 67 68Z",P)+y("M74 31Q61 30 56 43Q54 54 66 56",P)+w(36,63,41,17,4,_)+m("M17 27q5-8 15-8","#ffd3b7",5),violin:M(36,47,26,.95,y("M0-21C-34-29-12-3-18 2Q-32 15-16 26Q0 36 16 26Q32 15 18 2Q12-3 21-12Q22-27 0-21Z","#e19549")+w(-4,-42,8,52,3,"#835439")+m("M-7-38H7M-9 13H9M-9-3v7m18-7v7"))+m("M8 22 78 73",V,4)+m("M6 27 76 78","#ce8441",3)+P1,guitar:M(33,55,45,1,y("M-16 0Q-27-23 0-20Q27-23 16 0Q33 25 0 27Q-33 25-16 0Z",G)+w(-5,-59,10,50,3,"#b27643")+k(0,1,8,"#75402e")+m("M-8-54H8M-8-47H8M-8 16H8"))+M(-60,0,0,1,P1),fishRod:m("M8 75 44 13Q65 6 74 27","#a86a43",6)+m("M74 27V53q-1 9-7 3",V,2.5)+k(28,56,9,_)+k(74,40,5,P)+y("M35 67 45 74 35 81V67Q62 49 80 65Q64 83 45 74Z",nt)+k(67,65,1,V),frisbee:M(55,35,-17,1,`<ellipse rx="35" ry="14" fill="${P}"/><ellipse cy="-4" rx="32" ry="11" fill="${G}"/>
     <ellipse cy="-4" rx="19" ry="6" fill="${P}"/>`)+W("M6 61l32-10M14 72l37-13M8 46l7-3"),fist:w(20,27,55,48,17,X)+[15,31,47,63].map((t,e)=>w(t,e===1?10:16,16,29,8,X)).join("")+y("M77 53Q94 26 68 33L42 39Q37 50 55 52H60L46 62",X)+ie("M8 45 3 52m81-34 7-7")};var se=`
   <circle cx="48" cy="26" r="12" fill="#ffcf93"/>
   <path d="M37 22q-1-8 5-10 11-6 18 4l1 7q-6 0-12-5-4 5-12 4Z" fill="#895536"/>
   <path d="M44 26v1m8-1v1m-6 4q2 2 4 0" stroke-width="2.5"/>
   <path d="M36 59V47q0-9 12-9t12 9v12Z" fill="#ff7b65"/>`,Ye=`<circle cx="48" cy="43" r="24" fill="#ffda5c"/>
   <path d="M39 38v4m18-4v4m-15 8q6 6 12 0"/>
-  <path d="M31 47h4m26 0h4" stroke="#ff9565"/>`,Pa=`<path d="M5 22 22 33v27L5 64Z" fill="#65b4ff"/>
+  <path d="M31 47h4m26 0h4" stroke="#ff9565"/>`,Ia=`<path d="M5 22 22 33v27L5 64Z" fill="#65b4ff"/>
   <path d="M22 37h12q6 0 6 6v12q0 6-8 6l-10-3Z" fill="#ffcf93"/>
-  <path d="M25 41q-1-11 6-11h10v8l-5 3" fill="#ffcf93"/>`,Ia=`<path d="M13 55 24 19q1-5 7-5h8q5 0 5 6v39" fill="#6daaff"/>
+  <path d="M25 41q-1-11 6-11h10v8l-5 3" fill="#ffcf93"/>`,Fa=`<path d="M13 55 24 19q1-5 7-5h8q5 0 5 6v39" fill="#6daaff"/>
   <path d="M24 23h19"/>
   <circle cx="28" cy="58" r="18" fill="#5270a9"/>
   <circle cx="28" cy="58" r="11" fill="#8edff8"/>
-  <path d="M22 56q1-4 5-4" stroke="white"/>`,at=t=>t+'<g transform="translate(96 0) scale(-1 1)">'+t+"</g>",M=(t,e,a,r)=>`<circle cx="${t}" cy="${e}" r="${a}" fill="${r}"/>`,ue=t=>M(t,62,16,"#ecf9ff")+M(t,62,3,"#899cbe"),Ge='<path d="M6 73q8 10 17 0 8 10 17 0 8 10 17 0 8 10 17 0 8 10 17 0" stroke="#468ae4" stroke-width="5"/>',Ke=`<path d="M74 29V12l13-3v16" stroke-width="3.5"/>
-  ${M(70,30,4,"#a685ff")}${M(83,26,4,"#a685ff")}`,Xe={...j1,...E1,...I1,basketball:`${M(48,44,36,"#ff914f")}
+  <path d="M22 56q1-4 5-4" stroke="white"/>`,et=t=>t+'<g transform="translate(96 0) scale(-1 1)">'+t+"</g>",u=(t,e,a,r)=>`<circle cx="${t}" cy="${e}" r="${a}" fill="${r}"/>`,Me=t=>u(t,62,16,"#ecf9ff")+u(t,62,3,"#899cbe"),Ge='<path d="M6 73q8 10 17 0 8 10 17 0 8 10 17 0 8 10 17 0 8 10 17 0" stroke="#468ae4" stroke-width="5"/>',Ke=`<path d="M74 29V12l13-3v16" stroke-width="3.5"/>
+  ${u(70,30,4,"#a685ff")}${u(83,26,4,"#a685ff")}`,Xe={...j1,...E1,...I1,basketball:`${u(48,44,36,"#ff914f")}
     <g transform="rotate(28 48 44)">
     <path d="M12 44h72M48 8v72M20 21Q48 44 20 67M76 21Q48 44 76 67"/></g>
     <path d="m23 32 5-7" stroke="#ffdd98" stroke-width="5"/>`,skate:`<path d="M7 72Q9 79 19 79H84M41 60V78m25-18v18" stroke-width="5"/>
@@ -600,41 +600,41 @@
     <path d="M34 10H78V21H34Z" fill="#5996fb"/>
     <path d="M11 55H77M34 29H47M32 37l13 1m-20 6 13 4"/>
     <path d="M55 44Q66 50 70 31" stroke="#4d8ff2" stroke-width="6"/>`,glasses:`<path d="M6 44 21 13q5-7 14-3m55 34L75 13q-5-7-14-3M40 46Q48 37 56 46" stroke-width="5"/>
-    ${at(M(23,50,18,"#b7eaff")+'<path d="m16 48 5-6" stroke="white" stroke-width="4.5"/>')}`,watch:`<rect x="33" y="4" width="30" height="80" rx="6" fill="#538aff"/>
+    ${et(u(23,50,18,"#b7eaff")+'<path d="m16 48 5-6" stroke="white" stroke-width="4.5"/>')}`,watch:`<rect x="33" y="4" width="30" height="80" rx="6" fill="#538aff"/>
     <rect x="70" y="38" width="9" height="12" rx="3" fill="#869fbb"/>
-    ${M(48,44,27,"#97b9e6")}${M(48,44,20,"white")}
+    ${u(48,44,27,"#97b9e6")}${u(48,44,20,"white")}
     <path d="M48 30v14l11 4" stroke-width="4.5"/>`,alarm:`<path d="M18 80 29 66m49 14L67 66M48 21V8m-6 0h12" stroke-width="6"/>
-    ${at('<path d="M8 33Q-1 7 31 6L37 15 15 37Z" fill="#ff7260"/>')}
-    ${M(48,48,33,"#ff805d")}${M(48,48,25,"#fffefa")}
-    <path d="M48 31V48L36 54" stroke-width="5"/>${M(48,48,4,"#ffd55a")}`,chopsticks:`<path d="M13 76 64 4 72 11ZM25 81 84 21 90 29Z" fill="#cd8343"/>
+    ${et('<path d="M8 33Q-1 7 31 6L37 15 15 37Z" fill="#ff7260"/>')}
+    ${u(48,48,33,"#ff805d")}${u(48,48,25,"#fffefa")}
+    <path d="M48 31V48L36 54" stroke-width="5"/>${u(48,48,4,"#ffd55a")}`,chopsticks:`<path d="M13 76 64 4 72 11ZM25 81 84 21 90 29Z" fill="#cd8343"/>
     <path d="m58 14 6 6m12 10 6 6" stroke="#ffcc60"/>`,spoon:`<g transform="rotate(40 48 44)">
     <path d="M45 31H51L55 75Q48 87 41 75Z" fill="#f78359"/>
     <ellipse cx="48" cy="22" rx="17" ry="22" fill="#bed6ec"/>
     <path d="M39 24q0-7 5-12" stroke="white" stroke-width="4.5"/></g>`,cap:`<path d="M10 54Q10 14 46 14T82 54Z" fill="#78a8ff"/>
     <path d="M46 14Q30 22 30 54M46 14Q67 17 59 54"/>
     <path d="M9 54H82Q103 68 76 74Q49 77 9 54Z" fill="#437de0"/>
-    ${M(47,14,5,"#ff9f56")}${M(45,37,8,"#ffdb56")}`,scarf:`<path d="M23 43 13 75 36 80 47 46M46 49 61 78 84 69 66 38" fill="#fc8464"/>
+    ${u(47,14,5,"#ff9f56")}${u(45,37,8,"#ffdb56")}`,scarf:`<path d="M23 43 13 75 36 80 47 46M46 49 61 78 84 69 66 38" fill="#fc8464"/>
     <path d="M18 64 37 68m20-3 19-8" stroke="#ffda61" stroke-width="7"/>
     <rect x="9" y="11" width="78" height="38" rx="17" fill="#ff6656"/>
-    <path d="M14 21Q47 39 81 20M19 36Q48 48 78 36" stroke="#ffdc69" stroke-width="5"/>`,motorbike:`${ue(20)}${ue(76)}
+    <path d="M14 21Q47 39 81 20M19 36Q48 48 78 36" stroke="#ffdc69" stroke-width="5"/>`,motorbike:`${Me(20)}${Me(76)}
     <path d="M20 63 41 40 61 38 47 65Z" fill="#556583"/>
     <path d="M6 29 35 34Q53 19 63 40L45 53 18 42Z" fill="#ff7764"/>
-    <path d="M77 62 59 16H47" stroke-width="6"/>${M(70,27,8,"#ffde72")}${M(40,57,8,"#cfdef0")}`,bus:`<rect x="5" y="17" width="86" height="50" rx="10" fill="#ffbf4b"/>
+    <path d="M77 62 59 16H47" stroke-width="6"/>${u(70,27,8,"#ffde72")}${u(40,57,8,"#cfdef0")}`,bus:`<rect x="5" y="17" width="86" height="50" rx="10" fill="#ffbf4b"/>
     <path d="M12 26H56V44H12ZM68 26H91V45H68Z" fill="#e0f7ff"/>
     <path d="M27 26v18m15-18v18m19-16v28M7 56h79"/>
-    ${at(M(24,67,11,"#4e5a7c")+M(24,67,3,"white"))}`,subway:`<path d="M7 81 27 56h42l20 25M18 73H78" stroke-width="5"/>
+    ${et(u(24,67,11,"#4e5a7c")+u(24,67,3,"white"))}`,subway:`<path d="M7 81 27 56h42l20 25M18 73H78" stroke-width="5"/>
     <rect x="17" y="6" width="62" height="60" rx="15" fill="#69beee"/>
     <path d="M25 23H71V44H25ZM48 23v21" fill="#e5f9ff"/>
-    <path d="M39 15h18"/>${at(M(32,54,5,"#ffdc64"))}`,police:`<rect x="34" y="8" width="28" height="12" rx="5" fill="#ff665c"/>
+    <path d="M39 15h18"/>${et(u(32,54,5,"#ffdc64"))}`,police:`<rect x="34" y="8" width="28" height="12" rx="5" fill="#ff665c"/>
     <path d="M8 44 20 22Q22 18 31 18H65Q74 18 76 22L88 44V67H8Z" fill="#fffdf4"/>
     <path d="M19 42 27 26H69L77 42Z" fill="#b8ddff"/>
     <path d="M7 49H89V66H7Z" fill="#5187eb"/>
-    ${at('<rect x="12" y="67" width="17" height="10" rx="3" fill="#525773"/>'+M(21,57,5,"#ffdf67"))}
+    ${et('<rect x="12" y="67" width="17" height="10" rx="3" fill="#525773"/>'+u(21,57,5,"#ffdf67"))}
     <path d="M40 57H56" stroke="white"/>`,fireTruck:`<path d="M5 29H55V65H5ZM55 19H77L91 41V65H55Z" fill="#ff6b55"/>
     <path d="M65 29H83L91 44H65Z" fill="#aae0ff"/>
     <path d="M7 12H56V24H7ZM17 12v12m13-12v12m13-12v12" fill="#cde2ed"/>
-    ${M(30,47,13,"#ffd784")}${M(30,47,6,"#ff8463")}
-    ${at(M(24,67,11,"#4e5a7c")+M(24,67,3,"white"))}`,apple:`<path d="M48 25Q24 10 14 31Q1 58 30 79Q36 82 48 77Q60 82 66 79Q95 58 82 31Q72 10 48 25Z" fill="#ff6961"/>
+    ${u(30,47,13,"#ffd784")}${u(30,47,6,"#ff8463")}
+    ${et(u(24,67,11,"#4e5a7c")+u(24,67,3,"white"))}`,apple:`<path d="M48 25Q24 10 14 31Q1 58 30 79Q36 82 48 77Q60 82 66 79Q95 58 82 31Q72 10 48 25Z" fill="#ff6961"/>
     <path d="M48 26Q49 15 40 7M49 18Q52 1 76 6Q68 24 49 18Z" fill="#61c877"/>
     <path d="M23 44Q23 35 31 33" stroke="#ffddd2" stroke-width="6"/>`,coconut:`<g transform="rotate(-19 48 44)">
     <path d="M10 33Q10 82 48 82Q86 82 86 33Z" fill="#b5784b"/>
@@ -643,11 +643,11 @@
     <path d="M23 55l6 9m10-4 5 11m16-11-3 7" stroke="#754737"/></g>`,milkTea:`<path d="M48 42 63 6 74 9 61 42" fill="#ff9979"/>
     <path d="M19 30H77L69 80H27Z" fill="#f3c48a"/>
     <rect x="14" y="23" width="68" height="11" rx="4" fill="#fff9e2"/>
-    ${[[35,69],[44,56],[50,68],[61,60],[32,46],[58,43]].map(([t,e])=>M(t,e,3,"#6c402e")).join("")}`,bread:`<g transform="rotate(-9 48 44)">
+    ${[[35,69],[44,56],[50,68],[61,60],[32,46],[58,43]].map(([t,e])=>u(t,e,3,"#6c402e")).join("")}`,bread:`<g transform="rotate(-9 48 44)">
     <path d="M17 43C-8 9 32 6 48 10C80 3 100 28 79 43V74Q79 81 70 81H26Q17 81 17 74Z" fill="#e59b53"/>
     <path d="M25 40C6 15 35 16 48 19Q89 14 71 40V71H25Z" fill="#fff3ba" stroke="#c57c40"/>
     <path d="M36 39h1m8 16h1m11-10h1m-20 16h1" stroke="#ebbe77"/> </g>`,lollipop:`<path d="M43 40 72 81" stroke-width="10"/><path d="M43 40 72 81" stroke="#fffefa" stroke-width="4"/>
-    ${M(38,33,29,"#ff758e")}
+    ${u(38,33,29,"#ff758e")}
     <path d="M36 33C45 12 62 46 39 47C10 48 17 6 45 12Q58 15 62 26" stroke="#fff2cd" stroke-width="6"/>`,iceCream:`<path d="M27 39 48 84 69 39Z" fill="#ffbd52"/><path d="m38 54 15 11M58 54 44 67" stroke="#ce773d"/>
     <path d="M24 50Q10 45 28 30Q22 18 39 17L51 4Q69 13 64 23Q77 26 72 35Q89 51 66 51Z" fill="#fff4c7"/>
     <path d="M28 30 64 23m-27 18 35-6" stroke="#e69986"/>`,burger:`<rect x="11" y="48" width="74" height="29" rx="11" fill="#fbb24e"/>
@@ -663,7 +663,7 @@
     <path d="M18 23H55L65 6 76 22H55V79H76V22H55" fill="#81c2ff"/>
     <path d="M18 64Q32 54 55 64V79H18Z" fill="#72beff"/>
     <path d="M36 29C17 53 32 57 36 57C44 57 55 51 36 29Z" fill="#9dddff"/>
-    <path d="M25 12h26" stroke="#84bcfa"/>`,orange:`${M(48,50,32,"#ffa233")}
+    <path d="M25 12h26" stroke="#84bcfa"/>`,orange:`${u(48,50,32,"#ffa233")}
     <path d="M47 20Q35-1 15 9Q24 25 47 20ZM48 20Q66-6 82 12Q65 25 48 20Z" fill="#75d789"/>
     <path d="M27 44q2-8 10-11" stroke="#ffe19e" stroke-width="5"/>
     <path d="M56 66v.2m9-8v.2m-2 11v.2" stroke="#d7622b"/>`,strawberry:`<path d="M12 35C12 13 34 12 48 20C62 12 84 13 84 35Q84 62 48 82Q12 62 12 35Z" fill="#ff6158"/>
@@ -671,16 +671,16 @@
     <path d="M29 40v1m10 11v1m9 11v1m10-13v1m10-13v1M48 44v1" stroke="#ffe584" stroke-width="5"/>`,melon:`<g transform="rotate(-13 48 44)">
     <path d="M5 32H91C91 92 5 92 5 32Z" fill="#65cb77"/>
     <path d="M13 32H83C83 79 13 79 13 32Z" fill="#ff7168"/>
-    <path d="M29 43l2 3m16 5v3m16-8 2-3M47 11v9M30 16l4 6m28 0 4-6" stroke-width="4.5"/></g>`,donut:`${M(48,44,36,"#ffa950")}
+    <path d="M29 43l2 3m16 5v3m16-8 2-3M47 11v9M30 16l4 6m28 0 4-6" stroke-width="4.5"/></g>`,donut:`${u(48,44,36,"#ffa950")}
     <path d="M14 33C26-2 74 2 83 36Q86 56 73 48T59 60Q55 70 46 57Q39 51 35 62Q24 72 22 52Q23 47 16 49Q8 51 14 33Z" fill="#ff97ac"/>
-    ${M(48,42,12,"#fffbf3")}
+    ${u(48,42,12,"#fffbf3")}
     <path d="m29 25 4 4m24-9 4 2m7 14 3-3m-41 8-4 4m16-23-1-3" stroke="#ffeb8e" stroke-width="4"/>`,chocolate:`<g transform="rotate(19 48 44)">
     <rect x="23" y="7" width="50" height="70" rx="5" fill="#b86c50"/>
     <path d="M48 7v42M23 27h50M23 46h50"/>
     <path d="M30 19v-5h8m18 4v-4h8M30 39v-5h8m18 4v-4h8" stroke="#e5a379"/>
     <path d="M20 39 75 45 75 80H20Z" fill="#ff6a65"/>
     <path d="M20 39 47 57 75 45 72 38 45 42 26 34Z" fill="#eef5ff"/>
-    <path d="M36 65h22" stroke="#ffe5a6" stroke-width="6"/></g>`,popcorn:`${[[17,30],[29,19],[40,25],[49,13],[62,25],[77,29],[45,35]].map(([t,e])=>M(t,e,10,"#ffe58b")).join("")}
+    <path d="M36 65h22" stroke="#ffe5a6" stroke-width="6"/></g>`,popcorn:`${[[17,30],[29,19],[40,25],[49,13],[62,25],[77,29],[45,35]].map(([t,e])=>u(t,e,10,"#ffe58b")).join("")}
     <path d="M11 37Q18 30 26 37Q33 30 41 37Q48 30 56 37Q63 30 71 37Q78 30 85 37L76 81H20Z" fill="#ff7770"/>
     <path d="M28 37 35 79m13-42v42m21-42-7 42" stroke="white" stroke-width="9" stroke-linecap="butt"/>
     <ellipse cx="48" cy="57" rx="17" ry="11" fill="#ffdc6b"/>
@@ -693,8 +693,8 @@
     <path d="M9 45H87Q85 70 66 74V80H30V74Q11 65 9 45Z" fill="#76b7ff"/>
     <path d="M18 55H78" stroke="white" stroke-width="6"/>`,camera:`<rect x="7" y="23" width="82" height="51" rx="10" fill="#598de1"/>
     <path d="M7 43V31Q7 23 16 23H30L36 13H60L66 23H80Q89 23 89 31V43Z" fill="#d3e6ff"/>
-    ${M(48,48,20,"#e1f6ff")}${M(48,48,13,"#485480")}
-    <path d="m43 46 3-3" stroke="white"/>${M(75,33,4,"#ff815d")}`,puzzle:`<g transform="rotate(9 48 44)">
+    ${u(48,48,20,"#e1f6ff")}${u(48,48,13,"#485480")}
+    <path d="m43 46 3-3" stroke="white"/>${u(75,33,4,"#ff815d")}`,puzzle:`<g transform="rotate(9 48 44)">
     <path d="M14 21H37C31-2 64-2 58 21H76V40C97 34 97 66 76 60V78H55C65 57 30 57 40 78H14V59C37 66 37 32 14 39Z" fill="#65cfb1"/>
     <path d="M26 30h15m8-18 2 2" stroke="#e1fcdb" stroke-width="5"/></g>`,plane:`<g transform="rotate(38 48 44)">
     <path d="M40 28C40-3 56-3 56 28L89 46V56L56 48 55 68 67 74V81L48 77 29 81V74L41 68 40 48 7 56V46Z" fill="#def5ff"/>
@@ -702,13 +702,13 @@
     <path d="M11 47v4m74-4v4M35 75h4m18 0h4" stroke="#ff7e5f"/></g>`,drum:`<path d="M10 38H86V68C81 83 15 83 10 68Z" fill="#ff735c"/>
     <path d="m14 46 15 27 19-23 19 23 15-27" stroke="#ffe26a" stroke-width="4.5"/>
     <ellipse cx="48" cy="38" rx="38" ry="13" fill="#fff5d9"/>
-    ${at('<path d="M8 7 38 34" stroke-width="5"/>'+M(38,34,6,"#ffb74b"))}`,piano:`<rect x="6" y="27" width="84" height="45" rx="5" fill="#fffefa"/>
+    ${et('<path d="M8 7 38 34" stroke-width="5"/>'+u(38,34,6,"#ffb74b"))}`,piano:`<rect x="6" y="27" width="84" height="45" rx="5" fill="#fffefa"/>
     <path d="M18 27v45m12-45v45m12-45v45m12-45v45m12-45v45m12-45v45" stroke-width="2"/>
     <path d="M18 29v24m12-24v24m24-24v24m12-24v24m12-24v24" stroke-width="8"/>
     <path d="M12 14H48" stroke="#757edd" stroke-width="5"/><g transform="translate(21 0) scale(.7)">${Ke}</g>`,dolphin:`<path d="M73 56Q71 43 57 40L68 53Q55 56 41 42L18 44Q-1 49 5 36L15 30Q20 15 41 16Q48 5 65 7L60 18Q84 27 82 57Q96 66 90 78Q82 77 76 67Q68 78 53 74Q57 60 73 56Z" fill="#6aaaf3"/>
-    <path d="M16 31Q23 40 33 34" stroke="#2465ae"/>${M(32,26,2,"#29263f")}
+    <path d="M16 31Q23 40 33 34" stroke="#2465ae"/>${u(32,26,2,"#29263f")}
     <path d="m12 63 8-8m8 7 6-3m-8 18 11-7" stroke="#5ab7f2"/>`,swim:`<path d="M10 57 33 30 63 52" stroke-width="13"/><path d="M10 57 33 30 63 52" stroke="#ffc998" stroke-width="6"/>
-    ${M(65,40,17,"#ffd3a5")}
+    ${u(65,40,17,"#ffd3a5")}
     <path d="M47 38Q49 15 67 20Q81 21 84 38Z" fill="#ff8660"/>
     <path d="M50 40H77V47H65V40" fill="#7fc7ff"/>
     <path d="M6 57q8 10 17 0 8 10 17 0 8 10 17 0 8 10 17 0 8 10 17 0" stroke="#428aea" stroke-width="5"/>${Ge}`,ski:`<path d="M22 38 4 61m67-20-9 30" stroke-width="3"/>
@@ -719,7 +719,7 @@
     <path d="M10 67 73 82q10 1 16-7" stroke="#4084ed" stroke-width="6.5"/>`,sing:`${Ke}
     <g transform="rotate(39 48 44)">
       <path d="M36 35 41 81H55L60 35Z" fill="#649dfe"/>
-      ${M(48,23,20,"#c3d4e8")}
+      ${u(48,23,20,"#c3d4e8")}
       <path d="M27 24H69M44 56H52" stroke-width="5"/><path d="M37 15l4-3" stroke="white" stroke-width="4"/>
     </g><path d="M15 21 7 16m15-3-1-8m5 24H9" stroke="#f78336"/>`,dance:`${Ke}
     <path d="m39 56-2 18-12 4m27-20 14 17 12-3M42 42 20 35 14 20m42 23 15 8 13-7" stroke-width="8"/>
@@ -727,18 +727,18 @@
     <path d="M37 49 23 66Q47 79 72 66L57 49Z" fill="#ff80a3"/>
     <path d="M31 46H12m2 6h11m46 9h14" stroke="#7356d9"/></g>`,football:`<path d="m41 55-12 17H16m36-16 10 7L76 48M40 42 21 36 10 44m42 0 16-9" stroke-width="8"/>
     <g transform="translate(-10 -7) rotate(11 48 44)">${se}</g>
-    ${M(78,29,14,"white")}
+    ${u(78,29,14,"white")}
     <path d="m74 24 8 1 1 7-8 2-3-5Zm4-1-1-7m6 11 8 1m-16 6-3 6m-1-11-6-2" fill="#242439" stroke-width="2.5"/>
     <path d="M73 67q8-3 11-11M69 78q19-6 23-21" stroke="#498bec"/>`,snowman:`<path d="m29 56-21-16m59 17 21-19M15 45V33m67 10V32"/>
-    ${M(48,60,24,"#dbf5ff")}${M(48,32,19,"white")}
+    ${u(48,60,24,"#dbf5ff")}${u(48,32,19,"white")}
     <path d="M26 21H70M34 21 37 6H59L62 21Z" fill="#7593dc"/>
     <path d="M31 45H66V54H58L64 68 53 71 47 54H31Z" fill="#ff735c"/>
     <path d="m48 32 22 6-22 1Z" fill="#ffa643" stroke-width="2.5"/>
-    <path d="M40 30v1m17-1v1M44 63v1m0 8v1" stroke-width="4.6"/>`,bike:`${ue(20)}${ue(76)}
+    <path d="M40 30v1m17-1v1M44 63v1m0 8v1" stroke-width="4.6"/>`,bike:`${Me(20)}${Me(76)}
     <path d="M76 62 60 17h14M20 62 36 33h30L45 62H20m25 0L30 24" stroke-width="6"/>
     <path d="M76 62 60 17h14M20 62 36 33h30L45 62H20m25 0L30 24" stroke-width="3" stroke="#ff7859"/>
-    <path d="M23 24h16m35-7v6" stroke-width="6"/>${M(45,62,6,"#ffcd4e")}
-    <path d="m45 62 5 9 6-1"/>`,scooter:`${at(M(17,70,10,"#7398ff")+M(17,70,3,"white"))}
+    <path d="M23 24h16m35-7v6" stroke-width="6"/>${u(45,62,6,"#ffcd4e")}
+    <path d="m45 62 5 9 6-1"/>`,scooter:`${et(u(17,70,10,"#7398ff")+u(17,70,3,"white"))}
     <path d="M76 66 66 10" stroke-width="10"/><path d="M76 66 66 10" stroke="#8fe0ff" stroke-width="4.5"/>
     <path d="M14 57Q27 49 34 64H56L70 48 74 58 60 73H27Q27 60 14 57Z" fill="#ff9361"/>
     <rect x="47" y="6" width="37" height="10" rx="5" fill="#ffb741"/>
@@ -746,22 +746,22 @@
     <path d="M36 36 5 26l3 17 30 9" fill="#ffa755"/>
     <path d="M31 42Q31 24 55 24Q76 24 89 45Q99 63 65 63H50Q31 63 31 42Z" fill="#ff725c"/>
     <path d="M55 24V44Q55 49 61 49H90Q78 23 55 24Z" fill="#bcedff"/>
-    <path d="M6 22 19 45m-18-2 21-18"/>${M(12,34,5,"#ffe271")}${M(43,42,6,"#bcedff")}`,ufo:`<g transform="rotate(-11 48 44)">
+    <path d="M6 22 19 45m-18-2 21-18"/>${u(12,34,5,"#ffe271")}${u(43,42,6,"#bcedff")}`,ufo:`<g transform="rotate(-11 48 44)">
     <path d="M21 43Q21 10 48 10T75 43" fill="#9ee6ff"/>
     <path d="M31 33Q33 24 43 21" stroke="white" stroke-width="5"/>
     <ellipse cx="48" cy="51" rx="44" ry="15" fill="#ab97ff"/>
-    ${[19,38,58,77].map(t=>M(t,t<30||t>70?50:53,4,"#ffdf6e")).join("")}
+    ${[19,38,58,77].map(t=>u(t,t<30||t>70?50:53,4,"#ffdf6e")).join("")}
     <path d="M32 72l-5 6m21-5v9m16-10 5 6" stroke="#f79e32" stroke-width="4.8"/></g>`,sail:`<path d="M46 67V6l23 7-23 7" fill="#ff7958"/>
     <path d="M40 10 8 54H40Z" fill="#fff6d6"/>
     <path d="M52 21Q72 32 80 54H52Z" fill="#ffb647"/>
     <path d="M7 60H89L76 75H20Z" fill="#ff6e59"/>${Ge}`,rowboat:`<path d="M10 43Q31 21 86 43Z" fill="#ffdd76"/>
     <path d="M5 42H91Q87 61 74 68H23Q9 62 5 42Z" fill="#ff8855"/>
     <path d="M13 53H83" stroke="#ffe780"/>
-    ${at('<path d="M42 15 14 64m5-16-14 11 10 8 9-15Z" fill="#ffdb73"/>')}${Ge}`,train:`<path d="M50 56V18H83V64H12V36H50" fill="#ff6e64"/>
+    ${et('<path d="M42 15 14 64m5-16-14 11 10 8 9-15Z" fill="#ffdb73"/>')}${Ge}`,train:`<path d="M50 56V18H83V64H12V36H50" fill="#ff6e64"/>
     <rect x="44" y="9" width="44" height="12" rx="5" fill="#4786f5"/>
     <path d="M59 29H75V45H59ZM18 35 15 18H34L31 35Z" fill="#cbf3ff"/>
     <rect x="6" y="51" width="82" height="12" rx="4" fill="#ffcb5e"/>
-    ${[18,41,68].map(t=>M(t,67,t===68?14:10,"#689efd")+M(t,67,3,"white")).join("")}
+    ${[18,41,68].map(t=>u(t,67,t===68?14:10,"#689efd")+u(t,67,3,"white")).join("")}
     <path d="M22 9h7M9 40H6v6h3"/>`,balloon:`<path d="M50 52C64 71 24 66 41 83M44 61l5-10 7 9Z" fill="#ff8259"/>
     <g transform="rotate(-14 43 30)"><path d="M46 58C20 55 6 6 44 4C81 2 72 49 46 58Z" fill="#ff727d"/>
     <path d="M31 23q2-8 10-9" stroke="white" stroke-width="5"/></g>
@@ -773,16 +773,16 @@
     <rect x="12" y="35" width="72" height="40" rx="6" fill="#ffb8aa"/>
     <path d="M12 62H84" stroke="#fff4c8" stroke-width="6"/>
     <path d="M10 44Q7 32 23 32H73Q91 32 86 48Q81 57 69 46Q56 59 48 46Q39 59 28 46Q12 59 10 44Z" fill="#fffdf1"/>
-    ${at(M(25,27,7,"#ff5f56"))}<path d="M5 76H91" stroke-width="5"/>`,key:`<g transform="rotate(-41 48 44)">
+    ${et(u(25,27,7,"#ff5f56"))}<path d="M5 76H91" stroke-width="5"/>`,key:`<g transform="rotate(-41 48 44)">
     <path d="M37 40H94V62H83V52H74V62H62V52H37" fill="#ffd957"/>
-    ${M(22,45,21,"#ffd957")}${M(16,45,7,"#fffef6")}
+    ${u(22,45,21,"#ffd957")}${u(16,45,7,"#fffef6")}
     <path d="M29 34q5 1 6 6" stroke="#fff4ce"/></g>
     <path d="M50 7v12m-6-6h12M73 56v14m-7-7h14" stroke="#ffa534"/>`,rope:`<path d="M20 47C-16 102 111 102 76 47" stroke="#348adb" stroke-width="5"/>
     <path d="M42 58 34 68h-8m28-10 7 10h7M39 42 21 47m36-5 18 5" stroke-width="7"/>
     ${se}
     <path d="M17 44l5 7m57-7-5 7" stroke="#ffa338" stroke-width="7"/>
     <path d="M7 37Q4 23 16 17m72 20q4-13-7-20" stroke="#ff9664"/>`,tug:`<path d="M5 45h86" stroke-width="11"/><path d="M5 45h86" stroke="#ffc650" stroke-width="6"/>
-    ${at(Pa)}
+    ${et(Ia)}
     <path d="M44 41v26l6-6 6 6-4-26Z" fill="#ff7063"/>
     <path d="M34 18H13l8-8m-8 8 8 8m41-8h21l-8-8m8 8-8 8" stroke="#3286dc"/>`,pillow:`<g transform="rotate(-10 48 44)">
     <path d="M10 25Q2 12 17 17Q47 12 79 17Q94 12 86 25Q94 44 86 63Q94 77 79 71Q47 77 17 71Q2 77 10 63Q2 44 10 25Z" fill="#b4e5fd"/>
@@ -812,7 +812,7 @@
     <path d="M59 17q1-4 5-5m2 42q1-5 6-6" stroke="white"/>`,gum:`<circle cx="37" cy="43" r="31" fill="#ffdb60"/><path d="M16 37q4-6 8 0m17 0q4-6 8 0"/>
     <circle cx="37" cy="53" r="5" fill="#ff7868"/>
     <path d="M39 52C39 11 89 12 90 49C93 83 52 90 39 52Z" fill="#ff9cc2"/>
-    <path d="M52 38q4-7 14-7" stroke="#ffecfd" stroke-width="6"/>`,binoculars:`<rect x="34" y="25" width="28" height="23" rx="6" fill="#ffbe57"/>${at(Ia)}`,comb:`<g transform="rotate(-26 48 44)">
+    <path d="M52 38q4-7 14-7" stroke="#ffecfd" stroke-width="6"/>`,binoculars:`<rect x="34" y="25" width="28" height="23" rx="6" fill="#ffbe57"/>${et(Fa)}`,comb:`<g transform="rotate(-26 48 44)">
     <path d="M22 45v17m9-17v17m9-17v17m9-17v17m9-17v17" stroke-width="6"/>
     <path d="M10 62V37q0-8 8-8h65q9 0 9 8t-9 8H14v17Z" fill="#ff8f6c"/>
     <path d="M22 36h30" stroke="#ffddab"/></g>
@@ -943,21 +943,21 @@
     <path d="M60 21h10v24H60Z" fill="#fff8df"/>
     <path d="M18 23q5-5 12-4" stroke="#ffd2bb"/>
     <path d="M78 23l10-4m-10 14h13M78 43l10 4" stroke="#4394ed" stroke-width="4.5"/>
-  </g>`};function re(t){return t==="all"?F1.all:`<svg aria-hidden="true" viewBox="0 0 96 88" fill="none" stroke="#26253f" stroke-width="${Xe[t]?3.5:4.5}" stroke-linejoin="round" stroke-linecap="round">${Xe[t]??F1[t]}</svg>`}var jt=t=>t.startsWith("@")?re(t.slice(1)):t,R1=t=>"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(t.replace("<svg ",'<svg xmlns="http://www.w3.org/2000/svg" ')),Fa={book:'<path d="M12 6C9 4 6 3 2 4v15q6-1 10 2 4-3 10-2V4Q16 3 12 6Zm0 0v15"/>',down:'<path d="m6 9 6 6 6-6"/>',bulb:'<path d="M9 18c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9ZM10 22h4M12 18v-6m-3-2 3 2 3-2"/>',share:'<path d="M12 15V2m-4 4 4-4 4 4M6 9H5q-2 0-2 2v9q0 2 2 2h14q2 0 2-2v-9q0-2-2-2h-1"/>',expand:'<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>',shrink:'<path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>',help:'<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5.2 2.1Q12 12.3 12 13.5M12 17h.01"/>',volume:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9q3 3 0 6M19 5q6 7 0 14"/>',muted:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9l6 6m0-6-6 6"/>',cards:'<path d="M5 17 3 6q-.3-2 2-2.5L14 2"/><rect x="8" y="6" width="13" height="16" rx="2" transform="rotate(8 14 14)"/><path d="m13 13 2-2 2 2-2 3Z" fill="currentColor"/>',time:'<circle cx="12" cy="13.5" r="8.5"/><path d="M12 9v5l3 1M10 2h4M18 7l2-2"/>',play:'<path d="M6 4.8Q6 2.7 8 3.8L20 11Q21.5 12 20 13L8 20.2Q6 21.3 6 19.2Z" fill="currentColor"/>',check:'<path d="m4 12 5 5L20 6" stroke-width="3.4"/>',close:'<path d="m6 6 12 12M6 18 18 6"/>',back:'<path d="M20 12H4m6-7-7 7 7 7"/>',undo:'<path d="M10 5 4 10l6 5M5 10h9q7 0 7 9"/>',pause:'<path d="M8 5v14m8-14v14" stroke-width="4.8"/>',skip:'<path d="m4 6 6 6-6 6m9-12 6 6-6 6" stroke-width="3"/>',again:'<path d="M4 10a8 8 0 1 1 1 7M3 4l1 6 6-1"/>'},g=t=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">${Fa[t]}</svg>`;function B1(t,e){if(!Array.isArray(e))return new Set;let a=new Set(t.map(r=>r.word));return new Set(e.filter(r=>a.has(r)))}function gt(t,e=Math.random){let a=[...t];for(let r=a.length-1;r>0;r--){let o=Math.floor(e()*(r+1));[a[r],a[o]]=[a[o],a[r]]}return a}function N1(t,e=new Set,a=Math.random){let r=t.filter(p=>!e.has(p.word)),o=new Map(t.map(p=>[p.word,p])),d=[...e].map(p=>o.get(p)).filter(Boolean),n=gt(r,a),b=Math.max(1,Math.floor(d.length/5));for(let p=0;p<d.length;p+=b)n.push(...gt(d.slice(p,p+b),a));return n}var oe=[{id:"mixed",label:"混合",note:"两种难度一起玩"},{id:"easy",label:"简单",note:"常见的词，容易演出来"},{id:"normal",label:"普通",note:"多想一步，试试新动作"}];function ge(t,e){return e==="mixed"?t:t.filter(a=>a.level===e)}var vt=[{id:"0",label:"不限时"},{id:"5",label:"5 题",limit:5},{id:"10",label:"10 题",limit:10},...[60,90,120].map(t=>({id:String(t),label:t+" 秒",seconds:t})),{id:"family",label:"家庭挑战",family:!0,limit:10}];function U1(t){let e=t?.mode??String(t?.seconds);return vt.find(a=>a.id===e)||vt[0]}var $e=class{constructor(e,{seconds:a=0,limit:r=0,family:o=!1}={}){this.family=o,this.limit=r,this.deck=r?e.slice(0,r):e,this.seconds=a,this.remaining=a*1e3,this.history=[],this.answered=!1,this.state="ready"}get card(){if(!(this.state==="handoff"||this.state==="finished"))return this.deck[this.history.length]}get score(){return this.history.filter(e=>e.right).length}get halves(){if(!this.family)return[];let e=this.limit/2;return[this.history.slice(0,e),this.history.slice(e)].map(a=>({answered:a.length,score:a.filter(r=>r.right).length}))}get streak(){let e=0;for(let a=this.history.length-1;a>=0&&this.history[a].right;a--)e++;return e}get atHalf(){return this.family&&this.history.length===this.limit/2}get canUndo(){return this.state==="playing"&&this.history.length>0&&!this.atHalf}get award(){if(!this.family||this.reason!=="limit")return"";let e=this.score;return e===10?"默契小天才":e>=8?"最佳拍档":e>=5?"快乐搭档":"一起加油"}resume(e){["ready","paused","handoff"].includes(this.state)&&(this.state="playing",this.deadline=e+this.remaining)}tick(e){this.state!=="playing"||!this.seconds||(this.remaining=Math.max(0,this.deadline-e),this.remaining===0&&this.finish("timeout"))}pause(e){this.tick(e),this.state==="playing"&&(this.state="paused")}answer(e,a){this.tick(a),this.state==="playing"&&(this.answered=!0,this.history.push({card:this.card,right:e}),this.card?this.atHalf&&(this.state="handoff"):this.finish(this.history.length===this.limit?"limit":"empty"))}undo(e){this.tick(e),this.canUndo&&this.history.pop()}revise(e){this.state!=="finished"||!this.history[e]||(this.history[e].right=!this.history[e].right)}finish(e="manual"){this.state="finished",this.reason=e}};var{release:Ra="dev",version:ke}=document.documentElement.dataset,O1=document.documentElement.hasAttribute("data-portable"),Ba=!O1&&"serviceWorker"in navigator&&window.isSecureContext,xt=Ba?navigator.serviceWorker:null,_t=!1,t1;function W1(){return O1?`<p class="install-note">离线版 ${ke}</p>`:!xt||!ke?"":`<div class="updates">
+  </g>`};function re(t){return t==="all"?F1.all:`<svg aria-hidden="true" viewBox="0 0 96 88" fill="none" stroke="#26253f" stroke-width="${Xe[t]?3.5:4.5}" stroke-linejoin="round" stroke-linecap="round">${Xe[t]??F1[t]}</svg>`}var zt=t=>t.startsWith("@")?re(t.slice(1)):t,R1=t=>"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(t.replace("<svg ",'<svg xmlns="http://www.w3.org/2000/svg" ')),Ra={book:'<path d="M12 6C9 4 6 3 2 4v15q6-1 10 2 4-3 10-2V4Q16 3 12 6Zm0 0v15"/>',down:'<path d="m6 9 6 6 6-6"/>',bulb:'<path d="M9 18c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9ZM10 22h4M12 18v-6m-3-2 3 2 3-2"/>',share:'<path d="M12 15V2m-4 4 4-4 4 4M6 9H5q-2 0-2 2v9q0 2 2 2h14q2 0 2-2v-9q0-2-2-2h-1"/>',expand:'<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>',shrink:'<path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>',help:'<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5.2 2.1Q12 12.3 12 13.5M12 17h.01"/>',volume:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9q3 3 0 6M19 5q6 7 0 14"/>',muted:'<path d="M3 9h4l5-4v14l-5-4H3ZM16 9l6 6m0-6-6 6"/>',cards:'<path d="M5 17 3 6q-.3-2 2-2.5L14 2"/><rect x="8" y="6" width="13" height="16" rx="2" transform="rotate(8 14 14)"/><path d="m13 13 2-2 2 2-2 3Z" fill="currentColor"/>',time:'<circle cx="12" cy="13.5" r="8.5"/><path d="M12 9v5l3 1M10 2h4M18 7l2-2"/>',play:'<path d="M6 4.8Q6 2.7 8 3.8L20 11Q21.5 12 20 13L8 20.2Q6 21.3 6 19.2Z" fill="currentColor"/>',check:'<path d="m4 12 5 5L20 6" stroke-width="3.4"/>',close:'<path d="m6 6 12 12M6 18 18 6"/>',back:'<path d="M20 12H4m6-7-7 7 7 7"/>',undo:'<path d="M10 5 4 10l6 5M5 10h9q7 0 7 9"/>',pause:'<path d="M8 5v14m8-14v14" stroke-width="4.8"/>',skip:'<path d="m4 6 6 6-6 6m9-12 6 6-6 6" stroke-width="3"/>',again:'<path d="M4 10a8 8 0 1 1 1 7M3 4l1 6 6-1"/>'},g=t=>`<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">${Ra[t]}</svg>`;function B1(t,e){if(!Array.isArray(e))return new Set;let a=new Set(t.map(r=>r.word));return new Set(e.filter(r=>a.has(r)))}function gt(t,e=Math.random){let a=[...t];for(let r=a.length-1;r>0;r--){let o=Math.floor(e()*(r+1));[a[r],a[o]]=[a[o],a[r]]}return a}function N1(t,e=new Set,a=Math.random){let r=t.filter(h=>!e.has(h.word)),o=new Map(t.map(h=>[h.word,h])),d=[...e].map(h=>o.get(h)).filter(Boolean),n=gt(r,a),b=Math.max(1,Math.floor(d.length/5));for(let h=0;h<d.length;h+=b)n.push(...gt(d.slice(h,h+b),a));return n}var oe=[{id:"mixed",label:"混合",note:"两种难度一起玩"},{id:"easy",label:"简单",note:"常见的词，容易演出来"},{id:"normal",label:"普通",note:"多想一步，试试新动作"}];function ge(t,e){return e==="mixed"?t:t.filter(a=>a.level===e)}var xt=[{id:"0",label:"不限时"},{id:"5",label:"5 题",limit:5},{id:"10",label:"10 题",limit:10},...[60,90,120].map(t=>({id:String(t),label:t+" 秒",seconds:t})),{id:"family",label:"家庭挑战",family:!0,limit:10}];function U1(t){let e=t?.mode??String(t?.seconds);return xt.find(a=>a.id===e)||xt[0]}var $e=class{constructor(e,{seconds:a=0,limit:r=0,family:o=!1}={}){this.family=o,this.limit=r,this.deck=r?e.slice(0,r):e,this.seconds=a,this.remaining=a*1e3,this.history=[],this.answered=!1,this.state="ready"}get card(){if(!(this.state==="handoff"||this.state==="finished"))return this.deck[this.history.length]}get score(){return this.history.filter(e=>e.right).length}get halves(){if(!this.family)return[];let e=this.limit/2;return[this.history.slice(0,e),this.history.slice(e)].map(a=>({answered:a.length,score:a.filter(r=>r.right).length}))}get streak(){let e=0;for(let a=this.history.length-1;a>=0&&this.history[a].right;a--)e++;return e}get atHalf(){return this.family&&this.history.length===this.limit/2}get canUndo(){return this.state==="playing"&&this.history.length>0&&!this.atHalf}get award(){if(!this.family||this.reason!=="limit")return"";let e=this.score;return e===10?"默契小天才":e>=8?"最佳拍档":e>=5?"快乐搭档":"一起加油"}resume(e){["ready","paused","handoff"].includes(this.state)&&(this.state="playing",this.deadline=e+this.remaining)}tick(e){this.state!=="playing"||!this.seconds||(this.remaining=Math.max(0,this.deadline-e),this.remaining===0&&this.finish("timeout"))}pause(e){this.tick(e),this.state==="playing"&&(this.state="paused")}answer(e,a){this.tick(a),this.state==="playing"&&(this.answered=!0,this.history.push({card:this.card,right:e}),this.card?this.atHalf&&(this.state="handoff"):this.finish(this.history.length===this.limit?"limit":"empty"))}undo(e){this.tick(e),this.canUndo&&this.history.pop()}revise(e){this.state!=="finished"||!this.history[e]||(this.history[e].right=!this.history[e].right)}finish(e="manual"){this.state="finished",this.reason=e}};var{release:Ba="dev",version:ke}=document.documentElement.dataset,O1=document.documentElement.hasAttribute("data-portable"),Na=!O1&&"serviceWorker"in navigator&&window.isSecureContext,Zt=Na?navigator.serviceWorker:null,_t=!1,t1;function W1(){return O1?`<p class="install-note">离线版 ${ke}</p>`:!Zt||!ke?"":`<div class="updates">
     <span role="status" id="version">版本 ${ke}</span>
     <button type="button" data-do="update">检查更新</button>
-  </div>`}function le(){!_t||document.hidden||document.querySelector("dialog[open]")||!document.querySelector("#app.home")||(_t=!1,window.location.reload())}function be(t,e=!1){let a=document.querySelector("#version");a&&(a.textContent=t,document.querySelector('[data-do="update"]').disabled=e)}function we(){xt.controller?.postMessage("get-release")}async function Na(){let t=await xt.getRegistration();if(!t)throw new Error("尚未注册");t.installing||await t.update();let e=t.installing||t.waiting;e&&await new Promise((a,r)=>{let o=()=>{e.state==="activated"&&a(),e.state==="redundant"&&r(new Error("下载未完成"))};e.addEventListener("statechange",o),o()})}async function e1(t=!1){if(!(_t||document.hidden)){t&&be("正在检查…",!0);try{t1??=Na().finally(()=>{t1=null}),await t1,t&&!_t&&be(`已是最新版本 ${ke}`),we()}catch{t&&!_t&&be("暂时无法更新，请稍后再试")}}}function _1(){if(!xt)return;xt.addEventListener("message",e=>{e.source!==xt.controller||!e.data?.release||e.data.release===Ra||(_t=!0,be("新版已就绪，返回首页后更新",!0),le())}),xt.addEventListener("controllerchange",we),xt.register("./sw.js",{updateViaCache:"none"}).then(e=>{we(),e.active&&!e.installing&&e1()}).catch(()=>{});let t=()=>{document.hidden||(le(),we(),e1())};document.addEventListener("visibilitychange",t),window.addEventListener("online",t),window.addEventListener("pageshow",e=>{e.persisted&&t()}),document.querySelector('[data-do="update"]')?.addEventListener("click",()=>e1(!0)),document.querySelectorAll("dialog").forEach(e=>e.addEventListener("close",le))}function D1({userAgent:t,maxTouchPoints:e}){let a=/iPad/.test(t)||/Macintosh/.test(t)&&e>1,r=a||/iPhone|iPod/.test(t),o=/Android/.test(t),d=/MicroMessenger|QQ\/|Weibo|DingTalk|; wv\)/i.test(t),n=`<span class="share-icon">${g("share")} 分享</span>`,b=(p,...Z)=>`
-    <p class="platform">${p}</p>
+  </div>`}function le(){!_t||document.hidden||document.querySelector("dialog[open]")||!document.querySelector("#app.home")||(_t=!1,window.location.reload())}function be(t,e=!1){let a=document.querySelector("#version");a&&(a.textContent=t,document.querySelector('[data-do="update"]').disabled=e)}function we(){Zt.controller?.postMessage("get-release")}async function Ua(){let t=await Zt.getRegistration();if(!t)throw new Error("尚未注册");t.installing||await t.update();let e=t.installing||t.waiting;e&&await new Promise((a,r)=>{let o=()=>{e.state==="activated"&&a(),e.state==="redundant"&&r(new Error("下载未完成"))};e.addEventListener("statechange",o),o()})}async function e1(t=!1){if(!(_t||document.hidden)){t&&be("正在检查…",!0);try{t1??=Ua().finally(()=>{t1=null}),await t1,t&&!_t&&be(`已是最新版本 ${ke}`),we()}catch{t&&!_t&&be("暂时无法更新，请稍后再试")}}}function _1(){if(!Zt)return;Zt.addEventListener("message",e=>{e.source!==Zt.controller||!e.data?.release||e.data.release===Ba||(_t=!0,be("新版已就绪，返回首页后更新",!0),le())}),Zt.addEventListener("controllerchange",we),Zt.register("./sw.js",{updateViaCache:"none"}).then(e=>{we(),e.active&&!e.installing&&e1()}).catch(()=>{});let t=()=>{document.hidden||(le(),we(),e1())};document.addEventListener("visibilitychange",t),window.addEventListener("online",t),window.addEventListener("pageshow",e=>{e.persisted&&t()}),document.querySelector('[data-do="update"]')?.addEventListener("click",()=>e1(!0)),document.querySelectorAll("dialog").forEach(e=>e.addEventListener("close",le))}function D1({userAgent:t,maxTouchPoints:e}){let a=/iPad/.test(t)||/Macintosh/.test(t)&&e>1,r=a||/iPhone|iPod/.test(t),o=/Android/.test(t),d=/MicroMessenger|QQ\/|Weibo|DingTalk|; wv\)/i.test(t),n=`<span class="share-icon">${g("share")} 分享</span>`,b=(h,...Z)=>`
+    <p class="platform">${h}</p>
     <ol>${Z.map(s=>`<li>${s}</li>`).join("")}</ol>
-    <p class="install-note">以后点主屏幕上的「家庭游乐盒」就能玩。</p>`;if(d&&(r||o))return b("应用内浏览器","点右上角的菜单，选「在浏览器中打开」。",r?"在浏览器中点"+n+"，选「添加到主屏幕」，再点「添加」。":"在浏览器菜单中选「添加到主屏幕」或「安装应用」，按提示确认。");if(r){let p=a?"iPad":"iPhone",Z=/CriOS\//.test(t),s=/Version\/.+Safari\//.test(t)&&!/FxiOS|EdgiOS|OPiOS/.test(t),tt=Z?p+" · Chrome":s?p+" · Safari":p,q=Z?`点地址栏旁的${n} 按钮。`:s?`点工具栏的${n}。没看到时，先打开页面菜单，再点「共享」。`:`在浏览器工具栏或菜单中找到${n}，点一下。`;return b(tt,q,"下滑，点「添加到主屏幕」。","如有「作为网页 App 打开」选项，先开启它，再点「添加」。")}return o&&/Chrome\//.test(t)&&!/EdgA|SamsungBrowser|OPR|UCBrowser|MiuiBrowser/.test(t)?b("安卓 · Chrome","点地址栏旁的「⋮」菜单。","选「安装并创建快捷方式」，再点「安装」。有些版本显示「添加到主屏幕」或「安装应用」。","按屏幕提示确认安装。"):b(o?"安卓浏览器":"在手机上打开","打开浏览器的菜单或分享面板。","找到「添加到主屏幕」或「安装应用」，按照提示确认。")}var J1="48e7ed5a-3be2-4d18-8771-88fd59f70c1f",Dt=new URL("https://seven88.github.io/family-playbox-web/"),Y1="family-playbox.analytics.off",G1=!document.documentElement.hasAttribute("data-portable")&&location.origin===Dt.origin&&[Dt.pathname,Dt.pathname+"index.html"].includes(location.pathname),i1=navigator.globalPrivacyControl||["1","yes"].includes(navigator.doNotTrack),zt=!1;try{zt=localStorage.getItem(Y1)==="1"}catch{}new URLSearchParams(location.search).get("utm_source")==="x"&&Dt.searchParams.set("utm_source","x");var Qe;function a1(){!G1||i1||zt||Qe||!navigator.onLine||(Qe=new Promise(t=>{let e=document.createElement("script");e.async=!0,e.src="https://cloud.umami.is/script.js",e.referrerPolicy="no-referrer",e.dataset.websiteId=J1,e.dataset.autoTrack="false",e.onload=()=>t(window.umami),e.onerror=()=>t(null),document.head.append(e)}),de({}))}async function de(t){if(!(!Qe||zt||!navigator.onLine))try{let e=await Qe;if(!e||zt||!navigator.onLine)return;await e.track({website:J1,hostname:Dt.hostname,url:Dt.href,title:document.title,...t})}catch{}}function K1(t,{seconds:e=0,limit:a,family:r},o){de({name:"game_start",data:a?{topic:t,mode:r?"family":"count",limit:a}:{topic:t,seconds:e}}),o&&de({name:"game_replay"})}function X1(){de({name:"first_answer"})}function ta(t){de({name:"game_end",data:{reason:t}})}function ea(t){if(!G1)return;let e=document.createElement("details");if(e.className="privacy",e.innerHTML=`
+    <p class="install-note">以后点主屏幕上的「家庭游乐盒」就能玩。</p>`;if(d&&(r||o))return b("应用内浏览器","点右上角的菜单，选「在浏览器中打开」。",r?"在浏览器中点"+n+"，选「添加到主屏幕」，再点「添加」。":"在浏览器菜单中选「添加到主屏幕」或「安装应用」，按提示确认。");if(r){let h=a?"iPad":"iPhone",Z=/CriOS\//.test(t),s=/Version\/.+Safari\//.test(t)&&!/FxiOS|EdgiOS|OPiOS/.test(t),rt=Z?h+" · Chrome":s?h+" · Safari":h,q=Z?`点地址栏旁的${n} 按钮。`:s?`点工具栏的${n}。没看到时，先打开页面菜单，再点「共享」。`:`在浏览器工具栏或菜单中找到${n}，点一下。`;return b(rt,q,"下滑，点「添加到主屏幕」。","如有「作为网页 App 打开」选项，先开启它，再点「添加」。")}return o&&/Chrome\//.test(t)&&!/EdgA|SamsungBrowser|OPR|UCBrowser|MiuiBrowser/.test(t)?b("安卓 · Chrome","点地址栏旁的「⋮」菜单。","选「安装并创建快捷方式」，再点「安装」。有些版本显示「添加到主屏幕」或「安装应用」。","按屏幕提示确认安装。"):b(o?"安卓浏览器":"在手机上打开","打开浏览器的菜单或分享面板。","找到「添加到主屏幕」或「安装应用」，按照提示确认。")}var J1="48e7ed5a-3be2-4d18-8771-88fd59f70c1f",Dt=new URL("https://seven88.github.io/family-playbox-web/"),Y1="family-playbox.analytics.off",G1=!document.documentElement.hasAttribute("data-portable")&&location.origin===Dt.origin&&[Dt.pathname,Dt.pathname+"index.html"].includes(location.pathname),i1=navigator.globalPrivacyControl||["1","yes"].includes(navigator.doNotTrack),Tt=!1;try{Tt=localStorage.getItem(Y1)==="1"}catch{}new URLSearchParams(location.search).get("utm_source")==="x"&&Dt.searchParams.set("utm_source","x");var Qe;function a1(){!G1||i1||Tt||Qe||!navigator.onLine||(Qe=new Promise(t=>{let e=document.createElement("script");e.async=!0,e.src="https://cloud.umami.is/script.js",e.referrerPolicy="no-referrer",e.dataset.websiteId=J1,e.dataset.autoTrack="false",e.onload=()=>t(window.umami),e.onerror=()=>t(null),document.head.append(e)}),de({}))}async function de(t){if(!(!Qe||Tt||!navigator.onLine))try{let e=await Qe;if(!e||Tt||!navigator.onLine)return;await e.track({website:J1,hostname:Dt.hostname,url:Dt.href,title:document.title,...t})}catch{}}function K1(t,{seconds:e=0,limit:a,family:r},o){de({name:"game_start",data:a?{topic:t,mode:r?"family":"count",limit:a}:{topic:t,seconds:e}}),o&&de({name:"game_replay"})}function X1(){de({name:"first_answer"})}function ta(t){de({name:"game_end",data:{reason:t}})}function ea(t){if(!G1)return;let e=document.createElement("details");if(e.className="privacy",e.innerHTML=`
     <summary>关于使用统计</summary>
     <p>我们用 Umami 统计访问和猜词游戏的开局、完成首题、结算和再玩次数，了解大家喜欢的题库和时长。不会上传题目、分数和答题记录。</p>
-    ${i1?"<p>已按浏览器的隐私设置关闭统计。</p>":'<label><input type="checkbox"> 允许在此设备上统计</label>'}`,t.querySelector(".primary").before(e),i1)return;let a=e.querySelector("input");a.checked=!zt,a.addEventListener("change",()=>{zt=!a.checked;try{localStorage.setItem(Y1,zt?"1":"0")}catch{}a1()}),window.addEventListener("online",a1),a1()}var ne="#29263f",it="#fffdf4",Ht="#ffdb54",l1="#ff715f",f=(t,e,a,r=1,o=0)=>`<g transform="translate(${t} ${e}) rotate(${o}) scale(${r})">${a}</g>`,K=(t,e,a,r=ne)=>`<circle cx="${t}" cy="${e}" r="${a}" fill="${r}" stroke="none"/>`,Jt=`<path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="${it}" stroke-width="2.5"/>`,st=`<path d="M-4-17Q0-23 4-17L9-8 19-6Q24-5 20 0L13 7 14 17Q14 22 9 20L0 15-9 20Q-15 22-14 16L-13 7-20 0Q-25-5-19-6L-9-8Z" fill="${Ht}"/>`,Zt=`<path d="M0 16Q-27-1-15-12Q-8-19 0-10Q9-19 16-11Q26-1 0 16Z" fill="${l1}"/>`,rt=`<path d="M-14 2Q-15-15-2-15Q12-17 15-2C19 15-11 20-14 2Z" fill="${it}"/>`,aa=rt+f(0,3,Zt,.31)+[-6,0,6].map(t=>K(t,t?-5:-8,2.1,"#ff9d91")).join(""),ye=`<path d="M-53 10Q-42-42-25-42H25Q45-42 54 10V64H-54Z" fill="#ff8455"/>
+    ${i1?"<p>已按浏览器的隐私设置关闭统计。</p>":'<label><input type="checkbox"> 允许在此设备上统计</label>'}`,t.querySelector(".primary").before(e),i1)return;let a=e.querySelector("input");a.checked=!Tt,a.addEventListener("change",()=>{Tt=!a.checked;try{localStorage.setItem(Y1,Tt?"1":"0")}catch{}a1()}),window.addEventListener("online",a1),a1()}var ne="#29263f",at="#fffdf4",qt="#ffdb54",l1="#ff715f",f=(t,e,a,r=1,o=0)=>`<g transform="translate(${t} ${e}) rotate(${o}) scale(${r})">${a}</g>`,K=(t,e,a,r=ne)=>`<circle cx="${t}" cy="${e}" r="${a}" fill="${r}" stroke="none"/>`,Jt=`<path d="M0-12Q2-2 10 0Q2 2 0 12Q-2 2-10 0Q-2-2 0-12Z" fill="${at}" stroke-width="2.5"/>`,it=`<path d="M-4-17Q0-23 4-17L9-8 19-6Q24-5 20 0L13 7 14 17Q14 22 9 20L0 15-9 20Q-15 22-14 16L-13 7-20 0Q-25-5-19-6L-9-8Z" fill="${qt}"/>`,Ht=`<path d="M0 16Q-27-1-15-12Q-8-19 0-10Q9-19 16-11Q26-1 0 16Z" fill="${l1}"/>`,st=`<path d="M-14 2Q-15-15-2-15Q12-17 15-2C19 15-11 20-14 2Z" fill="${at}"/>`,aa=st+f(0,3,Ht,.31)+[-6,0,6].map(t=>K(t,t?-5:-8,2.1,"#ff9d91")).join(""),ye=`<path d="M-53 10Q-42-42-25-42H25Q45-42 54 10V64H-54Z" fill="#ff8455"/>
   <path d="M-44 55V12Q-44-8-37-28L-23-20Q-27-13-27 1H27Q27-13 23-20L37-28Q44-8 44 12V55" fill="#4c8aff"/>
-  ${K(-35,11,4,Ht)}${K(35,11,4,Ht)}`,s1=`<ellipse rx="5.5" ry="8" fill="${ne}" stroke="none"/>${K(1,-3,2.2,"white")}`,Ua='<path d="M-10 13Q0 16 10 13Q9 27 0 27Q-9 27-10 13Z" fill="#ff8179" stroke-width="2.6"/>';function Tt(t="happy"){return`
-    <path d="M-40-30C-70-93-36-122-12-48M9-46C32-125 72-99 39-29" fill="${it}"/>
+  ${K(-35,11,4,qt)}${K(35,11,4,qt)}`,s1=`<ellipse rx="5.5" ry="8" fill="${ne}" stroke="none"/>${K(1,-3,2.2,"white")}`,Oa='<path d="M-10 13Q0 16 10 13Q9 27 0 27Q-9 27-10 13Z" fill="#ff8179" stroke-width="2.6"/>';function Et(t="happy"){return`
+    <path d="M-40-30C-70-93-36-122-12-48M9-46C32-125 72-99 39-29" fill="${at}"/>
     <path d="M-34-43Q-52-96-37-82Q-28-73-23-44M21-43Q38-99 44-80Q47-69 31-38" stroke="none" fill="#ffb1a2"/>
-    <path d="M-64 5C-59-27-36-49 0-49C40-49 64-24 64 9C64 39 26 46-3 46C-40 46-68 31-64 5Z" fill="${it}"/>
+    <path d="M-64 5C-59-27-36-49 0-49C40-49 64-24 64 9C64 39 26 46-3 46C-40 46-68 31-64 5Z" fill="${at}"/>
     <path d="M-62 8C-58 42 42 54 61 11Q54 44-4 44Q-60 42-62 8Z" fill="#f6deca" stroke="none"/>
     ${t==="spy"?`
     <path d="M-55-26Q-52-71 0-68Q45-68 48-27Z" fill="#e89a55"/>
@@ -968,79 +968,79 @@
     <path d="M-41 12l-2 4m9-4-2 4m68-4-2 4m9-4-2 4" stroke="#ef7b75" stroke-width="2"/>
     ${t==="laugh"?'<path d="M-34 0q6-12 13 0M15 0q7-12 14 0" stroke-width="4.5"/>':f(-26,-3,s1)+(t==="wink"?'<path d="M18-9q10 0 14 7L18 1" stroke-width="5"/>':f(22,-3,s1))}
     <path d="m-6 6 3 2 3-2" stroke-width="3"/>
-    ${t==="spy"?'<path d="M-12 18q6 4 10-2 5 6 11 0" stroke-width="3"/>':f(-3,0,Ua)}`}var Oa=`<path d="M-7-38Q-25-62-6-57L1-49Q13-65 16-54L12-40" fill="${l1}"/>
-  <path d="M-49 4Q-48-42 0-43Q48-42 49 5Q49 43 0 43Q-49 43-49 4Z" fill="${Ht}"/>
+    ${t==="spy"?'<path d="M-12 18q6 4 10-2 5 6 11 0" stroke-width="3"/>':f(-3,0,Oa)}`}var Wa=`<path d="M-7-38Q-25-62-6-57L1-49Q13-65 16-54L12-40" fill="${l1}"/>
+  <path d="M-49 4Q-48-42 0-43Q48-42 49 5Q49 43 0 43Q-49 43-49 4Z" fill="${qt}"/>
   <path d="M-30-1q6-11 12 0m30 0q6-11 12 0" stroke-width="4.5"/>
   <path d="M-15 11Q-4 1 9 11Q-4 27-15 11Z" fill="#ff9257" stroke-width="3"/>
   ${K(-33,12,6,"#ff9570")}${K(28,12,6,"#ff9570")}`,r1=`<path d="M-5-11Q-23-26-7-25L0-19Q5-39 11-28L9-20Q30-26 11-10" fill="#64ce8b"/>
-  <path d="M-18-4Q-16-22 9-14Q25-9-1 26Q-8 35-14 21Z" fill="#ff9349"/><path d="M-15-1h8M8 9H0" stroke-width="3"/>`,Wa=`<path d="M0-12C-31-27-29 24-6 23Q0 20 6 23C28 26 31-27 0-12Z" fill="${l1}"/>
+  <path d="M-18-4Q-16-22 9-14Q25-9-1 26Q-8 35-14 21Z" fill="#ff9349"/><path d="M-15-1h8M8 9H0" stroke-width="3"/>`,_a=`<path d="M0-12C-31-27-29 24-6 23Q0 20 6 23C28 26 31-27 0-12Z" fill="${l1}"/>
   <path d="M0-12q1-10-5-16M0-18q5-16 17-13Q18-18 0-18" fill="#78d589"/>
   <path d="M-14 1q1-5 5-5" stroke="#ffd7b6"/>`,o1=t=>`<rect x="-37" y="-43" width="74" height="89" rx="11" fill="#528af3"/>
-  <rect x="-37" y="-47" width="74" height="87" rx="11" fill="${it}"/>
+  <rect x="-37" y="-47" width="74" height="87" rx="11" fill="${at}"/>
   <rect x="-29" y="-39" width="58" height="70" rx="6" fill="#d7f6f5" stroke="none"/>
-  ${f(1,-4,t,1,t===r1?18:0)}`,_a=`<path d="M0 152Q16 133 43 148Q52 122 79 139Q105 121 114 161L241 169Q262 144 280 160Q289 136 316 143Q330 116 360 129V214H0Z"
-  fill="${it}" opacity=".55" stroke="none"/>`,Da=`${f(48,109,Jt,.95)}${f(297,56,Jt,.84)}${f(255,27,Jt,.55)}
-  ${K(24,68,4,it)}${K(311,100,4,it)}${K(98,45,5,it)}${K(340,85,3,it)}`,Ja={charades:"#ffda60",memory:"#81dfce",reaction:"#8395ff",match:"#ffb2bd",story:"#b9a5fa",spy:"#8cd7fa"};function Ya(t){return`<rect width="360" height="210" fill="${Ja[t]}" stroke="none"/>
+  ${f(1,-4,t,1,t===r1?18:0)}`,Da=`<path d="M0 152Q16 133 43 148Q52 122 79 139Q105 121 114 161L241 169Q262 144 280 160Q289 136 316 143Q330 116 360 129V214H0Z"
+  fill="${at}" opacity=".55" stroke="none"/>`,Ja=`${f(48,109,Jt,.95)}${f(297,56,Jt,.84)}${f(255,27,Jt,.55)}
+  ${K(24,68,4,at)}${K(311,100,4,at)}${K(98,45,5,at)}${K(340,85,3,at)}`,Ya={charades:"#ffda60",memory:"#81dfce",reaction:"#8395ff",match:"#ffb2bd",story:"#b9a5fa",spy:"#8cd7fa"};function Ga(t){return`<rect width="360" height="210" fill="${Ya[t]}" stroke="none"/>
     <path d="M180 165 0 6V0H60ZM180 165 98 0H151ZM180 165 208 0H258ZM180 165 318 0H360V15ZM180 165 360 74V118ZM180 165 0 125V79Z" fill="white" opacity=".19" stroke="none"/>
-    ${_a}${Da}`}function Ga(){return`${f(180,166,ye)}${f(180,103,Tt("wink"),.96,-4)}
+    ${Da}${Ja}`}function Ka(){return`${f(180,166,ye)}${f(180,103,Et("wink"),.96,-4)}
     ${f(101,139,o1(r1),1.04,-16)}${f(259,139,o1(r1),1.04,16)}
-    ${f(70,158,rt,.88,-20)}${f(290,158,rt,.88,20)}
+    ${f(70,158,st,.88,-20)}${f(290,158,st,.88,20)}
     <path d="m60 77 9 5m8-18 4 11m212 10 11-7m-26-4 4-11" stroke="white" stroke-width="6"/>
-    ${f(322,130,st,.51,20)}${f(37,148,st,.58,-14)}`}function Ka(){return`<ellipse cx="230" cy="203" rx="41" ry="51" fill="${Ht}"/>
-    ${f(132,171,ye)}${f(137,111,Tt("laugh"),.95,9)}
-    ${f(233,131,Oa,1.04,-10)}${f(198,60,Zt,1.3,7)}
-    ${f(75,83,Zt,.72,-18)}${f(282,83,Zt,.56,24)}
-    ${f(154,169,rt,.92,17)}${f(211,170,rt,.92,75)}
-    ${f(183,164,Zt,1.15,-5)}`}function Xa(){let t=`<path d="M-99-7Q-46-22 0 3Q56-25 99-7L88 54Q53 39 0 61Q-47 39-88 54Z" fill="#3c77e5"/>
-    <path d="M0 3Q-40-28-92-16L-80 44Q-32 37 0 54Q31 35 80 44L92-16Q40-28 0 3Z" fill="${it}"/>
+    ${f(322,130,it,.51,20)}${f(37,148,it,.58,-14)}`}function Xa(){return`<ellipse cx="230" cy="203" rx="41" ry="51" fill="${qt}"/>
+    ${f(132,171,ye)}${f(137,111,Et("laugh"),.95,9)}
+    ${f(233,131,Wa,1.04,-10)}${f(198,60,Ht,1.3,7)}
+    ${f(75,83,Ht,.72,-18)}${f(282,83,Ht,.56,24)}
+    ${f(154,169,st,.92,17)}${f(211,170,st,.92,75)}
+    ${f(183,164,Ht,1.15,-5)}`}function ti(){let t=`<path d="M-99-7Q-46-22 0 3Q56-25 99-7L88 54Q53 39 0 61Q-47 39-88 54Z" fill="#3c77e5"/>
+    <path d="M0 3Q-40-28-92-16L-80 44Q-32 37 0 54Q31 35 80 44L92-16Q40-28 0 3Z" fill="${at}"/>
     <path d="M0 4V53M20 7q23-11 50-9M20 18q22-10 41-9M20 29q15-7 29-7" stroke-width="3"/>
-    ${f(-46,12,st,.8,-11)}`;return`${f(181,99,Tt("happy"),.9,-5)}${f(180,151,t)}
-    ${f(97,163,rt,.88,7)}${f(260,163,rt,.88,73)}
-    <path d="M98 56C65 81 74 107 100 108C79 132 45 111 53 83Q61 58 98 56Z" fill="${Ht}"/>
-    ${f(273,84,st,1.04,17)}${f(316,138,st,.48,12)}${f(103,47,Jt,.8)}
-    <path d="M56 150Q36 115 67 101M265 133Q304 130 291 99" stroke-width="3" stroke-dasharray="4 7" stroke="white"/>`}function ti(){return`${f(173,171,ye)}
+    ${f(-46,12,it,.8,-11)}`;return`${f(181,99,Et("happy"),.9,-5)}${f(180,151,t)}
+    ${f(97,163,st,.88,7)}${f(260,163,st,.88,73)}
+    <path d="M98 56C65 81 74 107 100 108C79 132 45 111 53 83Q61 58 98 56Z" fill="${qt}"/>
+    ${f(273,84,it,1.04,17)}${f(316,138,it,.48,12)}${f(103,47,Jt,.8)}
+    <path d="M56 150Q36 115 67 101M265 133Q304 130 291 99" stroke-width="3" stroke-dasharray="4 7" stroke="white"/>`}function ei(){return`${f(173,171,ye)}
     <path d="M115 210 110 144 181 169 234 143 245 210" fill="#e89a55"/>
     <path d="M119 155 149 205 158 186 180 171 211 193 225 156M120 168l7 35M227 162Q254 182 257 150L284 166Q274 209 243 203" fill="#ffb35f"/>
-    ${f(170,110,Tt("spy"),1,-7)}
+    ${f(170,110,Et("spy"),1,-7)}
     <path d="m241 124 38 36" stroke-width="18"/><path d="m241 124 38 36" stroke="#ff765e" stroke-width="11"/>
     <circle cx="204" cy="104" r="44" fill="#73b4fd"/>
     <circle cx="204" cy="104" r="36" fill="#e0f7ff"/>
     ${f(199,102,s1,1.72)}<path d="M213 79q12 4 14 15" stroke-width="6" stroke="white"/>
-    ${f(271,157,rt,1.03,-16)}
+    ${f(271,157,st,1.03,-16)}
     <path d="M63 85C55 56 96 54 94 76C93 93 78 86 77 102" stroke-width="10" transform="rotate(-14 78 83)"/>
-    ${K(86,114,5)}${f(299,98,st,.55,10)}`}function ve(t,e=!1){return`<svg class="ship" ${e?'x="-66" y="-89" width="132" height="200"':""} viewBox="-83 -112 166 251" fill="none" stroke="${ne}" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" aria-hidden="true">
+    ${K(86,114,5)}${f(299,98,it,.55,10)}`}function ve(t,e=!1){return`<svg class="ship" ${e?'x="-66" y="-89" width="132" height="200"':""} viewBox="-83 -112 166 251" fill="none" stroke="${ne}" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" aria-hidden="true">
     ${t?`<path d="M-23 69Q-29 101 0 132Q32 99 21 69" fill="#ff8553"/>
       <path d="M-12 71Q-11 95 0 109Q10 100 13 71" fill="#ffef70" stroke="none"/>`:""}
     <path d="M-40 6Q-77 26-69 77L-26 53M40 6Q77 26 69 77L26 53" fill="#ff6b5a"/>
-    <path d="M-39 61Q-63-29 0-105Q64-27 39 61Z" fill="${it}"/>
+    <path d="M-39 61Q-63-29 0-105Q64-27 39 61Z" fill="${at}"/>
     <path d="M-33-48Q-21-83 0-105Q20-84 33-48Z" fill="#ff6c5a"/>
     <path d="M-13-70l9-15" stroke="#ffc2a2" stroke-width="5"/>
     <rect x="-39" y="53" width="78" height="20" rx="8" fill="#6286ec"/>
     <circle r="36" cy="5" fill="#a4e6ff"/>
-    <g stroke-width="6.5">${f(0,14,Tt(t?"laugh":"happy"),.37)}</g>
+    <g stroke-width="6.5">${f(0,14,Et(t?"laugh":"happy"),.37)}</g>
     <path d="M-27 44h54" stroke="#e8d2bf"/>${K(-29,-31,2.8)}${K(29,-31,2.8)}
-  </svg>`}function ei(){return`<path d="M111 213 146 147 185 166 158 213Z" stroke="none" fill="#fff2a7"/>
+  </svg>`}function ai(){return`<path d="M111 213 146 147 185 166 158 213Z" stroke="none" fill="#fff2a7"/>
     <g transform="translate(188 108) rotate(28)">${ve(!0,!0)}</g>
     <circle cx="272" cy="121" r="28" fill="#ffb05b"/>
     <path d="M243 125C194 164 337 119 298 104" stroke-width="8" stroke="#ffe671"/>
     <path d="M113 68 76 97m40-5-20 16" stroke="white" stroke-width="4"/>
-    ${f(98,60,st,.79,-9)}${f(310,43,st,.45,20)}`}function ai(){return`<path d="M134 192Q104 188 94 150L116 134 151 160" fill="#ff8455"/>
-    ${f(176,171,ye)}${f(170,105,Tt("wink"),1,7)}
-    ${f(252,135,o1(Wa),.97,14)}${f(284,151,rt,.87,30)}${f(103,137,rt,1.14,-31)}
-    ${f(102,136,Zt,.44,-21)}
-    ${f(96,76,st,.83,-15)}<path d="m75 127-11-2m14 15-13 6" stroke-width="5"/>`}var ii={charades:ai,memory:Ga,reaction:ei,match:Ka,story:Xa,spy:ti};function fe(t){return`<svg class="scene" aria-hidden="true" viewBox="0 0 360 210" preserveAspectRatio="xMidYMid slice" stroke="${ne}" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="3.4">
-    ${Ya(t)}${ii[t]()}
+    ${f(98,60,it,.79,-9)}${f(310,43,it,.45,20)}`}function ii(){return`<path d="M134 192Q104 188 94 150L116 134 151 160" fill="#ff8455"/>
+    ${f(176,171,ye)}${f(170,105,Et("wink"),1,7)}
+    ${f(252,135,o1(_a),.97,14)}${f(284,151,st,.87,30)}${f(103,137,st,1.14,-31)}
+    ${f(102,136,Ht,.44,-21)}
+    ${f(96,76,it,.83,-15)}<path d="m75 127-11-2m14 15-13 6" stroke-width="5"/>`}var si={charades:ii,memory:Ka,reaction:ai,match:Xa,story:ti,spy:ei};function fe(t){return`<svg class="scene" aria-hidden="true" viewBox="0 0 360 210" preserveAspectRatio="xMidYMid slice" stroke="${ne}" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="3.4">
+    ${Ga(t)}${si[t]()}
   </svg>`}function mt(t){let e=`<path d="M-37 6C-78-9-51 39-24 22M37 6C78-9 51 39 24 22" stroke-width="8"/>
-    <path d="M-37 6C-78-9-51 39-24 22M37 6C78-9 51 39 24 22" stroke="${Ht}" stroke-width="3"/>
-    <path d="M-29 50H29L12 41Q41 25 36 0H-36Q-40 25-12 41Z" fill="${Ht}"/>
-    ${f(0,17,st,.58)}<path d="M-38 0H38" stroke-width="6"/>`,a=`<rect x="-30" y="-38" width="60" height="87" rx="11" fill="#5b91ff"/>
-    ${K(-18,-26,5)}${f(0,12,Zt,.93)}`,r='<circle r="33" fill="#5b91ff"/><path d="M-9-10V10M9-10V10" stroke="white" stroke-width="9"/>',o=t==="win",d=t==="hide";return`<svg class="mascot" viewBox="-120 -108 240 212" fill="none" stroke="${ne}" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" aria-hidden="true">
+    <path d="M-37 6C-78-9-51 39-24 22M37 6C78-9 51 39 24 22" stroke="${qt}" stroke-width="3"/>
+    <path d="M-29 50H29L12 41Q41 25 36 0H-36Q-40 25-12 41Z" fill="${qt}"/>
+    ${f(0,17,it,.58)}<path d="M-38 0H38" stroke-width="6"/>`,a=`<rect x="-30" y="-38" width="60" height="87" rx="11" fill="#5b91ff"/>
+    ${K(-18,-26,5)}${f(0,12,Ht,.93)}`,r='<circle r="33" fill="#5b91ff"/><path d="M-9-10V10M9-10V10" stroke="white" stroke-width="9"/>',o=t==="win",d=t==="hide";return`<svg class="mascot" viewBox="-120 -108 240 212" fill="none" stroke="${ne}" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" aria-hidden="true">
     <ellipse cy="6" rx="92" ry="90" fill="var(--tint, #ffe88f)" stroke="none"/>
-    ${f(-82,-44,st,.61,-12)}${f(88,-19,Jt,1.2,8)}${f(-94,22,Jt,.72)}${f(74,54,st,.65,12)}
+    ${f(-82,-44,it,.61,-12)}${f(88,-19,Jt,1.2,8)}${f(-94,22,Jt,.72)}${f(74,54,it,.65,12)}
     <ellipse cy="55" rx="44" ry="37" fill="#ff8e5b"/>
-    ${f(0,-2,Tt(o||d?"laugh":"wink"),1,-5)}
-    ${d?f(-28,-2,aa,1.5,-9)+f(20,-5,aa,1.5,8)+f(0,63,Zt,.9):f(0,o?38:49,o?e:t==="pause"?r:a,1,o?0:6)+f(-35,55,rt,.85,4)+f(36,59,rt,.85,-6)}
-  </svg>`}var d1="https://seven88.github.io/family-playbox-web/",si="你比划我猜 · 家庭游乐盒";function ri({score:t,answered:e,award:a}){return`我们玩「你比划我猜」，${e} 题猜对了 ${t} 题！${a?"获得了「"+a+"」称号！":""}一起来玩吧！`}async function oi({score:t,answered:e,award:a}){let r=new Image;r.src=document.querySelector("#banner-image").href;let o=new Image;o.src="./play-qr.svg",await Promise.all([r.decode(),o.decode()]);let d=document.createElement("canvas");d.width=960,d.height=1100;let n=d.getContext("2d"),b="#282941",p="#2554cd",Z=(s,tt,q,H,C=b,B=800)=>{n.font=B+" "+H+'px "PingFang SC", "Microsoft YaHei", sans-serif',n.fillStyle=C,n.fillText(s,tt,q)};n.fillStyle="#fff9e9",n.fillRect(0,0,d.width,d.height),n.drawImage(r,0,0,960,405),n.save(),n.translate(220,216),n.rotate(-.09),n.textAlign="center",n.lineWidth=24,n.lineJoin="round",n.strokeStyle="#fffdf4";for(let[s,tt,q]of[["你比划",-24,b],["我猜！",112,"#f5543c"]])n.font='900 112px "PingFang SC", "Microsoft YaHei", sans-serif',n.strokeText(s,0,tt),n.fillStyle=q,n.fillText(s,0,tt);return n.restore(),n.textAlign="center",Z(a||"我们的猜词成绩",480,524,58),Z("一起猜对了",480,604,42,"#73501c",600),Z(t+" / "+e+" 题",480,762,130,p,900),n.strokeStyle="#e8cca1",n.setLineDash([12,12]),n.lineWidth=4,n.beginPath(),n.moveTo(68,830),n.lineTo(892,830),n.stroke(),n.textAlign="left",Z("家庭游乐盒",66,923,54),Z("一部手机，全家扫码一起玩",66,987,38,p),Z(d1.slice(8),66,1042,30,b,500),n.drawImage(o,690,862,205,205),d.toDataURL("image/png")}async function sa(t){let e=document.querySelector("#share-result"),a=ri(t),r=a+`
+    ${f(0,-2,Et(o||d?"laugh":"wink"),1,-5)}
+    ${d?f(-28,-2,aa,1.5,-9)+f(20,-5,aa,1.5,8)+f(0,63,Ht,.9):f(0,o?38:49,o?e:t==="pause"?r:a,1,o?0:6)+f(-35,55,st,.85,4)+f(36,59,st,.85,-6)}
+  </svg>`}var d1="https://seven88.github.io/family-playbox-web/",ri="你比划我猜 · 家庭游乐盒";function oi({score:t,answered:e,award:a}){return`我们玩「你比划我猜」，${e} 题猜对了 ${t} 题！${a?"获得了「"+a+"」称号！":""}一起来玩吧！`}async function li({score:t,answered:e,award:a}){let r=new Image;r.src=document.querySelector("#banner-image").href;let o=new Image;o.src="./play-qr.svg",await Promise.all([r.decode(),o.decode()]);let d=document.createElement("canvas");d.width=960,d.height=1100;let n=d.getContext("2d"),b="#282941",h="#2554cd",Z=(s,rt,q,H,C=b,B=800)=>{n.font=B+" "+H+'px "PingFang SC", "Microsoft YaHei", sans-serif',n.fillStyle=C,n.fillText(s,rt,q)};n.fillStyle="#fff9e9",n.fillRect(0,0,d.width,d.height),n.drawImage(r,0,0,960,405),n.save(),n.translate(220,216),n.rotate(-.09),n.textAlign="center",n.lineWidth=24,n.lineJoin="round",n.strokeStyle="#fffdf4";for(let[s,rt,q]of[["你比划",-24,b],["我猜！",112,"#f5543c"]])n.font='900 112px "PingFang SC", "Microsoft YaHei", sans-serif',n.strokeText(s,0,rt),n.fillStyle=q,n.fillText(s,0,rt);return n.restore(),n.textAlign="center",Z(a||"我们的猜词成绩",480,524,58),Z("一起猜对了",480,604,42,"#73501c",600),Z(t+" / "+e+" 题",480,762,130,h,900),n.strokeStyle="#e8cca1",n.setLineDash([12,12]),n.lineWidth=4,n.beginPath(),n.moveTo(68,830),n.lineTo(892,830),n.stroke(),n.textAlign="left",Z("家庭游乐盒",66,923,54),Z("一部手机，全家扫码一起玩",66,987,38,h),Z(d1.slice(8),66,1042,30,b,500),n.drawImage(o,690,862,205,205),d.toDataURL("image/png")}async function sa(t){let e=document.querySelector("#share-result"),a=oi(t),r=a+`
 `+d1;e.innerHTML=`
     <div class="section-title"><h2 id="share-title" tabindex="-1" autofocus>分享成绩</h2>
       <button class="round-button" data-do="close" aria-label="关闭">${g("close")}</button>
@@ -1052,26 +1052,26 @@
       <button class="copy">复制成绩和链接</button>
       <a download="家庭游乐盒-猜词成绩.png" hidden>保存海报</a>
     </div>
-    <small role="status">正在本机制作海报…</small>`;let o=e.querySelector('[role="status"]'),d=e.querySelector(".primary");d&&(d.onclick=async()=>{try{await navigator.share({title:si,text:a,url:d1})}catch(b){b.name!=="AbortError"&&(o.textContent="暂时无法分享，请复制成绩和链接。")}}),e.querySelector(".copy").onclick=async()=>{try{await navigator.clipboard.writeText(r),o.textContent="已复制成绩和链接"}catch{let b=document.createElement("textarea");b.readOnly=!0,b.value=r,b.setAttribute("aria-label","成绩和游戏链接"),o.replaceChildren("请长按或按键复制下方文字",b),b.focus(),b.select()}},e.showModal();let n=e.querySelector(".poster");try{let b=await oi(t);if(!n.isConnected||!e.open)return;let p=new Image;p.src=b,p.alt="成绩海报，"+a,n.append(p);let Z=e.querySelector("a");Z.href=b,Z.hidden=!1,!o.querySelector("textarea")&&o.textContent.startsWith("正在")&&(o.textContent="也可以长按海报保存或分享")}catch{o.textContent.startsWith("正在")&&(o.textContent="暂时无法制作海报，仍可分享文字。")}}async function ia(t){let e=new Image;return e.src=R1(t),await e.decode(),e}async function li(t,e){let[a,...r]=await Promise.all([ia(fe("story")),...t.map(q=>ia(jt(q.picture)))]),o=document.createElement("canvas");o.width=1080,o.height=1560;let d=o.getContext("2d"),n="#29263f";function b(q,H,C,B,I,bt){d.beginPath(),d.moveTo(q+I,H),d.arcTo(q+C,H,q+C,H+B,I),d.arcTo(q+C,H+B,q,H+B,I),d.arcTo(q,H+B,q,H,I),d.arcTo(q,H,q+C,H,I),d.fillStyle=bt,d.fill()}function p(q,H,C,B,I=n,bt=800){d.fillStyle=I,d.font=bt+" "+B+'px "PingFang SC", "Microsoft YaHei", sans-serif',d.fillText(q,H,C)}d.textAlign="center",d.fillStyle="#fff8e7",d.fillRect(0,0,o.width,o.height);for(let q=14;q<o.height;q+=26)for(let H=14;H<o.width;H+=26)d.fillStyle="#efdfc8",d.fillRect(H,q,3,3);d.save(),b(44,42,992,315,42,"#b9a5fa"),d.clip(),d.drawImage(a,496,42,540,315);let Z=d.createLinearGradient(496,0,558,0);Z.addColorStop(0,"#b9a5fa"),Z.addColorStop(1,"#b9a5fa00"),d.fillStyle=Z,d.fillRect(495,42,63,315),d.translate(294,200),d.rotate(-.055),d.lineJoin="round",d.lineWidth=19,d.strokeStyle="#fffdf4",[t[0].word+"的","奇妙旅行"].forEach((q,H)=>{let C=H?95:-20;d.font='900 96px "PingFang SC", "Microsoft YaHei", sans-serif',d.strokeText(q,0,C),p(q,0,C,96,H?"#6641b9":n,900)}),d.restore();let tt=["#ffe797","#cdeafa","#ffd5bc","#e5dbff","#b6efda","#ffd4dc"];return t.forEach(({word:q,pinyin:H},C)=>{let B=C%2?556:44,I=390+Math.floor(C/2)*358;b(B,I+7,480,326,34,"#ecdfc9"),b(B,I,480,326,34,"#fffefa"),b(B+18,I+16,215,52,26,tt[C]),p(C+1+"  "+e[C].title,B+125,I+53,30),d.drawImage(r[C],B+162,I+74,156,143),[...q].forEach((bt,ht)=>{let Lt=B+240+(ht-(q.length-1)/2)*84;p(H[ht],Lt,I+253,25,"#654da7",600),p(bt,Lt,I+305,46)})}),p("家庭游乐盒   ·   我们一起讲的故事",540,1513,35,"#685690"),o.toDataURL("image/png")}async function ra(t,e){let a=document.querySelector("#share-result");a.innerHTML=`
+    <small role="status">正在本机制作海报…</small>`;let o=e.querySelector('[role="status"]'),d=e.querySelector(".primary");d&&(d.onclick=async()=>{try{await navigator.share({title:ri,text:a,url:d1})}catch(b){b.name!=="AbortError"&&(o.textContent="暂时无法分享，请复制成绩和链接。")}}),e.querySelector(".copy").onclick=async()=>{try{await navigator.clipboard.writeText(r),o.textContent="已复制成绩和链接"}catch{let b=document.createElement("textarea");b.readOnly=!0,b.value=r,b.setAttribute("aria-label","成绩和游戏链接"),o.replaceChildren("请长按或按键复制下方文字",b),b.focus(),b.select()}},e.showModal();let n=e.querySelector(".poster");try{let b=await li(t);if(!n.isConnected||!e.open)return;let h=new Image;h.src=b,h.alt="成绩海报，"+a,n.append(h);let Z=e.querySelector("a");Z.href=b,Z.hidden=!1,!o.querySelector("textarea")&&o.textContent.startsWith("正在")&&(o.textContent="也可以长按海报保存或分享")}catch{o.textContent.startsWith("正在")&&(o.textContent="暂时无法制作海报，仍可分享文字。")}}async function ia(t){let e=new Image;return e.src=R1(t),await e.decode(),e}async function di(t,e){let[a,...r]=await Promise.all([ia(fe("story")),...t.map(q=>ia(zt(q.picture)))]),o=document.createElement("canvas");o.width=1080,o.height=1560;let d=o.getContext("2d"),n="#29263f";function b(q,H,C,B,I,wt){d.beginPath(),d.moveTo(q+I,H),d.arcTo(q+C,H,q+C,H+B,I),d.arcTo(q+C,H+B,q,H+B,I),d.arcTo(q,H+B,q,H,I),d.arcTo(q,H,q+C,H,I),d.fillStyle=wt,d.fill()}function h(q,H,C,B,I=n,wt=800){d.fillStyle=I,d.font=wt+" "+B+'px "PingFang SC", "Microsoft YaHei", sans-serif',d.fillText(q,H,C)}d.textAlign="center",d.fillStyle="#fff8e7",d.fillRect(0,0,o.width,o.height);for(let q=14;q<o.height;q+=26)for(let H=14;H<o.width;H+=26)d.fillStyle="#efdfc8",d.fillRect(H,q,3,3);d.save(),b(44,42,992,315,42,"#b9a5fa"),d.clip(),d.drawImage(a,496,42,540,315);let Z=d.createLinearGradient(496,0,558,0);Z.addColorStop(0,"#b9a5fa"),Z.addColorStop(1,"#b9a5fa00"),d.fillStyle=Z,d.fillRect(495,42,63,315),d.translate(294,200),d.rotate(-.055),d.lineJoin="round",d.lineWidth=19,d.strokeStyle="#fffdf4",[t[0].word+"的","奇妙旅行"].forEach((q,H)=>{let C=H?95:-20;d.font='900 96px "PingFang SC", "Microsoft YaHei", sans-serif',d.strokeText(q,0,C),h(q,0,C,96,H?"#6641b9":n,900)}),d.restore();let rt=["#ffe797","#cdeafa","#ffd5bc","#e5dbff","#b6efda","#ffd4dc"];return t.forEach(({word:q,pinyin:H},C)=>{let B=C%2?556:44,I=390+Math.floor(C/2)*358;b(B,I+7,480,326,34,"#ecdfc9"),b(B,I,480,326,34,"#fffefa"),b(B+18,I+16,215,52,26,rt[C]),h(C+1+"  "+e[C].title,B+125,I+53,30),d.drawImage(r[C],B+162,I+74,156,143),[...q].forEach((wt,ht)=>{let Vt=B+240+(ht-(q.length-1)/2)*84;h(H[ht],Vt,I+253,25,"#654da7",600),h(wt,Vt,I+305,46)})}),h("家庭游乐盒   ·   我们一起讲的故事",540,1513,35,"#685690"),o.toDataURL("image/png")}async function ra(t,e){let a=document.querySelector("#share-result");a.innerHTML=`
     <div class="section-title"><h2 id="share-title" tabindex="-1" autofocus>故事纪念页</h2>
       <button class="round-button" data-do="close" aria-label="关闭">${g("close")}</button>
     </div>
     <div class="poster story-print"></div>
     <a download="${t[0].word}的奇妙旅行.png" class="primary" hidden>保存图片</a>
-    <small role="status">正在本机制作纪念页…</small>`;let r=a.querySelector(".poster"),o=a.querySelector('[role="status"]');a.showModal();try{let d=await li(t,e);if(!a.open||!r.isConnected)return;let n=new Image;n.src=d,n.alt="故事接龙，"+t.map(p=>p.word).join("、"),r.append(n);let b=a.querySelector("a");b.href=d,b.hidden=!1,o.textContent="也可以长按图片保存，明天接着讲"}catch{o.textContent="暂时无法制作图片，可以返回回顾页截图保存。"}}var di=new Map(lt[0].cards.map(t=>[t.word,t]));function he(t){let e=di.get(t);if(!e)throw new Error("题库缺少 "+t);return e}var Ve=[{id:"charades",name:"你比划我猜",tag:"2 人起",note:"看图比划，一起来猜"},{id:"memory",name:"记忆翻翻乐",tag:"1 人起",note:"找一找，哪两张一样",rules:["每次翻开两张牌。","一样的留下，不一样的会盖回去。","记住位置，把它们都配成对！"],question:"找几对？",settings:[3,6,8],unit:"对"},{id:"reaction",name:"反应大挑战",tag:"1 人起",note:"看准火箭升空的一刻",rules:["手指离开屏幕，等火箭出发。","看到绿色的「点我」，马上点！","点早了可以重试。比比谁最快！"],question:"挑战几次？",settings:[3,5],unit:"次"},{id:"match",name:"亲子默契大考验",tag:"2 人",note:"猜猜咱俩想得像不像",rules:["第一位悄悄选出自己喜欢的图。","选完 5 题，换第二位来选。","一起揭晓，看看几题选得一样！"]},{id:"story",name:"故事接龙",tag:"2 人起",note:"一人一句，编个故事",rules:["看图说一句，传给下一位。","接着往下编，没灵感可以换张卡。","讲完 6 张图，一起再讲一遍！"]},{id:"spy",name:"谁是卧底",tag:"3–6 人",note:"谁拿到的词不一样",rules:["轮流看词，只有卧底的词不一样。","每人说个特点，别说出自己的词。","商量好，选出一个号码揭晓答案！"],question:"几个人玩？",settings:[3,4,5,6],unit:"人"}],ni="狮子 书包 电风扇 搭积木 小汽车 吹风机 滑滑梯 薯条 挖掘机 潜水艇 枕头 荡秋千 望远镜 魔术师 跳绳 口香糖".split(" ").map(he),xe=class{constructor(e){let a=gt(ni).slice(0,e);this.deck=gt([...a,...a]),this.open=[],this.found=new Set,this.moves=0}get done(){return this.found.size===this.deck.length}flip(e){if(!(!this.deck[e]||this.open.length===2||this.open.includes(e)||this.found.has(e)))return this.open.push(e),this.open.length===1?"first":(this.moves++,this.deck[this.open[0]]!==this.deck[e]?"miss":(this.open.forEach(a=>this.found.add(a)),this.open=[],"pair"))}cover(){this.open.length===2&&(this.open=[])}},Ze=class{constructor(e){this.limit=e,this.times=[],this.reset()}get done(){return this.times.length===this.limit}reset(){this.phase="waiting",this.signal=null}launch(e){this.phase!=="waiting"||this.done||(this.phase="go",this.signal=e)}press(e){this.done||!["waiting","go"].includes(this.phase)||(this.signal===null||e<this.signal?this.phase="early":(this.phase="hit",this.times.push(Math.round(e-this.signal))))}},fi=[["更想见到谁？","海豚","熊猫"],["早餐加点什么？","牛奶","橙子"],["最想学哪种乐器？","弹钢琴","打鼓"],["一起养只小动物吧！","小猫","小狗"],["出去玩想坐什么？","火车","飞机"],["野餐带哪种水果？","西瓜","草莓"],["想和谁做朋友？","机器人","美人鱼"],["更想变成谁？","宇航员","魔术师"],["下午想玩什么？","荡秋千","滑滑梯"],["一起去做什么运动？","游泳","踢足球"],["一起做哪种点心？","蛋糕","甜甜圈"],["周末在家玩什么？","搭积木","拼拼图"],["旅行想带上什么？","照相机","望远镜"],["喜欢哪种小零食？","巧克力","爆米花"],["想驾驶什么去探险？","潜水艇","火箭"],["晚饭想吃什么？","饺子","面条"],["下雪天想玩什么？","滑雪","堆雪人"],["去公园想带什么？","放大镜","风筝"],["想在舞台上表演什么？","唱歌","跳舞"],["选一个生日礼物吧！","自行车","滑板车"]].map(([t,e,a])=>({prompt:t,options:[he(e),he(a)]})),ce=class{remaining=[];draw(){return this.remaining.length<5&&(this.remaining=gt(fi)),this.remaining.splice(0,5)}},He=class{constructor(e=new ce){this.questions=e.draw(),this.answers=[[],[]],this.player=0,this.hidden=!0}get index(){return this.answers[this.player].length}get done(){return this.player===1&&this.index===this.questions.length}get matches(){return this.answers[1].filter((e,a)=>this.answers[0][a]===e).length}get canUndo(){return!this.hidden&&!this.done&&this.index>0}undo(){this.canUndo&&this.answers[this.player].pop()}pick(e){this.hidden||this.done||!this.questions[this.index].options[e]||(this.answers[this.player].push(e),this.index===this.questions.length&&(this.hidden=!0,this.player=1))}},hi=["小猫 小狗","老虎 狮子","兔子 松鼠","小鸭子 小鸡","大象 长颈鹿","鲨鱼 海豚","蝴蝶 蜜蜂","企鹅 小鸭子","西瓜 椰子","苹果 橙子","饺子 面条","牛奶 奶茶","蛋糕 面包","棒棒糖 口香糖","冰淇淋 蛋糕","汉堡包 三明治","踢足球 打篮球","滑雪 滑冰","唱歌 跳舞","跳绳 拔河","眼镜 望远镜","手表 闹钟","筷子 勺子","帽子 围巾","自行车 摩托车","小汽车 公交车","火车 地铁","飞机 直升机","警车 消防车","医生 牙医","老师 画家","国王 公主"].map(t=>t.split(" ").map(he)),qe=class{constructor(e,a){this.count=e,this.pair=gt(hi.filter(r=>r!==a))[0],[this.common,this.odd]=gt(this.pair),this.spy=Math.floor(Math.random()*e),this.player=0,this.hidden=!0,this.vote=null}get discussing(){return this.player===this.count}get card(){if(!this.hidden&&!this.discussing)return this.player===this.spy?this.odd:this.common}pass(){this.hidden||this.discussing||(this.player++,this.hidden=!0)}nominate(e){this.discussing&&Number.isInteger(e)&&e>=0&&e<this.count&&(this.vote=e)}},Yt=[["故事开始","从前，有一位特别的主角…","兔子 小熊 小猫 小狗 大象 企鹅 机器人 美人鱼 小丑 魔术师"],["奇妙旅行","它坐上了什么？要去哪里？","小汽车 火箭 滑板车 直升机 飞碟 帆船 火车 自行车 潜水艇 小船"],["意外发现","路上突然出现了什么？","气球 风筝 书包 恐龙 鲸鱼 蛋糕 钥匙 口香糖 蜗牛 小宝宝"],["遇到麻烦","哎呀！发生什么事了？","哭 好冷 害怕 生气 好热 打喷嚏 牙疼 肚子疼 打嗝 好臭"],["好帮手","谁来了？它想出了什么办法？","医生 老师 宇航员 消防员 侦探 画家 厨师 大力士 小猪 猴子"],["故事结尾","最后，大家一起做了什么？","唱歌 跳舞 踢足球 捉迷藏 吹泡泡 堆雪人 拥抱 大笑 看书 睡觉"]].map(([t,e,a])=>({title:t,prompt:e,cards:a.split(" ").map(he)})),Le=class{constructor(){this.piles=Yt.map(e=>gt(e.cards)),this.history=[]}get pile(){return this.piles[this.history.length]}get card(){return this.pile?.[0]}get done(){return this.history.length===Yt.length}redraw(){this.done||this.pile.push(this.pile.shift())}next(){this.done||this.history.push(this.card)}};var oa=(t,e)=>`<div class="steps" aria-hidden="true">${Array.from({length:e},(a,r)=>`<i class="${r<t?"right":r===t?"current":""}"></i>`).join("")}</div>`,Et=(t,e,a="")=>`<button class="primary" data-do="${t}">${a?g(a):""}${e}</button>`,la=t=>`<div class="big-art">${re(t)}</div>`,Gt=t=>`<span class="mini-pic" aria-hidden="true">${jt(t.picture)}</span>`,Ce=t=>`${Gt(t)}<span class="mini-word">${[...t.word].map((e,a)=>`<span><small>${t.pinyin[a]}</small>${e}</span>`).join("")}</span>`,n1=()=>`<button class="brand picker" data-do="games" aria-haspopup="dialog">
-  <img src="./logo.svg" alt=""><b>家庭游乐盒</b>换游戏${g("down")}</button>`;function da({screen:t,tools:e,beep:a,home:r,keepAwake:o,stopClock:d}){let n=document.querySelector("#games"),b=new Map,p=Ve[0],Z="home",s,tt,q=new ce,H=(h,Q)=>t(h+" theme-"+p.id,Q),C,B=0,I=()=>Z==="playing",bt=()=>`<header>${n1()}${e()}</header>`,ht=h=>`<header><span class="mini-progress">${h}</span>
-    <button class="plain pause" data-do="break">${g("pause")}暂停</button></header>`,Lt=()=>{B=performance.now()+340};function ya(){n.innerHTML=`
+    <small role="status">正在本机制作纪念页…</small>`;let r=a.querySelector(".poster"),o=a.querySelector('[role="status"]');a.showModal();try{let d=await di(t,e);if(!a.open||!r.isConnected)return;let n=new Image;n.src=d,n.alt="故事接龙，"+t.map(h=>h.word).join("、"),r.append(n);let b=a.querySelector("a");b.href=d,b.hidden=!1,o.textContent="也可以长按图片保存，明天接着讲"}catch{o.textContent="暂时无法制作图片，可以返回回顾页截图保存。"}}var ni=new Map(lt[0].cards.map(t=>[t.word,t]));function he(t){let e=ni.get(t);if(!e)throw new Error("题库缺少 "+t);return e}var Ve=[{id:"charades",name:"你比划我猜",tag:"2 人起",note:"看图比划，一起来猜"},{id:"memory",name:"记忆翻翻乐",tag:"1 人起",note:"找一找，哪两张一样",rules:["每次翻开两张牌。","一样的留下，不一样的会盖回去。","记住位置，把它们都配成对！"],question:"找几对？",settings:[3,6,8],unit:"对"},{id:"reaction",name:"反应大挑战",tag:"1 人起",note:"看准火箭升空的一刻",rules:["手指离开屏幕，等火箭出发。","看到绿色的「点我」，马上点！","点早了可以重试。比比谁最快！"],question:"挑战几次？",settings:[3,5],unit:"次"},{id:"match",name:"亲子默契大考验",tag:"2 人",note:"猜猜咱俩想得像不像",rules:["第一位悄悄选出自己喜欢的图。","选完 5 题，换第二位来选。","一起揭晓，看看几题选得一样！"]},{id:"story",name:"故事接龙",tag:"2 人起",note:"一人一句，编个故事",rules:["看图说一句，传给下一位。","接着往下编，没灵感可以换张卡。","讲完 6 张图，一起再讲一遍！"]},{id:"spy",name:"谁是卧底",tag:"3–6 人",note:"谁拿到的词不一样",rules:["轮流看词，只有卧底的词不一样。","每人说个特点，别说出自己的词。","商量好，选出一个号码揭晓答案！"],question:"几个人玩？",settings:[3,4,5,6],unit:"人"}],fi="狮子 书包 电风扇 搭积木 小汽车 吹风机 滑滑梯 薯条 挖掘机 潜水艇 枕头 荡秋千 望远镜 魔术师 跳绳 口香糖".split(" ").map(he),xe=class{constructor(e){let a=gt(fi).slice(0,e);this.deck=gt([...a,...a]),this.open=[],this.found=new Set,this.moves=0}get done(){return this.found.size===this.deck.length}flip(e){if(!(!this.deck[e]||this.open.length===2||this.open.includes(e)||this.found.has(e)))return this.open.push(e),this.open.length===1?"first":(this.moves++,this.deck[this.open[0]]!==this.deck[e]?"miss":(this.open.forEach(a=>this.found.add(a)),this.open=[],"pair"))}cover(){this.open.length===2&&(this.open=[])}},Ze=class{constructor(e){this.limit=e,this.times=[],this.reset()}get done(){return this.times.length===this.limit}reset(){this.phase="waiting",this.signal=null}launch(e){this.phase!=="waiting"||this.done||(this.phase="go",this.signal=e)}press(e){this.done||!["waiting","go"].includes(this.phase)||(this.signal===null||e<this.signal?this.phase="early":(this.phase="hit",this.times.push(Math.round(e-this.signal))))}},hi=[["更想见到谁？","海豚","熊猫"],["早餐加点什么？","牛奶","橙子"],["最想学哪种乐器？","弹钢琴","打鼓"],["一起养只小动物吧！","小猫","小狗"],["出去玩想坐什么？","火车","飞机"],["野餐带哪种水果？","西瓜","草莓"],["想和谁做朋友？","机器人","美人鱼"],["更想变成谁？","宇航员","魔术师"],["下午想玩什么？","荡秋千","滑滑梯"],["一起去做什么运动？","游泳","踢足球"],["一起做哪种点心？","蛋糕","甜甜圈"],["周末在家玩什么？","搭积木","拼拼图"],["旅行想带上什么？","照相机","望远镜"],["喜欢哪种小零食？","巧克力","爆米花"],["想驾驶什么去探险？","潜水艇","火箭"],["晚饭想吃什么？","饺子","面条"],["下雪天想玩什么？","滑雪","堆雪人"],["去公园想带什么？","放大镜","风筝"],["想在舞台上表演什么？","唱歌","跳舞"],["选一个生日礼物吧！","自行车","滑板车"]].map(([t,e,a])=>({prompt:t,options:[he(e),he(a)]})),ce=class{remaining=[];draw(){return this.remaining.length<5&&(this.remaining=gt(hi)),this.remaining.splice(0,5)}},He=class{constructor(e=new ce){this.questions=e.draw(),this.answers=[[],[]],this.player=0,this.hidden=!0}get index(){return this.answers[this.player].length}get done(){return this.player===1&&this.index===this.questions.length}get matches(){return this.answers[1].filter((e,a)=>this.answers[0][a]===e).length}get canUndo(){return!this.hidden&&!this.done&&this.index>0}undo(){this.canUndo&&this.answers[this.player].pop()}pick(e){this.hidden||this.done||!this.questions[this.index].options[e]||(this.answers[this.player].push(e),this.index===this.questions.length&&(this.hidden=!0,this.player=1))}},ci=["小猫 小狗","老虎 狮子","兔子 松鼠","小鸭子 小鸡","大象 长颈鹿","鲨鱼 海豚","蝴蝶 蜜蜂","企鹅 小鸭子","西瓜 椰子","苹果 橙子","饺子 面条","牛奶 奶茶","蛋糕 面包","棒棒糖 口香糖","冰淇淋 蛋糕","汉堡包 三明治","踢足球 打篮球","滑雪 滑冰","唱歌 跳舞","跳绳 拔河","眼镜 望远镜","手表 闹钟","筷子 勺子","帽子 围巾","自行车 摩托车","小汽车 公交车","火车 地铁","飞机 直升机","警车 消防车","医生 牙医","老师 画家","国王 公主"].map(t=>t.split(" ").map(he)),qe=class{constructor(e,a){this.count=e,this.pair=gt(ci.filter(r=>r!==a))[0],[this.common,this.odd]=gt(this.pair),this.spy=Math.floor(Math.random()*e),this.player=0,this.hidden=!0,this.vote=null}get discussing(){return this.player===this.count}get card(){if(!this.hidden&&!this.discussing)return this.player===this.spy?this.odd:this.common}pass(){this.hidden||this.discussing||(this.player++,this.hidden=!0)}nominate(e){this.discussing&&Number.isInteger(e)&&e>=0&&e<this.count&&(this.vote=e)}},Yt=[["故事开始","从前，有一位特别的主角…","兔子 小熊 小猫 小狗 大象 企鹅 机器人 美人鱼 小丑 魔术师"],["奇妙旅行","它坐上了什么？要去哪里？","小汽车 火箭 滑板车 直升机 飞碟 帆船 火车 自行车 潜水艇 小船"],["意外发现","路上突然出现了什么？","气球 风筝 书包 恐龙 鲸鱼 蛋糕 钥匙 口香糖 蜗牛 小宝宝"],["遇到麻烦","哎呀！发生什么事了？","哭 好冷 害怕 生气 好热 打喷嚏 牙疼 肚子疼 打嗝 好臭"],["好帮手","谁来了？它想出了什么办法？","医生 老师 宇航员 消防员 侦探 画家 厨师 大力士 小猪 猴子"],["故事结尾","最后，大家一起做了什么？","唱歌 跳舞 踢足球 捉迷藏 吹泡泡 堆雪人 拥抱 大笑 看书 睡觉"]].map(([t,e,a])=>({title:t,prompt:e,cards:a.split(" ").map(he)})),Le=class{constructor(){this.piles=Yt.map(e=>gt(e.cards)),this.history=[]}get pile(){return this.piles[this.history.length]}get card(){return this.pile?.[0]}get done(){return this.history.length===Yt.length}redraw(){this.done||this.pile.push(this.pile.shift())}next(){this.done||this.history.push(this.card)}};var oa=(t,e)=>`<div class="steps" aria-hidden="true">${Array.from({length:e},(a,r)=>`<i class="${r<t?"right":r===t?"current":""}"></i>`).join("")}</div>`,At=(t,e,a="")=>`<button class="primary" data-do="${t}">${a?g(a):""}${e}</button>`,la=t=>`<div class="big-art">${re(t)}</div>`,Gt=t=>`<span class="mini-pic" aria-hidden="true">${zt(t.picture)}</span>`,Ce=t=>`${Gt(t)}<span class="mini-word">${[...t.word].map((e,a)=>`<span><small>${t.pinyin[a]}</small>${e}</span>`).join("")}</span>`,n1=()=>`<button class="brand picker" data-do="games" aria-haspopup="dialog">
+  <img src="./logo.svg" alt=""><b>家庭游乐盒</b>换游戏${g("down")}</button>`;function da({screen:t,tools:e,beep:a,home:r,keepAwake:o,stopClock:d}){let n=document.querySelector("#games"),b=new Map,h=Ve[0],Z="home",s,rt,q=new ce,H=(c,Q)=>t(c+" theme-"+h.id,Q),C,B=0,I=()=>Z==="playing",wt=()=>`<header>${n1()}${e()}</header>`,ht=c=>`<header><span class="mini-progress">${c}</span>
+    <button class="plain pause" data-do="break">${g("pause")}暂停</button></header>`,Vt=()=>{B=performance.now()+340};function va(){n.innerHTML=`
       <div class="section-title"><h2 id="games-title" tabindex="-1" autofocus><img src="./logo.svg" alt="">家庭游乐盒</h2>
         <button class="round-button" data-do="close" aria-label="关闭">${g("close")}</button></div>
-      <div class="game-list">${Ve.map(h=>`
-        <button data-do="select-game" data-id="${h.id}" aria-pressed="${h===p}">
-          ${fe(h.id)}
-          <b>${h.name}</b><small>${h.note}</small>
-          ${h===p?g("check"):""}
-          <strong>${h.tag}</strong>
-        </button>`).join("")}</div>`,n.showModal()}function x1(){clearTimeout(C),d(),s=null,Z="intro";let{id:h,name:Q,question:v,rules:L,settings:T,unit:D,tag:ot}=p;T&&!b.has(h)&&b.set(h,T[0]),H("arcade intro",`${bt()}
+      <div class="game-list">${Ve.map(c=>`
+        <button data-do="select-game" data-id="${c.id}" aria-pressed="${c===h}">
+          ${fe(c.id)}
+          <b>${c.name}</b><small>${c.note}</small>
+          ${c===h?g("check"):""}
+          <strong>${c.tag}</strong>
+        </button>`).join("")}</div>`,n.showModal()}function x1(){clearTimeout(C),d(),s=null,Z="intro";let{id:c,name:Q,question:v,rules:L,settings:T,unit:D,tag:ot}=h;T&&!b.has(c)&&b.set(c,T[0]),H("arcade intro",`${wt()}
       <div class="game-cover">
-        ${fe(h)}
+        ${fe(c)}
         <span>${ot}</span>
         <h1 aria-label="${Q}" data-title="${Q}">${Q}</h1>
       </div>
@@ -1080,32 +1080,32 @@
       </section>
       ${T?`<section class="settings"><h2>${g("cards")}${v}</h2>
         <div class="durations mini-options" role="group" aria-label="${v}">
-        ${T.map(U=>`<button data-do="option" data-id="${U}" aria-pressed="${b.get(h)===U}">${U} ${D}</button>`).join("")}</div></section>`:""}
-      ${Et("begin","开始游戏","play")}`)}function va(){let h=b.get(p.id);switch(p.id){case"memory":s=new xe(h);break;case"reaction":s=new Ze(h);break;case"story":s=new Le;break;case"spy":s=new qe(h,tt),tt=s.pair;break;case"match":s=new He(q);break}Z="playing",Lt(),a("tap"),Ie(),o()}function Pe(){I()&&(clearTimeout(C),d(),Z="paused",p.id==="memory"&&s.cover(),p.id==="reaction"&&["waiting","go"].includes(s.phase)&&s.reset(),(p.id==="spy"||p.id==="match")&&(s.hidden=!0),H("arcade interlude",`<header><b>${p.name}</b>${e()}</header>
+        ${T.map(U=>`<button data-do="option" data-id="${U}" aria-pressed="${b.get(c)===U}">${U} ${D}</button>`).join("")}</div></section>`:""}
+      ${At("begin","开始游戏","play")}`)}function xa(){let c=b.get(h.id);switch(h.id){case"memory":s=new xe(c);break;case"reaction":s=new Ze(c);break;case"story":s=new Le;break;case"spy":s=new qe(c,rt),rt=s.pair;break;case"match":s=new He(q);break}Z="playing",Vt(),a("tap"),Ie(),o()}function Pe(){I()&&(clearTimeout(C),d(),Z="paused",h.id==="memory"&&s.cover(),h.id==="reaction"&&["waiting","go"].includes(s.phase)&&s.reset(),(h.id==="spy"||h.id==="match")&&(s.hidden=!0),H("arcade interlude",`<header><b>${h.name}</b>${e()}</header>
       <div class="center">${mt("pause")}<h1>已暂停</h1><p>进度已保留，准备好再继续</p></div>
-      ${Et("continue","继续游戏","play")}
-      <button class="plain footer-action" data-do="abandon">退出本轮</button>`))}function te(h,Q,v=""){clearTimeout(C),d(),Z="finished",Lt(),a("finish"),H("arcade mini-results",`${bt()}
+      ${At("continue","继续游戏","play")}
+      <button class="plain footer-action" data-do="abandon">退出本轮</button>`))}function te(c,Q,v=""){clearTimeout(C),d(),Z="finished",Vt(),a("finish"),H("arcade mini-results",`${wt()}
       <div class="center">
         <div class="award-panel">${mt("win")}
-          <div><span class="details">${p.name}</span><h1>${h}</h1><p>${Q}</p></div>
+          <div><span class="details">${h.name}</span><h1>${c}</h1><p>${Q}</p></div>
         </div>
         ${v}
       </div>
-      <div class="finish-actions">${Et("begin","再来一轮","again")}
-        <button class="plain footer-action" data-do="setup">返回玩法</button></div>`)}function Ie(){switch(p.id){case"memory":Z1();break;case"reaction":Re();break;case"match":Be();break;case"story":Ne();break;case"spy":q1();break}}function Z1(){if(s.done){let Q=s.found.size/2;return te(s.moves===Q?"一次都没翻错！":"全都找到了！",`试了 ${s.moves} 次，配成 ${Q} 对`,`<div class="souvenirs">${[...new Set(s.deck)].map(v=>`<span>${Gt(v)}${v.word}</span>`).join("")}</div>`)}let h=s.deck.length;H("arcade memory",`${ht("记忆翻翻乐")}
+      <div class="finish-actions">${At("begin","再来一轮","again")}
+        <button class="plain footer-action" data-do="setup">返回玩法</button></div>`)}function Ie(){switch(h.id){case"memory":Z1();break;case"reaction":Re();break;case"match":Be();break;case"story":Ne();break;case"spy":q1();break}}function Z1(){if(s.done){let Q=s.found.size/2;return te(s.moves===Q?"一次都没翻错！":"全都找到了！",`试了 ${s.moves} 次，配成 ${Q} 对`,`<div class="souvenirs">${[...new Set(s.deck)].map(v=>`<span>${Gt(v)}${v.word}</span>`).join("")}</div>`)}let c=s.deck.length;H("arcade memory",`${ht("记忆翻翻乐")}
       <div class="memory-status" role="status"></div>
-      <div class="board" data-size="${h}">${s.deck.map((Q,v)=>`<button data-do="flip-tile" data-id="${v}"></button>`).join("")}</div>
-      <p class="memory-hint" aria-live="polite"></p>`),Fe()}function Fe(h){let Q=s.found.size/2;document.querySelector(".memory-status").innerHTML=`找到 ${Q} / ${s.deck.length/2} 对<span>试了 ${s.moves} 次</span>`,document.querySelector(".memory-hint").textContent={first:"另一张藏在哪里呢？",pair:"配对成功！",miss:"记住它们的位置哦"}[h]||"翻开两张一样的图",document.querySelectorAll(".board button").forEach((v,L)=>{let T=s.found.has(L),D=T||s.open.includes(L),ot=s.deck[L],U=T?"found":D?"open":"";v.hasChildNodes()&&v.className===U||(v.disabled=T,v.className=U,v.setAttribute("aria-label",`第 ${L+1} 张，${D?ot.word:"未翻开"}${T?"，已配对":""}`),v.innerHTML=D?Gt(ot)+(T?g("check"):""):'<span class="card-back" aria-hidden="true">?</span>')})}function xa(h){let Q=s.flip(h);Q&&(Fe(Q),a(Q==="pair"?"yes":"tap"),Q==="miss"?C=setTimeout(()=>{s.cover(),Fe()},950):s.done&&(C=setTimeout(Z1,650)))}function Re(){let{times:h,limit:Q}=s;if(s.done){let D=Math.round(h.reduce((U,ee)=>U+ee,0)/h.length),ot=Math.min(...h);return te(`最快 ${ot} 毫秒`,`${Q} 次平均用时 ${D} 毫秒`,`<div class="times">${h.map((U,ee)=>`<span class="${U===ot?"fastest":""}"><small>第 ${ee+1} 次</small>${U} 毫秒</span>`).join("")}</div>`)}let v=s.phase==="hit",L=ht(`反应挑战 · 第 ${h.length+(v?0:1)} / ${Q} 次`);if(v||s.phase==="early"){H("arcade interlude",`${L}<div class="center">${la(v?"rocket":"faces")}
-        <h1>${v?h.at(-1)+" 毫秒":"点早啦！"}</h1>
+      <div class="board" data-size="${c}">${s.deck.map((Q,v)=>`<button data-do="flip-tile" data-id="${v}"></button>`).join("")}</div>
+      <p class="memory-hint" aria-live="polite"></p>`),Fe()}function Fe(c){let Q=s.found.size/2;document.querySelector(".memory-status").innerHTML=`找到 ${Q} / ${s.deck.length/2} 对<span>试了 ${s.moves} 次</span>`,document.querySelector(".memory-hint").textContent={first:"另一张藏在哪里呢？",pair:"配对成功！",miss:"记住它们的位置哦"}[c]||"翻开两张一样的图",document.querySelectorAll(".board button").forEach((v,L)=>{let T=s.found.has(L),D=T||s.open.includes(L),ot=s.deck[L],U=T?"found":D?"open":"";v.hasChildNodes()&&v.className===U||(v.disabled=T,v.className=U,v.setAttribute("aria-label",`第 ${L+1} 张，${D?ot.word:"未翻开"}${T?"，已配对":""}`),v.innerHTML=D?Gt(ot)+(T?g("check"):""):'<span class="card-back" aria-hidden="true">?</span>')})}function Za(c){let Q=s.flip(c);Q&&(Fe(Q),a(Q==="pair"?"yes":"tap"),Q==="miss"?C=setTimeout(()=>{s.cover(),Fe()},950):s.done&&(C=setTimeout(Z1,650)))}function Re(){let{times:c,limit:Q}=s;if(s.done){let D=Math.round(c.reduce((U,ee)=>U+ee,0)/c.length),ot=Math.min(...c);return te(`最快 ${ot} 毫秒`,`${Q} 次平均用时 ${D} 毫秒`,`<div class="times">${c.map((U,ee)=>`<span class="${U===ot?"fastest":""}"><small>第 ${ee+1} 次</small>${U} 毫秒</span>`).join("")}</div>`)}let v=s.phase==="hit",L=ht(`反应挑战 · 第 ${c.length+(v?0:1)} / ${Q} 次`);if(v||s.phase==="early"){H("arcade interlude",`${L}<div class="center">${la(v?"rocket":"faces")}
+        <h1>${v?c.at(-1)+" 毫秒":"点早啦！"}</h1>
         <p>${v?"火箭成功升空！":"等「点我」出现再点，不算这一次"}</p>
-      </div>${Et("wait",v?"下一次":"再试一次","again")}`);return}H("arcade reaction",`${L}
+      </div>${At("wait",v?"下一次":"再试一次","again")}`);return}H("arcade reaction",`${L}
       <button data-do="react" aria-live="polite" class="launch">${ve(!1)}等一等
-        <small>火箭升空再点这里</small></button>`);let T=document.querySelector(".launch");T.onpointerdown=D=>{D.isPrimary&&(T.dataset.pressed=performance.now())},T.onpointercancel=()=>{delete T.dataset.pressed},T.onkeydown=D=>{!D.repeat&&(D.key===" "||D.key==="Enter")&&(T.dataset.pressed=performance.now())},C=setTimeout(()=>{if(document.hidden)return Pe();T.classList.add("go"),T.innerHTML=`${ve(!0)}点我！<small>火箭升空啦</small>`,s.launch(performance.now())},1400+Math.random()*2400)}function H1(h,Q){H("arcade interlude",`${ht(p.name)}
-      <div class="center">${mt("pass")}<h1>${h}</h1><p>${Q}<br>把屏幕朝向自己</p></div>
-      ${Et("uncover","准备好了","play")}`)}function Be(){if(s.done){let v=s.questions.map(({options:L,prompt:T},D)=>{let[ot,U]=s.answers.map(ee=>L[ee[D]]);return`<li><b>${T}</b><span>${Gt(ot)}${ot.word}</span>
-          ${ot===U?g("check"):"<i>·</i>"}<span>${Gt(U)}${U.word}</span></li>`});return te(s.matches?`${s.matches} 题选得一样！`:"各有所爱！","左边是第一位，右边是第二位",`<ul class="match-review">${v.join("")}</ul>`)}if(s.hidden)return H1(`请第 ${s.player+1} 位拿手机`,s.player?"第一位的选择已藏好":"选出自己喜欢的答案");let{prompt:h,options:Q}=s.questions[s.index];H("arcade quiz",`${ht(`第 ${s.player+1} 位 · 第 ${s.index+1} / 5 题`)}
+        <small>火箭升空再点这里</small></button>`);let T=document.querySelector(".launch");T.onpointerdown=D=>{D.isPrimary&&(T.dataset.pressed=performance.now())},T.onpointercancel=()=>{delete T.dataset.pressed},T.onkeydown=D=>{!D.repeat&&(D.key===" "||D.key==="Enter")&&(T.dataset.pressed=performance.now())},C=setTimeout(()=>{if(document.hidden)return Pe();T.classList.add("go"),T.innerHTML=`${ve(!0)}点我！<small>火箭升空啦</small>`,s.launch(performance.now())},1400+Math.random()*2400)}function H1(c,Q){H("arcade interlude",`${ht(h.name)}
+      <div class="center">${mt("pass")}<h1>${c}</h1><p>${Q}<br>把屏幕朝向自己</p></div>
+      ${At("uncover","准备好了","play")}`)}function Be(){if(s.done){let v=s.questions.map(({options:L,prompt:T},D)=>{let[ot,U]=s.answers.map(ee=>L[ee[D]]);return`<li><b>${T}</b><span>${Gt(ot)}${ot.word}</span>
+          ${ot===U?g("check"):"<i>·</i>"}<span>${Gt(U)}${U.word}</span></li>`});return te(s.matches?`${s.matches} 题选得一样！`:"各有所爱！","左边是第一位，右边是第二位",`<ul class="match-review">${v.join("")}</ul>`)}if(s.hidden)return H1(`请第 ${s.player+1} 位拿手机`,s.player?"第一位的选择已藏好":"选出自己喜欢的答案");let{prompt:c,options:Q}=s.questions[s.index];H("arcade quiz",`${ht(`第 ${s.player+1} 位 · 第 ${s.index+1} / 5 题`)}
       ${oa(s.index,s.questions.length)}
-      <div class="center"><h1>${h}</h1>
+      <div class="center"><h1>${c}</h1>
         <div class="choices">${Q.map((v,L)=>`<button data-do="pick" data-id="${L}">${Ce(v)}</button>`).join("")}</div>
         <p>轻点一张图，选自己喜欢的</p>
       </div>
@@ -1113,22 +1113,22 @@
         <div class="center">${la("detective")}<h1>谁的词不一样？</h1>
           <p>每人说一个特点，别说出自己的词<br>一起商量，选一个号码</p>
           <div class="durations seats">${Q.join("")}</div></div>
-        <button class="primary" data-do="reveal-vote" ${s.vote===null?"disabled":""}>揭晓答案</button>`)}let h=s.player+1;if(s.hidden)return H1(`请 ${h} 号拿手机`,"只有你能看自己的词");H("arcade private-card",`${ht(`${h} 号的词`)}${oa(s.player,s.count)}
+        <button class="primary" data-do="reveal-vote" ${s.vote===null?"disabled":""}>揭晓答案</button>`)}let c=s.player+1;if(s.hidden)return H1(`请 ${c} 号拿手机`,"只有你能看自己的词");H("arcade private-card",`${ht(`${c} 号的词`)}${oa(s.player,s.count)}
       <div class="center"><div class="prompt-card">${Ce(s.card)}</div><p>记住这个词，先别说出来</p></div>
-      ${Et("pass",h===s.count?"藏好，开始讨论":`藏好，传给 ${h+1} 号`)}`)}function Za(){s.vote===null||!s.discussing||te(s.vote===s.spy?"找到卧底啦！":"卧底藏得真好！",`大家选了 ${s.vote+1} 号，卧底是 ${s.spy+1} 号`,`<div class="choices">${[s.common,s.odd].map((h,Q)=>`<div><b>${Q?"卧底的词":"大家的词"}</b>${Ce(h)}</div>`).join("")}</div>`)}function Ne(){let h=s.history.length,Q=`<div class="trail">${s.history.map(T=>`<span>${Gt(T)}${T.word}</span>`).join("")}</div>`;if(s.done)return te(`${s.history[0].word}的奇妙旅行`,"看着六张图，一起再讲一遍吧",Q+`<button class="storybook" data-do="storybook" aria-haspopup="dialog">${g("book")}制作故事纪念页</button>`);let{title:v,prompt:L}=Yt[h];H("arcade story",`${ht(`第 ${h+1} / 6 张 · ${v}`)}
-      <div class="center">${h?Q:""}<p>${L}</p>
+      ${At("pass",c===s.count?"藏好，开始讨论":`藏好，传给 ${c+1} 号`)}`)}function Ha(){s.vote===null||!s.discussing||te(s.vote===s.spy?"找到卧底啦！":"卧底藏得真好！",`大家选了 ${s.vote+1} 号，卧底是 ${s.spy+1} 号`,`<div class="choices">${[s.common,s.odd].map((c,Q)=>`<div><b>${Q?"卧底的词":"大家的词"}</b>${Ce(c)}</div>`).join("")}</div>`)}function Ne(){let c=s.history.length,Q=`<div class="trail">${s.history.map(T=>`<span>${Gt(T)}${T.word}</span>`).join("")}</div>`;if(s.done)return te(`${s.history[0].word}的奇妙旅行`,"看着六张图，一起再讲一遍吧",Q+`<button class="storybook" data-do="storybook" aria-haspopup="dialog">${g("book")}制作故事纪念页</button>`);let{title:v,prompt:L}=Yt[c];H("arcade story",`${ht(`第 ${c+1} / 6 张 · ${v}`)}
+      <div class="center">${c?Q:""}<p>${L}</p>
         <div class="prompt-card">${Ce(s.card)}</div>
         <button class="plain redraw" data-do="redraw">${g("again")}换张卡</button></div>
-      ${Et("next",h===Yt.length-1?"讲完了，看故事":"讲完了，传给下一位")}`)}function Ha(h,Q,v){switch(h){case"games":return ya();case"storybook":return ra(s.history,Yt);case"select-game":return n.close(),p=Ve.find(L=>L.id===Q),p.id==="charades"?(s=null,Z="home",r()):x1();case"option":b.set(p.id,Number(Q));for(let L of v.parentElement.children)L.setAttribute("aria-pressed",L===v);return;case"begin":performance.now()>=B&&va();return;case"break":return Pe();case"continue":Z="playing",Lt(),Ie(),I()&&o();return;case"abandon":case"setup":return x1()}if(I()){if(h==="flip-tile")return xa(Number(Q));if(!(performance.now()<B))switch(Lt(),h){case"react":return clearTimeout(C),s.press(Number(v.dataset.pressed??performance.now())),a(s.phase==="hit"?"yes":"skip"),Re();case"wait":return s.reset(),Re();case"uncover":return s.hidden=!1,Ie();case"pick":return s.pick(Number(Q)),a("tap"),Be();case"undo-pick":return s.undo(),a("tap"),Be();case"pass":return s.pass(),q1();case"vote":s.nominate(Number(Q));for(let L of v.parentElement.children)L.setAttribute("aria-pressed",L===v);document.querySelector('[data-do="reveal-vote"]').disabled=!1;return;case"reveal-vote":return Za();case"redraw":return s.redraw(),a("tap"),Ne();case"next":return s.next(),a("tap"),Ne()}}}return{handle:Ha,playing:I,pause:Pe}}var kt=document.querySelector("#app"),u1=document.querySelector("#help"),fa="family-playbox.charades.v1",$1="family-playbox.charades.seen.v1",je=document.querySelector("#timer"),f1=document.querySelector("#level"),ft=lt[0],O=vt[0],Mt=oe[0],qt=!0,l,At,ha,Pt,Kt=0,Xt=new Set;document.addEventListener("pointerdown",()=>document.documentElement.classList.add("pointer-input"),!0);document.addEventListener("keydown",()=>document.documentElement.classList.remove("pointer-input"),!0);try{let t=JSON.parse(localStorage.getItem(fa));ft=lt.find(e=>e.id===t?.topic)||ft,O=U1(t),Mt=oe.find(e=>e.id===t?.level)||Mt,qt=t?.sound!==!1}catch{}function ca(){try{Xt=B1(lt[0].cards,JSON.parse(localStorage.getItem($1)))}catch{}}ca();window.addEventListener("storage",t=>{t.key!==$1&&t.key!==null||(ca(),kt.classList.contains("home")&&(document.querySelector("#count").textContent=ze()))});function ci(){Xt.delete(l.card.word),Xt.add(l.card.word);try{localStorage.setItem($1,JSON.stringify([...Xt]))}catch{}}function ze(){let t=ge(ft.cards,Mt.id),e=t.length,a=t.filter(r=>!Xt.has(r.word)).length;return a===e?`共 ${e} 题`:`共 ${e} 题 · ${a?a+" 题未玩":"已玩遍"}`}function Se(){try{localStorage.setItem(fa,JSON.stringify({topic:ft.id,mode:O.id,level:Mt.id,sound:qt}))}catch{}}function Ft(t){if(qt)try{At??=new AudioContext,At.state==="suspended"&&At.resume();let[e,a,r]={yes:[560,1080,.14],skip:[430,245,.1],tap:[530,680,.07],tick:[640,640,.075],finish:[800,310,.5]}[t],o=At.createOscillator(),d=At.createGain();o.connect(d).connect(At.destination);let n=At.currentTime;o.frequency.setValueAtTime(e,n),o.frequency.exponentialRampToValueAtTime(a,n+r),d.gain.setValueAtTime(0,n),d.gain.linearRampToValueAtTime(.1,n+.009),d.gain.exponentialRampToValueAtTime(1e-4,n+r),o.start(n),o.stop(n+r)}catch{}}async function pa(){if(!(!navigator.wakeLock||Pt))try{let t=await navigator.wakeLock.request("screen");if(l?.state!=="playing"&&!w1.playing()||Pt)return await t.release();Pt=t,t.addEventListener("release",()=>{Pt===t&&(Pt=null)})}catch{}}function pe(){clearInterval(ha),Pt?.release().catch(()=>{}),Pt=null}function Bt(t,e){kt.className=t,kt.innerHTML=e,window.scrollTo(0,0)}function g1(t){let e=[...kt.querySelectorAll(t)];for(let a of e)a.inert=!0;setTimeout(()=>{for(let a of e)a.inert=!1},320)}var k1=()=>`<button class="round-button" data-do="sound" aria-label="${qt?"关闭音效":"打开音效"}">${g(qt?"volume":"muted")}</button>`,h1=()=>!!(document.fullscreenElement||document.webkitFullscreenElement),b1=()=>document.fullscreenEnabled||document.webkitFullscreenEnabled,ma=()=>document.documentElement.hasAttribute("data-portable")||navigator.standalone||matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches;function Ee(){let t=h1();if(!t&&(matchMedia("(display-mode: fullscreen)").matches||!b1()&&ma()))return"";let e=t?"退出全屏":"全屏";return`<button class="round-button" data-do="fullscreen" title="${e}" aria-label="${e}">${g(t?"shrink":"expand")}</button>`}function c1(){v1(),document.querySelector("#install-guide").innerHTML=D1(navigator),document.querySelector("#fullscreen-help").showModal()}async function pi(){let t=document.documentElement;try{h1()?await(document.exitFullscreen||document.webkitExitFullscreen).call(document):b1()?t.requestFullscreen?await t.requestFullscreen({navigationUI:"hide"}):await t.webkitRequestFullscreen():c1()}catch{h1()||c1()}}function Ma(){kt.querySelector('[data-do="fullscreen"]')?.replaceWith(document.createRange().createContextualFragment(Ee()))}document.addEventListener("fullscreenchange",Ma);document.addEventListener("webkitfullscreenchange",Ma);var Ae=()=>`<div class="tools">${k1()}${Ee()}</div>`,w1=da({screen:Bt,tools:Ae,beep:Ft,home:Q1,keepAwake:pa,stopClock:pe}),ua=()=>`<header><button data-do="home" class="plain">${g("back")}返回</button>${Ae()}</header>`,$a=()=>`<span class="details">${ft.name} · ${Mt.label} · ${O.label}</span>`,p1=t=>`<button data-do="mode" data-id="${t.id}" aria-pressed="${O===t}">${t.label}</button>`,ga=()=>O.seconds?O.label:"计时";function ka(){return O.family?"轮流比划 · 每人 5 题":O.seconds?"时间到就结算":O.limit?"答完就结算 · 不限时":"暂停后可提前结束"}function mi(){je.innerHTML=`
+      ${At("next",c===Yt.length-1?"讲完了，看故事":"讲完了，传给下一位")}`)}function qa(c,Q,v){switch(c){case"games":return va();case"storybook":return ra(s.history,Yt);case"select-game":return n.close(),h=Ve.find(L=>L.id===Q),h.id==="charades"?(s=null,Z="home",r()):x1();case"option":b.set(h.id,Number(Q));for(let L of v.parentElement.children)L.setAttribute("aria-pressed",L===v);return;case"begin":performance.now()>=B&&xa();return;case"break":return Pe();case"continue":Z="playing",Vt(),Ie(),I()&&o();return;case"abandon":case"setup":return x1()}if(I()){if(c==="flip-tile")return Za(Number(Q));if(!(performance.now()<B))switch(Vt(),c){case"react":return clearTimeout(C),s.press(Number(v.dataset.pressed??performance.now())),a(s.phase==="hit"?"yes":"skip"),Re();case"wait":return s.reset(),Re();case"uncover":return s.hidden=!1,Ie();case"pick":return s.pick(Number(Q)),a("tap"),Be();case"undo-pick":return s.undo(),a("tap"),Be();case"pass":return s.pass(),q1();case"vote":s.nominate(Number(Q));for(let L of v.parentElement.children)L.setAttribute("aria-pressed",L===v);document.querySelector('[data-do="reveal-vote"]').disabled=!1;return;case"reveal-vote":return Ha();case"redraw":return s.redraw(),a("tap"),Ne();case"next":return s.next(),a("tap"),Ne()}}}return{handle:qa,playing:I,pause:Pe}}var bt=document.querySelector("#app"),M1=document.querySelector("#help"),fa="family-playbox.charades.v1",$1="family-playbox.charades.seen.v1",je=document.querySelector("#timer"),f1=document.querySelector("#level"),ft=lt[0],O=xt[0],ut=oe[0],Lt=!0,l,Pt,ha,It,Kt=0,Xt=new Set;document.addEventListener("pointerdown",()=>document.documentElement.classList.add("pointer-input"),!0);document.addEventListener("keydown",()=>document.documentElement.classList.remove("pointer-input"),!0);try{let t=JSON.parse(localStorage.getItem(fa));ft=lt.find(e=>e.id===t?.topic)||ft,O=U1(t),ut=oe.find(e=>e.id===t?.level)||ut,Lt=t?.sound!==!1}catch{}function ca(){try{Xt=B1(lt[0].cards,JSON.parse(localStorage.getItem($1)))}catch{}}ca();window.addEventListener("storage",t=>{t.key!==$1&&t.key!==null||(ca(),bt.classList.contains("home")&&(document.querySelector("#count").textContent=ze()))});function pi(){Xt.delete(l.card.word),Xt.add(l.card.word);try{localStorage.setItem($1,JSON.stringify([...Xt]))}catch{}}function ze(){let t=ge(ft.cards,ut.id),e=t.length,a=t.filter(r=>!Xt.has(r.word)).length;return a===e?`共 ${e} 题`:`共 ${e} 题 · ${a?a+" 题未玩":"已玩遍"}`}function Se(){try{localStorage.setItem(fa,JSON.stringify({topic:ft.id,mode:O.id,level:ut.id,sound:Lt}))}catch{}}function Rt(t){if(Lt)try{Pt??=new AudioContext,Pt.state==="suspended"&&Pt.resume();let[e,a,r]={yes:[560,1080,.14],skip:[430,245,.1],tap:[530,680,.07],tick:[640,640,.075],finish:[800,310,.5]}[t],o=Pt.createOscillator(),d=Pt.createGain();o.connect(d).connect(Pt.destination);let n=Pt.currentTime;o.frequency.setValueAtTime(e,n),o.frequency.exponentialRampToValueAtTime(a,n+r),d.gain.setValueAtTime(0,n),d.gain.linearRampToValueAtTime(.1,n+.009),d.gain.exponentialRampToValueAtTime(1e-4,n+r),o.start(n),o.stop(n+r)}catch{}}async function pa(){if(!(!navigator.wakeLock||It))try{let t=await navigator.wakeLock.request("screen");if(l?.state!=="playing"&&!w1.playing()||It)return await t.release();It=t,t.addEventListener("release",()=>{It===t&&(It=null)})}catch{}}function pe(){clearInterval(ha),It?.release().catch(()=>{}),It=null}function Bt(t,e){bt.className=t,bt.innerHTML=e,window.scrollTo(0,0)}function g1(t){let e=[...bt.querySelectorAll(t)];for(let a of e)a.inert=!0;setTimeout(()=>{for(let a of e)a.inert=!1},320)}var k1=()=>`<button class="round-button" data-do="sound" aria-label="${Lt?"关闭音效":"打开音效"}">${g(Lt?"volume":"muted")}</button>`,h1=()=>!!(document.fullscreenElement||document.webkitFullscreenElement),b1=()=>document.fullscreenEnabled||document.webkitFullscreenEnabled,ma=()=>document.documentElement.hasAttribute("data-portable")||navigator.standalone||matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches;function Ee(){let t=h1();if(!t&&(matchMedia("(display-mode: fullscreen)").matches||!b1()&&ma()))return"";let e=t?"退出全屏":"全屏";return`<button class="round-button" data-do="fullscreen" title="${e}" aria-label="${e}">${g(t?"shrink":"expand")}</button>`}function c1(){v1(),document.querySelector("#install-guide").innerHTML=D1(navigator),document.querySelector("#fullscreen-help").showModal()}async function mi(){let t=document.documentElement;try{h1()?await(document.exitFullscreen||document.webkitExitFullscreen).call(document):b1()?t.requestFullscreen?await t.requestFullscreen({navigationUI:"hide"}):await t.webkitRequestFullscreen():c1()}catch{h1()||c1()}}function ua(){bt.querySelector('[data-do="fullscreen"]')?.replaceWith(document.createRange().createContextualFragment(Ee()))}document.addEventListener("fullscreenchange",ua);document.addEventListener("webkitfullscreenchange",ua);var Ae=()=>`<div class="tools">${k1()}${Ee()}</div>`,w1=da({screen:Bt,tools:Ae,beep:Rt,home:Q1,keepAwake:pa,stopClock:pe}),Ma=()=>`<header><button data-do="home" class="plain">${g("back")}返回</button>${Ae()}</header>`,$a=()=>`<span class="details">${ft.name} · ${ut.label} · ${O.label}</span>`,p1=t=>`<button data-do="mode" data-id="${t.id}" aria-pressed="${O===t}">${t.label}</button>`,ga=()=>O.seconds?O.label:"计时";function ka(){return O.family?"轮流比划 · 每人 5 题":O.seconds?"时间到就结算":O.limit?"答完就结算 · 不限时":"暂停后可提前结束"}function ui(){je.innerHTML=`
     <div class="section-title"><h2 id="timer-title" tabindex="-1" autofocus>每轮时长</h2>
       <button class="round-button" data-do="close" aria-label="关闭">${g("close")}</button>
     </div>
-    <div class="durations">${vt.filter(t=>t.seconds).map(p1).join("")}</div>`,je.showModal()}function Mi(){f1.innerHTML=`
+    <div class="durations">${xt.filter(t=>t.seconds).map(p1).join("")}</div>`,je.showModal()}function Mi(){f1.innerHTML=`
     <div class="section-title"><h2 id="level-title" tabindex="-1" autofocus>选择难度</h2>
       <button class="round-button" data-do="close" aria-label="关闭">${g("close")}</button>
     </div>
-    ${oe.map(t=>`<button class="level-option" data-do="level" data-id="${t.id}" aria-pressed="${Mt===t}">
-      <b>${t.label}</b><span>${t.note}</span><strong>${ge(ft.cards,t.id).length} 题</strong></button>`).join("")}`,f1.showModal()}function ui(t){O=vt.find(a=>a.id===t),je.open&&je.close();for(let a of kt.querySelectorAll('[data-do="mode"]'))a.setAttribute("aria-pressed",a.dataset.id===O.id);let e=kt.querySelector('[data-do="timer"]');e.setAttribute("aria-pressed",!!O.seconds),e.textContent=ga(),document.querySelector("#mode-note").textContent=ka(),Se()}function Q1(){pe(),l=null,Bt("home",`
+    ${oe.map(t=>`<button class="level-option" data-do="level" data-id="${t.id}" aria-pressed="${ut===t}">
+      <b>${t.label}</b><span>${t.note}</span><strong>${ge(ft.cards,t.id).length} 题</strong></button>`).join("")}`,f1.showModal()}function $i(t){O=xt.find(a=>a.id===t),je.open&&je.close();for(let a of bt.querySelectorAll('[data-do="mode"]'))a.setAttribute("aria-pressed",a.dataset.id===O.id);let e=bt.querySelector('[data-do="timer"]');e.setAttribute("aria-pressed",!!O.seconds),e.textContent=ga(),document.querySelector("#mode-note").textContent=ka(),Se()}function Q1(){pe(),l=null,Bt("home",`
     <header>
       ${n1()}
       <div class="tools">${k1()}${Ee()}<button class="plain help-button" data-do="help" aria-label="玩法">${g("help")}玩法</button></div>
@@ -1140,7 +1140,7 @@
     <section aria-labelledby="category">
       <div class="section-title">
         <h2 id="category">${g("cards")}选择题库</h2>
-        <button data-do="levels" aria-haspopup="dialog" title="选择难度"><span>${Mt.label}</span>${g("down")}</button>
+        <button data-do="levels" aria-haspopup="dialog" title="选择难度"><span>${ut.label}</span>${g("down")}</button>
         <span id="count" aria-live="polite">${ze()}</span>
       </div>
       <div class="topics" role="group" aria-labelledby="category">
@@ -1152,33 +1152,33 @@
     <section aria-labelledby="mode">
       <div class="section-title"><h2 id="mode">${g("time")}选择玩法</h2><span id="mode-note" aria-live="polite">${ka()}</span></div>
       <div class="durations" role="group" aria-labelledby="mode">
-        ${vt.filter(t=>!t.seconds&&!t.family).map(p1).join("")}
+        ${xt.filter(t=>!t.seconds&&!t.family).map(p1).join("")}
         <button data-do="timer" aria-haspopup="dialog" aria-pressed="${!!O.seconds}">${ga()}</button>
-        ${p1(vt.find(t=>t.family))}
+        ${p1(xt.find(t=>t.family))}
       </div>
     </section>
     <button class="primary start" data-do="ready">${g("play")}开始游戏</button>
-  `),le()}u1.innerHTML=`
+  `),le()}M1.innerHTML=`
   <div class="section-title"><h2 id="help-title" tabindex="-1" autofocus>怎么玩？</h2><button class="round-button" data-do="close" aria-label="关闭">${g("close")}</button></div>
   <ol>
     <li><b>一个人看题</b>拿手机的人负责比划，其他人来猜。屏幕朝自己，藏好答案。</li>
     <li><b>选合适的难度</b>点「选择题库」旁的难度，可以只玩简单题、普通题，或两种混合。每种都先出没见过的词。</li>
-    <li><b>用动作演出来</b>可以模仿声音，别说出题目里的字。要用双手？点题卡藏起答案，再把手机放桌上。</li>
+    <li><b>用动作演出来</b>可以模仿声音，别说出题目里的字。没灵感时点题卡右下角的小灯泡看提示，不扣分。点题卡能藏起答案。</li>
     <li><b>猜对就得一分</b>点「猜对了」或「跳过」。点错可撤回，结束后也能在回顾里改分。</li>
     <li><b>家庭挑战</b>两人各比划 5 题，跳过也算一题。中途交换手机，最后一起得分。暂停后能提前结束。</li>
   </ol>
   ${ma()?"":`<button class="install-button" data-do="install">${g("share")}添加到主屏幕</button>`}
   ${W1()}
   <button class="primary" data-do="close">知道啦</button>
-`;function $i(){Kt=0;let t=l?.state==="finished";l=new $e(N1(ge(ft.cards,Mt.id),Xt),O),l.replay=t,Bt("interlude",`
-    ${ua()}
+`;function gi(){Kt=0;let t=l?.state==="finished";l=new $e(N1(ge(ft.cards,ut.id),Xt),O),l.replay=t,Bt("interlude",`
+    ${Ma()}
     <div class="center">
       ${mt("pass")}
       ${$a()}
       ${l.family?"<h1>谁先来比划？</h1><p>先拿手机的人比划 5 题<br>再交换角色，一起猜完 10 题！</p>":"<h1>轮到谁比划？</h1><p>把手机交给比划的人<br>屏幕朝自己，别让猜的人看到哦</p>"}
     </div>
     <button class="primary" data-do="resume">${g("play")}准备好了，看题</button>
-  `),g1('[data-do="resume"]')}function gi(t){pe(),Bt("interlude handoff",`
+  `),g1('[data-do="resume"]')}function ki(t){pe(),Bt("interlude handoff",`
     <header><button class="plain" data-do="end">提前结束</button>${Ae()}</header>
     <div class="center">
       ${y1(t)}
@@ -1188,21 +1188,20 @@
       <p>把手机交给刚才猜题的人<br>屏幕朝自己，准备好再看题</p>
     </div>
     <button class="primary" data-do="resume">准备好了，看第 6 题</button>
-  `)}var Rt=!1,It=!1;function y1(t){if(!t)return"";let e=t==="yes",a=e&&l.streak,r=e?a>=3?`连对 ${a} 题！`:"猜对 +1":t==="undo"?"已撤回":"跳过",o=e?`<span class="burst"><i class="star"></i><i class="star"></i>
-    ${a>=3?'<i class="ribbon"></i><i class="ribbon"></i><i class="ribbon"></i>':""}</span>`:"";return`<span class="flash ${t}" aria-hidden="true">${o}${r}${o}</span>`}function m1(t=""){!Rt&&!It&&(ci(),It=!0);let{word:e,picture:a,pinyin:r,category:o,cue:d}=l.card,n=document.querySelector(".card"),b=`
-    <span class="tag">${lt.find(Z=>Z.id===o).name}</span>
-    <span class="picture" aria-hidden="true">${jt(a)}</span>
+  `)}var kt=!1,Ft=!1;function y1(t){if(!t)return"";let e=t==="yes",a=e&&l.streak,r=e?a>=3?`连对 ${a} 题！`:"猜对 +1":t==="undo"?"已撤回":"跳过",o=e?`<span class="burst"><i class="star"></i><i class="star"></i>
+    ${a>=3?'<i class="ribbon"></i><i class="ribbon"></i><i class="ribbon"></i>':""}</span>`:"";return`<span class="flash ${t}" aria-hidden="true">${o}${r}${o}</span>`}function ba(t){document.querySelector(".cue-toggle").setAttribute("aria-expanded",String(t)),document.querySelector("#action-cue").textContent=t?l.card.cue:"",document.querySelector(".card .hint").hidden=t}function m1(t=""){!kt&&!Ft&&(pi(),Ft=!0);let{word:e,picture:a,pinyin:r,category:o}=l.card,d=document.querySelector(".card"),n=`
+    <span class="tag">${lt.find(h=>h.id===o).name}</span>
+    <span class="picture" aria-hidden="true">${zt(a)}</span>
     <span class="word" style="--size:${Math.min(22,78/e.length)}cqw">
-      ${[...e].map((Z,s)=>`<span><small>${r[s]}</small>${Z}</span>`).join("")}
+      ${[...e].map((h,Z)=>`<span><small>${r[Z]}</small>${h}</span>`).join("")}
     </span>
-    <span class="cue">${g("bulb")}${d}</span>
     <span class="hint">轻点题卡藏起答案</span>
-  `,p=`
+  `,b=`
     <span class="tag">第 ${l.history.length+1} 题</span>
     ${mt("hide")}
-    <span>${It?"答案藏好啦":"准备下一题"}</span>
-    <span class="hint">${It?"轻点再看一次":"拿起手机，轻点看题"}</span>
-  `;n.classList.toggle("covered",Rt),n.setAttribute("aria-label",Rt?"轻点看题":`${e}，${d}。轻点藏起答案`),n.innerHTML=(Rt?p:b)+y1(t);for(let Z of document.querySelectorAll(".answers button"))Z.disabled=!It;document.querySelector("#score").textContent=l.score,l.limit&&(document.querySelector("#clock").textContent=`第 ${l.history.length+1} / ${l.limit} 题`,document.querySelector(".steps").innerHTML=l.deck.map((Z,s)=>`<i class="${s===l.history.length?"current":l.history[s]?.right?"right":l.history[s]?"skip":""}"></i>`).join("")),document.querySelector("#undo").disabled=!l.canUndo}var M1=t=>Math.floor(t/60)+":"+String(t%60).padStart(2,"0");function na(){if(l.tick(performance.now()),l.state==="finished")return Te();let t=document.querySelector("#clock"),e=Math.ceil(l.remaining/1e3);e<=5&&t.textContent!==M1(e)&&Ft("tick"),t.textContent=M1(e),t.parentElement.classList.toggle("urgent",e<=10),document.querySelector(".progress i").style.transform=`scaleX(${l.remaining/(l.seconds*1e3)})`}function ki(){let t=l.state==="ready";(t||l.state==="handoff")&&(Rt=!1,It=!1),l.resume(performance.now()),Bt("playing",`
+    <span>${Ft?"答案藏好啦":"准备下一题"}</span>
+    <span class="hint">${Ft?"轻点再看一次":"拿起手机，轻点看题"}</span>
+  `;d.classList.toggle("covered",kt),d.setAttribute("aria-label",kt?"轻点看题":`${e}。轻点藏起答案`),d.innerHTML=(kt?b:n)+y1(t),document.querySelector(".cue-toggle").hidden=kt,ba(!1);for(let h of document.querySelectorAll(".answers button"))h.disabled=!Ft;document.querySelector("#score").textContent=l.score,l.limit&&(document.querySelector("#clock").textContent=`第 ${l.history.length+1} / ${l.limit} 题`,document.querySelector(".steps").innerHTML=l.deck.map((h,Z)=>`<i class="${Z===l.history.length?"current":l.history[Z]?.right?"right":l.history[Z]?"skip":""}"></i>`).join("")),document.querySelector("#undo").disabled=!l.canUndo}var u1=t=>Math.floor(t/60)+":"+String(t%60).padStart(2,"0");function na(){if(l.tick(performance.now()),l.state==="finished")return Te();let t=document.querySelector("#clock"),e=Math.ceil(l.remaining/1e3);e<=5&&t.textContent!==u1(e)&&Rt("tick"),t.textContent=u1(e),t.parentElement.classList.toggle("urgent",e<=10),document.querySelector(".progress i").style.transform=`scaleX(${l.remaining/(l.seconds*1e3)})`}function bi(){let t=l.state==="ready";(t||l.state==="handoff")&&(kt=!1,Ft=!1),l.resume(performance.now()),Bt("playing",`
     <header>
       <div class="points">${g("check")}<strong id="score"></strong></div>
       <div class="clock">${l.limit?"":g("time")}<span id="clock">${O.label}</span></div>
@@ -1210,26 +1209,31 @@
     </header>
     ${l.seconds?'<div class="progress"><i></i></div>':""}
     ${l.limit?`<div class="steps${l.family?" halves":""}" aria-hidden="true"></div>`:""}
-    <button class="card" data-do="flip" aria-live="polite" aria-atomic="true"></button>
+    <div class="card-area">
+      <button class="card" data-do="flip" aria-live="polite" aria-atomic="true"></button>
+      <span id="action-cue" class="cue" role="status"></span>
+      <button class="cue-toggle" data-do="cue" aria-label="动作提示" aria-expanded="false"
+        aria-controls="action-cue">${g("bulb")}</button>
+    </div>
     <button data-do="undo" class="plain" id="undo">${g("undo")}撤回上一题</button>
     <div class="answers">
       <button class="primary secondary" data-do="skip">${g("skip")}跳过</button>
       <button class="primary" data-do="yes">${g("check")}猜对了</button>
     </div>
-  `),m1(),g1(".answers"),t&&K1(ft.name,O,l.replay),l.seconds&&(na(),ha=setInterval(na,100)),pa()}function ba(){if(l.pause(performance.now()),l.state==="finished")return Te();pe(),Bt("interlude",`
+  `),m1(),g1(".answers"),t&&K1(ft.name,O,l.replay),l.seconds&&(na(),ha=setInterval(na,100)),pa()}function wa(){if(l.pause(performance.now()),l.state==="finished")return Te();pe(),Bt("interlude",`
     <header><div class="brand"><img src="./logo.svg" alt="">家庭游乐盒</div>${Ae()}</header>
     <div class="center">
       ${mt("pause")}
       ${$a()}
       <h1>已暂停</h1>
-      <p>猜对了 ${l.score} 题${l.seconds?" · 剩余 "+M1(Math.ceil(l.remaining/1e3)):""}</p>
+      <p>猜对了 ${l.score} 题${l.seconds?" · 剩余 "+u1(Math.ceil(l.remaining/1e3)):""}</p>
     </div>
     <button class="primary" data-do="resume">${g("play")}继续游戏</button>
     <button class="plain footer-action" data-do="${l.history.length?"end":"home"}">${l.history.length?"结束本轮":"返回选题"}</button>
-  `)}function wa({card:t,right:e},a){let r=e?"猜对":"跳过";return`<button class="verdict${e?" correct":""}" data-do="revise" data-id="${a}"
+  `)}function Qa({card:t,right:e},a){let r=e?"猜对":"跳过";return`<button class="verdict${e?" correct":""}" data-do="revise" data-id="${a}"
     aria-label="${t.word}，${r}，点按改为${e?"跳过":"猜对"}">
-    ${g(e?"check":"skip")}${r}</button>`}function Qa(){return l.halves.map(({answered:t,score:e},a)=>`<span>第 ${a+1} 位比划<b>${t?`猜对 ${e} / ${t} 题`:"还没开始"}</b></span>`).join("")}function Te(t=""){pe(),ta(l.reason),l.reason!=="manual"&&Ft("finish");let e={timeout:"时间到啦！",empty:"题卡全部玩完啦！",limit:"本轮完成！",manual:"本轮结束"}[l.reason];Bt("results",`
-    ${ua()}
+    ${g(e?"check":"skip")}${r}</button>`}function ya(){return l.halves.map(({answered:t,score:e},a)=>`<span>第 ${a+1} 位比划<b>${t?`猜对 ${e} / ${t} 题`:"还没开始"}</b></span>`).join("")}function Te(t=""){pe(),ta(l.reason),l.reason!=="manual"&&Rt("finish");let e={timeout:"时间到啦！",empty:"题卡全部玩完啦！",limit:"本轮完成！",manual:"本轮结束"}[l.reason];Bt("results",`
+    ${Ma()}
     <div class="summary${l.award?" win":""}">
       <div class="trophy" aria-hidden="true">${mt("win")}${y1(t)}</div>
       <div class="score-copy">
@@ -1241,13 +1245,13 @@
     </div>
     <section>
       ${l.family?`<details class="halves-result"><summary>看看两次比划的成绩</summary>
-        <div aria-live="polite">${Qa()}</div></details>`:""}
+        <div aria-live="polite">${ya()}</div></details>`:""}
       <div class="section-title"><h2>本轮回顾</h2>${l.history.length?"<span>点右侧结果可改分</span>":""}</div>
-      <ul>${l.history.map((a,r)=>`<li><span aria-hidden="true">${jt(a.card.picture)}</span>${a.card.word}
-          ${wa(a,r)}</li>`).join("")||'<li class="empty">这一轮还没答题，再试试吧！</li>'}</ul>
+      <ul>${l.history.map((a,r)=>`<li><span aria-hidden="true">${zt(a.card.picture)}</span>${a.card.word}
+          ${Qa(a,r)}</li>`).join("")||'<li class="empty">这一轮还没答题，再试试吧！</li>'}</ul>
     </section>
     <div class="replay">
       <button class="primary" data-do="ready">${g("again")}再来一轮</button>
       <button class="plain footer-action" data-do="home">重新选题</button>
     </div>
-  `),g1(".replay")}document.addEventListener("click",t=>{let e=t.target.closest("button[data-do]");if(!e||e.disabled)return;let{do:a,id:r}=e.dataset;if(!(l?.state==="handoff"&&performance.now()<Kt&&["resume","end"].includes(a))){if(a==="sound"){qt=!qt,e.outerHTML=k1(),Se(),qt&&Ft("tap");return}if(a==="topic"){ft=lt.find(o=>o.id===r),document.querySelector("#count").textContent=ze();for(let o of e.parentElement.children)o.setAttribute("aria-pressed",o===e);Se();return}if(["yes","skip","undo"].includes(a)&&l?.state==="playing"){let o=performance.now();if(a==="undo")l.undo(o),Kt=0;else{if(o<Kt)return;let d=l.answered;l.answer(a==="yes",o),!d&&l.answered&&X1(),Kt=o+320}if(l.state==="finished")return Te(l.reason==="timeout"?"":a);if(l.state==="handoff")return Ft(a),gi(a);It=a==="undo",Ft(a==="undo"?"tap":a),m1(a);return}switch(a){case"revise":{let o=Number(r);l.revise(o),e.outerHTML=wa(l.history[o],o),document.querySelector("#final-score").textContent=l.score,l.award&&(document.querySelector("#subtitle").textContent=l.award),document.querySelector("#skips").textContent=l.history.length-l.score,l.family&&(kt.querySelector(".halves-result div").innerHTML=Qa());break}case"share":sa({score:l.score,answered:l.history.length,award:l.award});break;case"levels":Mi();break;case"level":Mt=oe.find(o=>o.id===r),kt.querySelector('[data-do="levels"] span').textContent=Mt.label,document.querySelector("#count").textContent=ze(),f1.close(),Se();break;case"home":Q1();break;case"help":u1.showModal();break;case"timer":mi();break;case"mode":ui(r);break;case"install":c1();break;case"fullscreen":pi();break;case"close":e.closest("dialog").close();break;case"ready":(performance.now()>=Kt||!l)&&$i();break;case"flip":Rt=!Rt,m1();break;case"resume":Ft("tap"),ki();break;case"pause":ba();break;case"end":l.finish(),Te();break;default:w1.handle(a,r,e)}}});function v1(){l?.state==="playing"&&ba(),w1.pause()}document.addEventListener("visibilitychange",()=>{document.hidden&&v1()});window.addEventListener("pagehide",v1);Q1();_1();ea(u1);})();
+  `),g1(".replay")}document.addEventListener("click",t=>{let e=t.target.closest("button[data-do]");if(!e||e.disabled)return;let{do:a,id:r}=e.dataset;if(!(l?.state==="handoff"&&performance.now()<Kt&&["resume","end"].includes(a))){if(a==="sound"){Lt=!Lt,e.outerHTML=k1(),Se(),Lt&&Rt("tap");return}if(a==="topic"){ft=lt.find(o=>o.id===r),document.querySelector("#count").textContent=ze();for(let o of e.parentElement.children)o.setAttribute("aria-pressed",o===e);Se();return}if(["yes","skip","undo"].includes(a)&&l?.state==="playing"){let o=performance.now();if(a==="undo")l.undo(o),Kt=0;else{if(o<Kt)return;let d=l.answered;l.answer(a==="yes",o),!d&&l.answered&&X1(),Kt=o+320}if(l.state==="finished")return Te(l.reason==="timeout"?"":a);if(l.state==="handoff")return Rt(a),ki(a);Ft=a==="undo",Rt(a==="undo"?"tap":a),m1(a);return}switch(a){case"revise":{let o=Number(r);l.revise(o),e.outerHTML=Qa(l.history[o],o),document.querySelector("#final-score").textContent=l.score,l.award&&(document.querySelector("#subtitle").textContent=l.award),document.querySelector("#skips").textContent=l.history.length-l.score,l.family&&(bt.querySelector(".halves-result div").innerHTML=ya());break}case"share":sa({score:l.score,answered:l.history.length,award:l.award});break;case"levels":Mi();break;case"level":ut=oe.find(o=>o.id===r),bt.querySelector('[data-do="levels"] span').textContent=ut.label,document.querySelector("#count").textContent=ze(),f1.close(),Se();break;case"home":Q1();break;case"help":M1.showModal();break;case"timer":ui();break;case"mode":$i(r);break;case"install":c1();break;case"fullscreen":mi();break;case"close":e.closest("dialog").close();break;case"ready":(performance.now()>=Kt||!l)&&gi();break;case"flip":kt=!kt,m1();break;case"cue":kt||ba(e.getAttribute("aria-expanded")!=="true");break;case"resume":Rt("tap"),bi();break;case"pause":wa();break;case"end":l.finish(),Te();break;default:w1.handle(a,r,e)}}});function v1(){l?.state==="playing"&&wa(),w1.pause()}document.addEventListener("visibilitychange",()=>{document.hidden&&v1()});window.addEventListener("pagehide",v1);Q1();_1();ea(M1);})();
